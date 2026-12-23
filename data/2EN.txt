@@ -1,0 +1,748 @@
+K	1	20717	20742	Introduction to Infectious Agents
+K	2	20745	20777	Circulation and Respiratory System
+K	3	20780	20805	Gastrointestinal and Metabolic System-1
+K	4	20808	20833	Gastrointestinal and Metabolic System-2
+K	5	20850	20896	Endocrine and Urogenital System
+K	6	20899	20938	Nervous System
+K	7	20941	20980	From Normal to Abnormal
+W	20717	1
+W	20724	2
+W	20731	3
+W	20738	4
+W	20745	5
+W	20752	6
+W	20759	7
+W	20766	8
+W	20773	9
+W	20780	10
+W	20787	11
+W	20794	12
+W	20801	13
+W	20808	14
+W	20815	15
+W	20822	16
+W	20829	17
+W	20836	18
+W	20843	19
+W	20850	20
+W	20857	21
+W	20864	22
+W	20871	23
+W	20878	24
+W	20885	25
+W	20892	26
+W	20899	27
+W	20906	28
+W	20913	29
+W	20920	30
+W	20927	31
+W	20934	32
+W	20941	33
+W	20948	34
+W	20955	35
+W	20962	36
+W	20969	37
+W	20976	37
+X	20740	490	1010	1	Pratik	Laboratories	0	
+X	20741	810	1010	1	Teorik	Amfi 3	1	Ders programında saat 13:00–16:50 yazıyor.
+X	20775	490	1010	2	Pratik	Laboratories	0	
+X	20776	810	1010	2	Teorik	Amfi 3	0	
+X	20803	490	1010	3	Pratik	Laboratories	0	
+X	20804	810	1010	3	Teorik	Amfi 3	0	
+X	20831	490	1010	4	Pratik	Laboratories	0	
+X	20832	810	1010	4	Teorik	Amfi 3	0	
+X	20894	490	1010	5	Pratik	Laboratories	0	
+X	20895	810	1010	5	Teorik	Amfi 3	1	Ders programında saat 13:00–15:50 yazıyor.
+X	20936	490	1010	6	Pratik	Laboratories	0	
+X	20937	570	720	6	Teorik	Amfi 3	2	Ders programında saat 13:00–15:50 yazıyor. Fakülteden teyit et.
+X	20978	490	1010	7	Pratik	Laboratories	0	
+X	20979	810	1010	7	Teorik	Amfi 3	1	Ders programında saat 13:00–15:50 yazıyor.
+X	20998	490	1010	YS	Pratik	Laboratories	0	
+X	20999	810	1010	YS	Teorik	Amfi 3	0	
+X	21019	490	1010	BS	Pratik	Laboratories	0	
+X	21020	810	1010	BS	Teorik	Amfi 3	1	Ders programında saat 13:00–15:50 yazıyor. Ders programında yer Amfi 1 yazıyor.
+L	20717	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20717	610	720	T	4		2	Medical Microbiology	Microbiology	Diagnostic methods in clinical microbiology	Dr. Öğr Üyesi Sümeyra Ebru UMUDUM	Class 2
+L	20717	780	890	T	4		2	Medical Microbiology	Microbiology	Ricketsia and Chlamidia	Prof. Dr. Muhammet Hamidullah UYANIK	Class 2
+L	20717	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20718	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20718	610	660	T	7		1	Family Medicine	Family Medicine	(BSHS) Home accidents	Prof. Dr. Yasemin ÇAYIR	Class 2
+L	20718	670	720	T	7		1	Family Medicine	Family Medicine	Comprehensive care	Prof. Dr. Yasemin ÇAYIR	Class 2
+L	20718	780	890	T	4		2	Medical Microbiology	Microbiology	Bacterial patogenesis	Prof. Dr. Hakan USLU	Class 2
+L	20718	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20719	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20719	610	720	T	4		2	Medical Microbiology	Microbiology	Host-virus interaction	Dr. Öğr Üyesi Sümeyra Ebru UMUDUM	Class 2
+L	20719	780	830	D	7		1	Medical Education	Medical Education	Introduction of Peer Education Programme	Doç. Dr. Esra ÇINAR TANRIVERDİ	Class 2
+L	20719	840	890	D	7		1	Medical Education	Medical Education	Identification of Peer Educators	Doç. Dr. Esra ÇINAR TANRIVERDİ	Class 2
+L	20719	900	950	T	9		1	Radiology	Radiology	Radiological imaging techniques of musculoskeletal system	Dr. Öğr. Üyesi Mustafa YEŞİLYURT	Class 2
+L	20719	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20720	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20720	550	600	T	7		1	Family Medicine	Family Medicine	Clinical practice guidelines	Doç. Dr. Mustafa BAYRAKTAR	Class 2
+L	20720	610	720	T	4		2	Medical Microbiology	Microbiology	Mechanism of antimicrobial activity	Prof. Dr. Muhammet Hamidullah UYANIK	Class 2
+L	20720	780	890	P	10	E	2	Emergency Medicine	Emergency Medicine	Bandage and turnique aplication	Dr. Öğr. Üyesi Mevlana GÜL	Klinik Beceri Lab 1
+L	20720	900	1010	D	10		2	University Elective Course 2 (UEC-2)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20721	490	540	T	10		1	Medical Ethics	Medical Ethics	Deontology / Ethics / Law	Prof. Dr. Ahmet Nezih KÖK	Class 2
+L	20721	550	600	T	10		1	Medical Ethics	Medical Ethics	Medical Ethics History	Prof. Dr. Ahmet Nezih KÖK	Class 2
+L	20721	610	660	T	7		1	Family Medicine	Family Medicine	Evidence based medicine	Dr. Öğr. Üyesi Suat SİNCAN	Class 2
+L	20721	670	720	T	7		1	Family Medicine	Family Medicine	Motivational Interviewing And Behavior Change	Dr. Öğr. Üyesi Suat SİNCAN	Class 2
+L	20721	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20724	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20724	610	660	T	10		1	Medical Ethics	Medical Ethics	Essential Ethics Principles in Medicine (Beneficence / Non-Maleficence)	Prof. Dr. Ahmet Nezih KÖK	Class 2
+L	20724	670	720	T	10		1	Medical Ethics	Medical Ethics	Essential Ethics Principles in Medicine (Confidentiality)	Prof. Dr. Ahmet Nezih KÖK	Class 2
+L	20724	780	890	P	10	E	2	Emergency Medicine	Emergency Medicine	First Aid in Bleeding	Dr. Öğr. Üyesi Fatma TORTUM	Klinik Beceri Lab 1
+L	20724	900	1010	P	4	E	2	Medical Microbiology	Microbiology	Practice (Antimicrobial susceptibilty testing)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20725	490	600	T	4		2	Medical Microbiology	Microbiology	Antibiotic resistance mechanisms	Prof. Dr. Muhammet Hamidullah UYANIK	Class 2
+L	20725	610	660	T	9		1	Radiology	Radiology	Normal radiological findings of musculoskeletal system	Dr. Öğr. Üyesi Mustafa YEŞİLYURT	Class 2
+L	20725	670	720	T	9		1	Radiology	Radiology	Radiology of musculoskeletal system traumas	Dr. Öğr. Üyesi Mustafa YEŞİLYURT	Class 2
+L	20725	780	830	T	7		1	Family Medicine	Family Medicine	Low prevalence medicine	Prof. Dr. Yasemin ÇAYIR	Class 2
+L	20725	840	890	T	7		1	Family Medicine	Family Medicine	Patient adherence	Prof. Dr. Yasemin ÇAYIR	Class 2
+L	20725	900	1010	T	4		2	Medical Microbiology	Microbiology	Arthropods and arthropod-borne disease	Prof. Dr. Hakan USLU	Class 2
+L	20726	490	540	T	10		1	Medical Ethics	Medical Ethics	Convention on Human Rights and Biomedicine / TMA Rules of Medical Ethics	Prof. Dr. Ahmet Nezih KÖK	Class 2
+L	20726	550	600	T	10		1	Medical Ethics	Medical Ethics	Ethical Dilemmas on Genetics, Obstetrics and Pediatrics Practice	Prof. Dr. Ahmet Nezih KÖK	Class 2
+L	20726	610	720	T	4		2	Medical Microbiology	Microbiology	Antibiotic susceptibility testing	Prof. Dr. Muhammet Hamidullah UYANIK	Class 2
+L	20726	780	830	T	7		1	Family Medicine	Family Medicine	(BSHS) Coordination of care and Access to care	Prof. Dr. Yasemin ÇAYIR	Class 2
+L	20726	840	890	T	7		1	Family Medicine	Family Medicine	(BSHS) Continuous care	Prof. Dr. Yasemin ÇAYIR	Class 2
+L	20726	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20727	490	600	P	4	E	2	Medical Microbiology	Microbiology	Practice (Fungus 1)	Dr. Öğr Üyesi Sümeyra Ebru UMUDUM	Mikrobiyoloji Lab.
+L	20727	610	660	T	10		1	Medical Ethics	Medical Ethics	Essential Ethics Principles in Medicine (Justice)	Prof. Dr. Ahmet Nezih KÖK	Class 2
+L	20727	670	720	T	10		1	Medical Ethics	Medical Ethics	Essential Ethics Principles in Medicine (Autonomy - Informed Consent)	Prof. Dr. Ahmet Nezih KÖK	Class 2
+L	20727	780	830	T	4		1	Medical Microbiology	Microbiology	Classification and general properties of fungi	Dr. Öğr Üyesi Sümeyra Ebru UMUDUM	Class 2
+L	20727	840	890	T	4		1	Medical Microbiology	Microbiology	Subcutaneus mycoses agents	Dr. Öğr Üyesi Sümeyra Ebru UMUDUM	Class 2
+L	20727	900	1010	D	10		2	University Elective Course 2 (UEC-2)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20728	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20728	610	720	P	10	E	2	Emergency Medicine	Emergency Medicine	Transportation of injured first aid	Dr. Öğr. Üyesi Mevlana GÜL	Klinik Beceri Lab 1
+L	20728	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20731	490	600	T	4		2	Medical Microbiology	Microbiology	Opportunistic mycoses agents	Dr. Öğr Üyesi Sümeyra Ebru UMUDUM	Class 2
+L	20731	610	660	T	4		1	Medical Microbiology	Microbiology	Pathogenicity and virulence factors of fungi	Prof. Dr. Muhammet Hamidullah UYANIK	Class 2
+L	20731	670	720	T	4		1	Medical Microbiology	Microbiology	Antifungal agents, and mechanism of antifungal activity	Prof. Dr. Muhammet Hamidullah UYANIK	Class 2
+L	20731	780	890	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20731	900	1010	P	4	E	2	Medical Microbiology	Microbiology	Practice (Fungus 2)	Dr. Öğr Üyesi Sümeyra Ebru UMUDUM	Mikrobiyoloji Lab.
+L	20732	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20732	610	660	T	10		1	Medical Ethics	Medical Ethics	Ethical Dilemmas on Psyciatric Practice	Prof. Dr. Ahmet Nezih KÖK	Class 2
+L	20732	670	720	T	10		1	Medical Ethics	Medical Ethics	Ethical Dilemmas at the End of Life	Prof. Dr. Ahmet Nezih KÖK	Class 2
+L	20732	780	830	T	7		1	Family Medicine	Family Medicine	Consultation and referral	Dr. Öğr. Üyesi Suat SİNCAN	Class 2
+L	20732	840	890	T	7		1	Family Medicine	Family Medicine	Patient empowerment	Dr. Öğr. Üyesi Suat SİNCAN	Class 2
+L	20732	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20733	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20733	610	720	T	7		2	Family Medicine	Family Medicine	Communication with patient in family medicine	Doç. Dr. Mustafa BAYRAKTAR	Class 2
+L	20733	780	830	T	4		1	Medical Microbiology	Microbiology	Toxoplasma, Pneumocystis, Isospora	Prof. Dr. Hakan USLU	Class 2
+L	20733	840	890	T	4		1	Medical Microbiology	Microbiology	Superficial mycoses agents	Prof. Dr. Hakan USLU	Class 2
+L	20733	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20734	490	540	T	10		1	Medical Ethics	Medical Ethics	"Paternalism / Autonomy" Forum 1	Prof. Dr. Ahmet Nezih KÖK	Class 2
+L	20734	550	600	T	10		1	Medical Ethics	Medical Ethics	"What must the sanction be in medical practice? Forum 2	Prof. Dr. Ahmet Nezih KÖK	Class 2
+L	20734	610	660	T	7		1	Family Medicine	Family Medicine	Contextual care	Dr. Öğr. Üyesi Suat SİNCAN	Class 2
+L	20734	670	720	T	4		1	Medical Microbiology	Microbiology	Systemic mycoses agents (Dimorphic fungi)	Prof. Dr. Muhammet Hamidullah UYANIK	Class 2
+L	20734	780	890	T	4		2	Medical Microbiology	Microbiology	Superficial mycoses agents	Prof. Dr. Hakan USLU	Class 2
+L	20734	900	1010	D	10		2	University Elective Course 2 (UEC-2)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20735	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20735	610	720	T	4		2	Medical Microbiology	Microbiology	Blood protozoa: Trypanosoma and Leishmania	Prof. Dr. Hakan USLU	Class 2
+L	20735	780	890	T	4		2	Medical Microbiology	Microbiology	Blood protozoa: Plasmodium	Prof. Dr. Muhammet Hamidullah UYANIK	Class 2
+L	20735	900	1010	P	4	E	2	Medical Microbiology	Microbiology	Practice (Blood parasites)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20738	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20738	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20739	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20739	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20745	490	600	D	5		2	Coordinator	Coordinator	Evaluation of committee exam Committee 2 Aims and Objectives	Lecturer	Class 2
+L	20745	610	660	T	3		1	Physiology	Physiology	Functions of the arteries and veins	Prof. Dr. Mustafa GÜL	Class 2
+L	20745	670	720	T	3		1	Physiology	Physiology	Local and hormonal control of the blood flow	Prof. Dr. Mustafa GÜL	Class 2
+L	20745	780	950	T	0		3	Anatomy	Anatomy	The Heart and the Pericardium	Prof. Dr. Samet KAPAKİN	Class 2
+L	20745	960	1010	T	7		1	Family Medicine	Family Medicine	Problem Based Learning: Aim and objectives	Prof. Dr. Yasemin ÇAYIR	Class 2
+L	20746	490	600	T	2		2	Histology and Embryology	Histology	Histology of Heart and Artery	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20746	610	720	T	0		2	Anatomy	Anatomy	Systemic arteries	Uzm. Dr. Melike TAÇCİ	Class 2
+L	20746	780	830	T	3		1	Physiology	Physiology	Local and hormonal control of the blood flow	Prof. Dr. Mustafa GÜL	Class 2
+L	20746	840	950	T	3		2	Physiology	Physiology	Blood pressure and its regulation: nervous regulation	Prof. Dr. Mustafa GÜL	Class 2
+L	20746	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20747	490	540	T	0		1	Anatomy	Anatomy	Systemic arteries	Uzm. Dr. Melike TAÇCİ	Class 2
+L	20747	550	600	T	0		1	Anatomy	Anatomy	Systemic veins	Uzm. Dr. Melike TAÇCİ	Class 2
+L	20747	610	720	T	3		2	Physiology	Physiology	Blood pressure and its regulation: role of the kidney	Prof. Dr. Mustafa GÜL	Class 2
+L	20747	780	890	P	7	E	2	Family Medicine	Family Medicine	Problem Based Learning-1. session	Prof. Dr. Yasemin ÇAYIR, Doç. Dr. Mustafa BAYRAKTAR, Dr. Öğr. Üyesi Suat SİNCAN, Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL, Dr. Öğr. Üyesi Mehmet Akif NAS, Doç. Dr. Esra ÇINAR TANRIVERDİ	Danışman Öğretim Üyesi Odası
+L	20747	900	1010	T	0		2	Anatomy	Anatomy	Lymphatic system	Doç. Dr. Cengiz ÖZTÜRK	Class 2
+L	20748	490	540	T	3		1	Physiology	Physiology	Cardiac cycle	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20748	550	600	T	3		1	Physiology	Physiology	Regulation of heart pumping	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20748	610	720	T	0		2	Anatomy	Anatomy	Systemic veins	Uzm. Dr. Melike TAÇCİ	Class 2
+L	20748	780	830	P	0	E	1	Anatomy	Anatomy	Anatomy Practice (The Heart and the Pericardium)	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20748	840	890	P	0	E	1	Anatomy	Anatomy	Anatomy Practice (Systemic arteries, Systemic veins)	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20748	900	1010	D	10		2	University Elective Course 2 (UEC-2)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20749	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20749	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20752	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20752	610	720	T	0		2	Anatomy	Anatomy	Triangles of the Neck	Doç. Dr. Cengiz ÖZTÜRK	Class 2
+L	20752	780	890	T	3		2	Physiology	Physiology	Cardiac output and venous return	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20752	900	950	T	3		1	Physiology	Physiology	Coronary circulation	Doç. Dr. Murat KAYABEKİR	Class 2
+L	20752	960	1010	T	3		1	Physiology	Physiology	Electrocardiogram (ECG)	Doç. Dr. Murat KAYABEKİR	Class 2
+L	20753	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20753	610	720	T	2		2	Histology and Embryology	Histology	Histology of Capillaries and Vein	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20753	780	890	P	0	E	2	Anatomy	Anatomy	Anatomy Practice (Triangles of the Neck)	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20753	900	1010	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Cardiovascular System)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20754	490	600	P	3	E	2	Physiology	Physiology	Physiology Practice (ECG)	Prof. Dr. Mustafa GÜL	Fizyoloji Lab.
+L	20754	610	660	D	9		1	Conversation with the Dean of the Faculty	Dean talk		Dean of the Faculty of Medicine	Amfi 2
+L	20754	670	720	D	9		1	Biostatistics	Biostatistics	Application of Research Methods	Doç. Dr. Kamber KAŞALİ	Class 2
+L	20754	780	1010	H	7		4	Day of Republic	Day of Republic			
+L	20755	490	1010	H	7		8	Day of Republic	Day of Republic			
+L	20756	490	600	T	3		2	Physiology	Physiology	Arrhythmias	Doç. Dr. Murat KAYABEKİR	Class 2
+L	20756	610	660	T	6		1	Biophysics	Biophysics	Stimulation-conduction system of the heart	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 2
+L	20756	670	720	T	6		1	Biophysics	Biophysics	Vectorial analysis of heart	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 2
+L	20756	780	890	T	3		2	Physiology	Physiology	Physiopathology of shock	Prof. Dr. Mustafa GÜL	Class 2
+L	20756	900	1010	P	7	E	2	Family Medicine	Family Medicine	Problem Based Learning-2. session	Prof. Dr. Yasemin ÇAYIR, Doç. Dr. Mustafa BAYRAKTAR, Dr. Öğr. Üyesi Suat SİNCAN, Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL, Dr. Öğr. Üyesi Mehmet Akif NAS, Doç. Dr. Esra ÇINAR TANRIVERDİ	Danışman Öğretim Üyesi Odası
+L	20759	490	540	T	3		1	Physiology	Physiology	Physiopathology of cardiac insufficiency	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20759	550	600	T	3		1	Physiology	Physiology	Hemodynamics of congenital heart diseases	Prof. Dr. Mustafa GÜL	Class 2
+L	20759	610	660	T	7		1	Medical Education	Medical Education	The Importance of Communication Skills in Medical Education (Flipped Classroom)	Doç. Dr. Esra ÇINAR TANRIVERDİ	Class 2
+L	20759	670	720	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20759	780	830	T	6		1	Biophysics	Biophysics	Vectorial analysis of heart	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 2
+L	20759	840	890	T	6		1	Biophysics	Biophysics	Heart sounds and murmurs	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 2
+L	20759	900	950	T	9		1	Radiology	Radiology	Radiological imaging techniques and normal radiological findings of respiratory system	Prof. Dr. Ahmet YALÇIN	Class 2
+L	20759	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20760	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20760	610	720	T	2		2	Histology and Embryology	Histology	Development of Cardiovascular System	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20760	780	890	T	3		2	Physiology	Physiology	Pulmonary circulation	Prof. Dr. Mustafa GÜL	Class 2
+L	20760	900	1010	T	2		2	Histology and Embryology	Histology	Histology of Nose and Larynx	Prof. Dr. Tuba DEMİRCİ	Class 2
+L	20761	490	600	T	3		2	Physiology	Physiology	Pulmonary ventilation	Prof. Dr. Mustafa GÜL	Class 2
+L	20761	610	660	T	9		1	Radiology	Radiology	Radiological imaging techniques and normal radiological findings of cardiovascular system	Prof. Dr. Abdulmecit KANTARCI	Class 2
+L	20761	670	720	T	7		1	Family Medicine	Family Medicine	FHC Field Practise - Aim and Objectives	Dr. Öğr. Üyesi Suat SİNCAN	Class 2
+L	20761	780	830	T	6		1	Biophysics	Biophysics	Fluid mechanics and flow dynamics of blood	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 2
+L	20761	840	890	T	6		1	Biophysics	Biophysics	Capillary dynamics	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 2
+L	20761	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20762	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20762	610	660	T	0		1	Anatomy	Anatomy	The Root of the Neck and Cervical plexus	Uzm. Dr. Melike TAÇCİ	Class 2
+L	20762	670	720	T	0		1	Anatomy	Anatomy	The Nose and the Associated structures	Dr. Öğr. Üyesi Burhan YARAR	Class 2
+L	20762	780	890	T	3		2	Physiology	Physiology	Regulation of respiration	Prof. Dr. Mustafa GÜL	Class 2
+L	20762	900	1010	D	10		2	University Elective Course 2 (UEC-2)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20763	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20763	550	600	T	0		1	Anatomy	Anatomy	The Pharynx	Dr. Öğr. Üyesi Burhan YARAR	Class 2
+L	20763	610	720	T	0		2	Anatomy	Anatomy	The Larynx	Prof. Dr. Samet KAPAKİN	Class 2
+L	20763	780	890	T	3		2	Physiology	Physiology	Physiopathology of respiratory insufficiency	Prof. Dr. Mustafa GÜL	Class 2
+L	20763	900	1010	T	2		2	Histology and Embryology	Histology	Histology of Trachea and Lungs	Prof. Dr. Tuba DEMİRCİ	Class 2
+L	20766	490	540	T	0		1	Anatomy	Anatomy	Anatomy of the Chest wall	Dr. Öğr. Üyesi Burhan YARAR	Class 2
+L	20766	550	600	T	0		1	Anatomy	Anatomy	The trachea and the Lungs	Prof. Dr. Samet KAPAKİN	Class 2
+L	20766	610	720	T	3		2	Physiology	Physiology	Transport of gases in blood	Prof. Dr. Mustafa GÜL	Class 2
+L	20766	780	890	P	7	E	2	Family Medicine	Family Medicine	Problem Based Learning-3. session	Prof. Dr. Yasemin ÇAYIR, Doç. Dr. Mustafa BAYRAKTAR, Dr. Öğr. Üyesi Suat SİNCAN, Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL, Dr. Öğr. Üyesi Mehmet Akif NAS, Doç. Dr. Esra ÇINAR TANRIVERDİ	Danışman Öğretim Üyesi Odası
+L	20766	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20767	490	540	T	0		1	Anatomy	Anatomy	The trachea and the Lungs	Prof. Dr. Samet KAPAKİN	Class 2
+L	20767	550	600	T	0		1	Anatomy	Anatomy	The Diaphragm	Dr. Öğr. Üyesi Burhan YARAR	Class 2
+L	20767	610	660	T	6		1	Biophysics	Biophysics	Principles of gas exchange physics	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 2
+L	20767	670	720	T	6		1	Biophysics	Biophysics	Diffusion of gasses	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 2
+L	20767	780	890	T	2		2	Histology and Embryology	Histology	Development of Respiratory System	Prof. Dr. Tuba DEMİRCİ	Class 2
+L	20767	900	1010	T	3		2	Physiology	Physiology	Physiology of high altitude and deep-sea diving	Prof. Dr. Mustafa GÜL	Class 2
+L	20768	490	720	A	7	E1-E2	4	Family Medicine	Family Medicine	FHC Field Practise	Prof. Dr. Yasemin ÇAYIR, Doç. Dr. Mustafa BAYRAKTAR, Dr. Öğr. Üyesi Suat SİNCAN, Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL, Dr. Öğr. Üyesi Mehmet Akif NAS	ASM 1,2,3
+L	20768	780	1010	A	7	E1-E2	4	Family Medicine	Family Medicine	FHC Field Practise	Prof. Dr. Yasemin ÇAYIR, Doç. Dr. Mustafa BAYRAKTAR, Dr. Öğr. Üyesi Suat SİNCAN, Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL, Dr. Öğr. Üyesi Mehmet Akif NAS	ASM 1,2,3
+L	20769	490	540	P	0	E	1	Anatomy	Anatomy	Anatomy Practice (Nose, Pharynx,larynx)	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20769	550	600	P	0	E	1	Anatomy	Anatomy	Anatomy Practice (The trachea and the Lungs, The Diaphragm)	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20769	610	720	P	3	E	2	Physiology	Physiology	Physiology Practice (Respiratory function tests)	Doç. Dr. Saime ÖZBEK ŞEBİN	Fizyoloji Lab.
+L	20769	780	890	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Nose,Larynxi Trachea and Lungs)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20769	900	1010	D	10		2	University Elective Course 2 (UEC-2)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20770	490	600	T	0		2	Anatomy	Anatomy	The Mediastinum, the Great Vessels and the Posterior Mediastinum	Dr. Öğr. Üyesi Burhan YARAR	Class 2
+L	20770	610	720	T	3		2	Physiology	Physiology	Exercise physiology	Doç. Dr. Murat KAYABEKİR	Class 2
+L	20770	780	890	P	3	E	2	Physiology	Physiology	Physiology Practice (Measurement of the blood pressure)	Prof. Dr. Mustafa GÜL	Fizyoloji Lab.
+L	20770	900	1010	A	7		2	Family Medicine	Family Medicine	Reflections of FHC Field Practise	Dr. Öğr. Üyesi Suat SİNCAN	Class 2
+L	20773	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20773	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20774	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20774	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20776	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20780	490	540	D	5		1	Coordinator	Coordinator	Evaluation of committee exam	Lecturer	Class 2
+L	20780	550	600	D	5		1	Coordinator	Coordinator	Committee 3 Aims and Objectives	Lecturer	Class 2
+L	20780	610	720	T	0		2	Anatomy	Anatomy	Oral Cavity	Doç. Dr. Cengiz ÖZTÜRK	Class 2
+L	20780	780	890	T	1		2	Medical Biochemistry	Biochemistry	Introduction to the metabolism	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20780	900	950	T	1		1	Medical Biochemistry	Biochemistry	Digestion and absorbtion of carbohydrates	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20780	960	1010	T	1		1	Medical Biochemistry	Biochemistry	Anaerobic Glycolysis	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20781	490	540	T	1		1	Medical Biochemistry	Biochemistry	Anaerobic Glycolysis	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20781	550	600	T	1		1	Medical Biochemistry	Biochemistry	Aerobic Glycolysis: Citric acid cycle	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20781	610	720	T	4		2	Medical Microbiology	Microbiology	Intestinal protozoa	Prof. Dr. Hakan USLU	Class 2
+L	20781	780	830	T	7		1	Medical Education	Medical Education	Communication skills, Interviewing with a patient (Flipped Classroom)	Doç. Dr. Esra ÇINAR TANRIVERDİ	Class 2
+L	20781	840	890	T	7		1	Medical Education	Medical Education	Communication skills,Interviewing with a patient (Flipped Classroom)	Doç. Dr. Esra ÇINAR TANRIVERDİ	Class 2
+L	20781	900	950	T	9		1	Biostatistics	Biostatistics	Hypothesis tests	Doç. Dr. Kamber KAŞALİ	Class 2
+L	20781	960	1010	T	9		1	Biostatistics	Biostatistics	Numerical data one group	Doç. Dr. Kamber KAŞALİ	Class 2
+L	20782	490	540	T	1		1	Medical Biochemistry	Biochemistry	Aerobic Glycolysis: Citric acid cycle	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20782	550	600	T	1		1	Medical Biochemistry	Biochemistry	Gluconeogenesis	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20782	610	720	T	0		2	Anatomy	Anatomy	The abdominal part of the oesophagus and the stomach	Dr. Öğr. Üyesi Burhan YARAR	Class 2
+L	20782	780	890	P	7	E	2	Medical Education	Medical Education	Communication skills 1, Interviewing with a simule patient	Doç. Dr. Esra ÇINAR TANRIVERDİ	Simülasyon Lab.
+L	20782	900	950	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the Oral Cavity	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20782	960	1010	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the The abdominal part of the oesophagus and the stomach	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20783	490	600	T	0		2	Anatomy	Anatomy	The small intestines	Doç. Dr. Cengiz ÖZTÜRK	Class 2
+L	20783	610	720	T	4		2	Medical Microbiology	Microbiology	Nematodes	Prof. Dr. Muhammet Hamidullah UYANIK	Class 2
+L	20783	780	890	T	0		2	Anatomy	Anatomy	The large intestines	Prof. Dr. Samet KAPAKİN	Class 2
+L	20783	900	1010	D	10		2	University Elective Course 2 (UEC-2)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20784	490	600	T	2		2	Histology and Embryology	Histology	Histology of Oral Cavity	Prof. Dr. Tuba DEMİRCİ	Class 2
+L	20784	610	660	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the The small intestines	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20784	670	720	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the The large intestines	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20784	780	890	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Tongue, Teeth and Lips)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20784	900	1010	D	9		2	Biostatistics	Biostatistics	Application of Research Methods	Doç. Dr. Kamber KAŞALİ	Class 2
+L	20787	490	600	T	0		2	Anatomy	Anatomy	The liver and the biliary ducts	Prof. Dr. Samet KAPAKİN	Class 2
+L	20787	610	660	T	1		1	Medical Biochemistry	Biochemistry	Glycogene metabolism: Glycogenesis, glycogenolysis	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20787	670	720	T	1		1	Medical Biochemistry	Biochemistry	Pentose phosphate pathway	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20787	780	950	T	4		3	Medical Microbiology	Microbiology	Cestodes	Prof. Dr. Hakan USLU	Class 2
+L	20787	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20788	490	540	T	0		1	Anatomy	Anatomy	Pancreas and the Spleen	Uzm. Dr. Melike TAÇCİ	Class 2
+L	20788	550	600	T	0		1	Anatomy	Anatomy	The Portal system	Uzm. Dr. Melike TAÇCİ	Class 2
+L	20788	610	660	T	1		1	Medical Biochemistry	Biochemistry	Digestion and absorbtion of lipids	Doç. Dr. Esra LALOĞLU	Class 2
+L	20788	670	720	T	1		1	Medical Biochemistry	Biochemistry	Acylglycerol metabolism	Doç. Dr. Esra LALOĞLU	Class 2
+L	20788	780	830	T	4		1	Medical Microbiology	Microbiology	Nematodes	Prof. Dr. Muhammet Hamidullah UYANIK	Class 2
+L	20788	840	890	T	4		1	Medical Microbiology	Microbiology	Tissue Nematodes	Prof. Dr. Muhammet Hamidullah UYANIK	Class 2
+L	20788	900	1010	P	4	E	2	Medical Microbiology	Microbiology	Practice (Intestinal parasites 1)	Prof. Dr. Hakan USLU	Mikrobiyoloji Lab.
+L	20789	490	540	T	9		1	Biostatistics	Biostatistics	Numerical data two related groups	Doç. Dr. Kamber KAŞALİ	Class 2
+L	20789	550	600	T	9		1	Biostatistics	Biostatistics	Numerical data two independent groups	Doç. Dr. Kamber KAŞALİ	Class 2
+L	20789	610	720	T	2		2	Histology and Embryology	Histology	Histology of Major Salivary Glands and Esophagus	Prof. Dr. Tuba DEMİRCİ	Class 2
+L	20789	780	890	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Major Salivary Glands and Esophagus)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20789	900	950	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the The liver and the biliary ducts	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20789	960	1010	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the Pancreas and the Spleen and The Portal system	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20790	490	600	T	1		2	Medical Biochemistry	Biochemistry	Lipoprotein metabolism	Doç. Dr. Esra LALOĞLU	Class 2
+L	20790	610	660	T	9		1	Biostatistics	Biostatistics	Numerical data more than two independent groups	Doç. Dr. Kamber KAŞALİ	Class 2
+L	20790	670	720	T	9		1	Biostatistics	Biostatistics	Categorical data two related groups	Doç. Dr. Kamber KAŞALİ	Class 2
+L	20790	780	830	T	1		1	Medical Biochemistry	Biochemistry	Uronic acid pathway	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20790	840	950	T	1		2	Medical Biochemistry	Biochemistry	Regulation of carbohydrate metabolism	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20790	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20791	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20791	610	720	P	1	E	2	Medical Biochemistry	Biochemistry	Blood Glucose Determination and OGTT	Doç. Dr. Muhammet ÇELİK	Biyokimya Lab.
+L	20791	780	890	T	2		2	Histology and Embryology	Histology	Histology of Stomach	Prof. Dr. Tuba DEMİRCİ	Class 2
+L	20791	900	950	T	1		1	Medical Biochemistry	Biochemistry	Fructose and other monosaccharide metabolism	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20791	960	1010	T	1		1	Medical Biochemistry	Biochemistry	Phospholipid metabolism	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20794	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20794	610	660	T	9		1	Biostatistics	Biostatistics	Categorical data two independent groups	Doç. Dr. Kamber KAŞALİ	Class 2
+L	20794	670	720	T	9		1	Biostatistics	Biostatistics	Correlation and regression analysis	Doç. Dr. Kamber KAŞALİ	Class 2
+L	20794	780	830	T	1		1	Medical Biochemistry	Biochemistry	Keton bodies metabolism	Doç. Dr. Esra LALOĞLU	Class 2
+L	20794	840	890	T	1		1	Medical Biochemistry	Biochemistry	Regulation of lipid metabolism	Doç. Dr. Esra LALOĞLU	Class 2
+L	20794	900	1010	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Stomach)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20795	490	540	T	9		1	Biostatistics	Biostatistics	Diagnostic tests and ROC analysis	Doç. Dr. Kamber KAŞALİ	Class 2
+L	20795	550	600	T	9		1	Biostatistics	Biostatistics	Survival analysis	Doç. Dr. Kamber KAŞALİ	Class 2
+L	20795	610	720	T	1		2	Medical Biochemistry	Biochemistry	Fatty acid metabolism	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20795	780	890	T	4		2	Medical Microbiology	Microbiology	Trematodes	Prof. Dr. Muhammet Hamidullah UYANIK	Class 2
+L	20795	900	950	T	9		1	Radiology	Radiology	Radiological imaging techniques and normal radiological findings of liver, pancreas and biliary system	Prof. Dr. Abdulmecit KANTARCI	Class 2
+L	20795	960	1010	T	9		1	Radiology	Radiology	Radiological imaging techniques and normal radiological findings of gastrointestinal system	Prof. Dr. Abdulmecit KANTARCI	Class 2
+L	20796	490	600	T	2		2	Histology and Embryology	Histology	Histology of Small and Large Intestines	Prof. Dr. Tuba DEMİRCİ	Class 2
+L	20796	610	660	T	1		1	Medical Biochemistry	Biochemistry	Eicosanoides	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20796	670	720	T	1		1	Medical Biochemistry	Biochemistry	Bile acid metabolism	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20796	780	890	P	1	E	2	Medical Biochemistry	Biochemistry	Sample types and methods of obtaining	Prof. Dr. Nurinnisa ÖZTÜRK	Biyokimya Lab.
+L	20796	900	1010	P	4	E	2	Medical Microbiology	Microbiology	Practice (Intestinal parasites 2)	Prof. Dr. Hakan USLU	Mikrobiyoloji Lab.
+L	20797	490	600	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Small and Large Intestines)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20797	610	720	P	7	E	2	Medical Education	Medical Education	Communication skills 2, Interviewing with a patient (Debrfiring)	Doç. Dr. Esra ÇINAR TANRIVERDİ	PDO-5
+L	20797	780	890	P	1	E	2	Medical Biochemistry	Biochemistry	Determination of Serum Creatine Kinase	Prof. Dr. Ahmet KIZILTUNÇ	Biyokimya Lab.
+L	20797	900	1010	D	10		2	University Elective Course 2 (UEC-2)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20798	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20798	610	720	T	1		2	Medical Biochemistry	Biochemistry	Cholesterol metabolism	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20798	780	890	D	9		2	Biostatistics	Biostatistics	Application of Research Methods	Doç. Dr. Kamber KAŞALİ	Class 2
+L	20798	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20801	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20801	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20802	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20802	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20804	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20805	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20805	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20808	490	540	D	5		1	Coordinator	Coordinator	Evaluation of committee exam-Committee 4 Aims and Objectives	Lecturer	Class 2
+L	20808	550	600	T	0		1	Anatomy	Anatomy	The posterior abdominal wall and the great vessels	Dr. Öğr. Üyesi Burhan YARAR	Class 2
+L	20808	610	660	T	1		1	Medical Biochemistry	Biochemistry	Digestion and absorbtion of proteins	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20808	670	720	T	1		1	Medical Biochemistry	Biochemistry	Amino acid nitrogen metabolism and urea synthesis	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20808	780	890	T	2		2	Histology and Embryology	Histology	Histology of Pancreas	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20808	900	1010	T	3		2	Physiology	Physiology	General principles of gastrointestinal function	Prof. Dr. Mustafa GÜL	Class 2
+L	20809	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20809	550	660	T	0		2	Anatomy	Anatomy	The anterior abdominal wall and inguinal canal	Dr. Öğr. Üyesi Burhan YARAR	Class 2
+L	20809	670	720	T	1		1	Medical Biochemistry	Biochemistry	Amino acid nitrogen metabolism and urea synthesis	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20809	780	890	T	3		2	Physiology	Physiology	Movement of the digestive system	Doç. Dr. Murat KAYABEKİR	Class 2
+L	20809	900	1010	P	1	E	2	Medical Biochemistry	Biochemistry	Determination of urea and creatinine	Doç. Dr. Esra LALOĞLU	Biyokimya Lab.
+L	20810	490	600	T	0		2	Anatomy	Anatomy	The peritoneum, the lesser and greater omenta and the omental bursa	Doç. Dr. Cengiz ÖZTÜRK	Class 2
+L	20810	610	720	T	3		2	Physiology	Physiology	Secretions of the digestive system	Prof. Dr. Mustafa GÜL	Class 2
+L	20810	780	890	P	7	E	2	Medical Education	Medical Education	(MBL) Intradermal and subcutan enjection skills	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20810	900	1010	T	1		2	Medical Biochemistry	Biochemistry	Amino acid carbon sceleton metabolism	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20811	490	600	T	3		2	Physiology	Physiology	Digestion and absorbtion	Doç. Dr. Murat KAYABEKİR	Class 2
+L	20811	610	720	P	0	E	2	Anatomy	Anatomy	Anatomy Practice of the The anterior abdominal wall and inguinal canal	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20811	780	890	T	1		2	Medical Biochemistry	Biochemistry	Nonessential amino acid synthesis	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20811	900	1010	D	10		2	University Elective Course 2 (UEC-2)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20812	490	600	T	3		2	Physiology	Physiology	Liver phyiology	Prof. Dr. Mustafa GÜL	Class 2
+L	20812	610	720	P	7	E	2	Family Medicine	Family Medicine	Problem Based Learning-1. session	Prof. Dr. Yasemin ÇAYIR, Doç. Dr. Mustafa BAYRAKTAR, Dr. Öğr. Üyesi Suat SİNCAN, Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL, Dr. Öğr. Üyesi Mehmet Akif NAS, Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Danışman Öğretim Üyesi Odası
+L	20812	780	890	T	1		2	Medical Biochemistry	Biochemistry	Amino acid-derived spacific compounds	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20812	900	1010	T	2		2	Histology and Embryology	Histology	Histology of Liver and Gall Bladder	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20815	490	540	T	1		1	Medical Biochemistry	Biochemistry	Amino acid-derived spacific compounds	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20815	550	600	T	1		1	Medical Biochemistry	Biochemistry	Purine nucleotide biosynthesis	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20815	610	720	D	9		2	Biostatistics	Biostatistics	Application of Research Methods	Doç. Dr. Kamber KAŞALİ	Class 2
+L	20815	780	890	T	2		2	Histology and Embryology	Histology	Development of Digestive System	Prof. Dr. Tuba DEMİRCİ	Class 2
+L	20815	900	1010	P	1	E	2	Medical Biochemistry	Biochemistry	Determination of serum biluribines	Doç. Dr. Esra LALOĞLU	Biyokimya Lab.
+L	20816	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20816	610	660	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the The peritoneum, the lesser and greater omenta and the omental bursa	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20816	670	720	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the The posterior abdominal wall and the great vessels	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20816	780	890	P	7	E	2	Medical Education	Medical Education	(MBL) Intravenous access, fluid therapy	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20816	900	950	T	1		1	Medical Biochemistry	Biochemistry	Pyrimidine nucleotide synthesis	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20816	960	1010	T	1		1	Medical Biochemistry	Biochemistry	Nucleotide sythesis regulation.	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20817	490	600	T	0		2	Anatomy	Anatomy	The vessel and nerves of the digestive act	Uzm. Dr. Melike TAÇCİ	Class 2
+L	20817	610	660	T	1		1	Medical Biochemistry	Biochemistry	Nucleotide catabolism	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20817	670	720	T	1		1	Medical Biochemistry	Biochemistry	Gene expression	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20817	780	890	T	3		2	Physiology	Physiology	Energetics and metabolic rate	Prof. Dr. Mustafa GÜL	Class 2
+L	20817	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20818	490	600	P	0	E	2	Anatomy	Anatomy	Anatomy Practice of the The vessel and nerves of the digestive act	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20818	610	720	T	1		2	Medical Biochemistry	Biochemistry	Protein sythesis and gene-protein relationships	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20818	780	890	P	1	E	2	Medical Biochemistry	Biochemistry	Separation of Blood Cells	Doç. Dr. Muhammet ÇELİK	Biyokimya Lab.
+L	20818	900	1010	D	10		2	University Elective Course 2 (UEC-2)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20819	490	1010	H	10		8	New Year's Day	New Year's Day			
+L	20822	490	600	T	1		2	Medical Biochemistry	Biochemistry	Metabolic integration	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20822	610	720	P	1	E	2	Medical Biochemistry	Biochemistry	Peripheral smear preparation and introduction of blood cells	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20822	780	890	T	3		2	Physiology	Physiology	Temperature regulation and fever	Prof. Dr. Mustafa GÜL	Class 2
+L	20822	900	1010	T	1		2	Medical Biochemistry	Biochemistry	Structure and function of fat-soluble vitamines	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20823	490	600	T	1		2	Medical Biochemistry	Biochemistry	Erythrocyte and leukocyte metabolism	Prof. Dr. Nurinnisa ÖZTÜRK	Class 2
+L	20823	610	720	P	7	E	2	Family Medicine	Family Medicine	Problem Based Learning-2. session	Prof. Dr. Yasemin ÇAYIR, Doç. Dr. Mustafa BAYRAKTAR, Dr. Öğr. Üyesi Suat SİNCAN, Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL, Dr. Öğr. Üyesi Mehmet Akif NAS, Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Danışman Öğretim Üyesi Odası
+L	20823	780	890	T	1		2	Medical Biochemistry	Biochemistry	Structure and function of water-soluble vitamines	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20823	900	1010	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Pancreas, Liver and Gall Bladder)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20824	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20824	610	720	T	1		2	Medical Biochemistry	Biochemistry	Heme biosynthesis and Porfirin metabolism	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20824	780	890	T	3		2	Physiology	Physiology	Physiopathology of the digestive system diseases	Prof. Dr. Mustafa GÜL	Class 2
+L	20824	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20825	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20825	610	720	T	3		2	Physiology	Physiology	Regulation of feeding	Prof. Dr. Mustafa GÜL	Class 2
+L	20825	780	890	T	1		2	Medical Biochemistry	Biochemistry	Bioelements	Prof. Dr. Nurinnisa ÖZTÜRK	Class 2
+L	20825	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20826	490	600	P	1	E	2	Medical Biochemistry	Biochemistry	Qualitative and quantitative Lipid determination	Prof. Dr. Ahmet KIZILTUNÇ	Biyokimya Lab.
+L	20826	610	720	T	1		2	Medical Biochemistry	Biochemistry	Coagulation Biochemistry	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20826	780	890	P	7	E	2	Family Medicine	Family Medicine	Problem Based Learning-3. session	Prof. Dr. Yasemin ÇAYIR, Doç. Dr. Mustafa BAYRAKTAR, Dr. Öğr. Üyesi Suat SİNCAN, Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL, Dr. Öğr. Üyesi Mehmet Akif NAS, Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Danışman Öğretim Üyesi Odası
+L	20826	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20829	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20829	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20830	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20830	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20834	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20835	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20836	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20837	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20838	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20839	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20840	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20841	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20842	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20843	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20844	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20845	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20846	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20847	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20850	490	540	D	5		1	Coordinator	Coordinator	Committee 5 Aims and Objectives	Lecturer	Class 2
+L	20850	550	600	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20850	610	720	T	3		2	Physiology	Physiology	Glomerular filtration	Doç. Dr. Murat KAYABEKİR	Class 2
+L	20850	780	890	T	2		2	Histology and Embryology	Histology	Histology of Pituitary and Pineal Glands	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20850	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20851	490	600	D	7		2	Family Medicine	Family Medicine	Social Responsibility Projects	Dr. Öğr. Üyesi Suat SİNCAN	Class 2
+L	20851	610	720	T	1		2	Medical Biochemistry	Biochemistry	Transport of Membrane	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20851	780	890	D	9		2	Biostatistics	Biostatistics	Application of Research Methods	Doç. Dr. Kamber KAŞALİ	Class 2
+L	20851	900	1010	T	3		2	Physiology	Physiology	Tubular reabsorbtion and secretion	Doç. Dr. Murat KAYABEKİR	Class 2
+L	20852	490	600	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Pituitary and Pineal Glands)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20852	610	720	T	3		2	Physiology	Physiology	Regulation of fluid and electrolyte balance	Prof. Dr. Mustafa GÜL	Class 2
+L	20852	780	890	T	1		2	Medical Biochemistry	Biochemistry	Thyroid Hormones	Doç. Dr. Esra LALOĞLU	Class 2
+L	20852	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20853	490	600	T	2		2	Histology and Embryology	Histology	Histology of Thyroid and Parathyroid Glands	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20853	610	660	T	0		1	Anatomy	Anatomy	Introduction to endocrine system and the hypophysis	Uzm. Dr. Melike TAÇCİ	Class 2
+L	20853	670	720	T	0		1	Anatomy	Anatomy	Thyroid and parathyroid glands	Uzm. Dr. Melike TAÇCİ	Class 2
+L	20853	780	890	T	3		2	Physiology	Physiology	Osmolarity and regulation of blood pressure	Prof. Dr. Mustafa GÜL	Class 2
+L	20853	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20854	490	540	T	0		1	Anatomy	Anatomy	Thymus and the mammary glands	Uzm. Dr. Melike TAÇCİ	Class 2
+L	20854	550	600	T	0		1	Anatomy	Anatomy	The suprarenal glands	Uzm. Dr. Melike TAÇCİ	Class 2
+L	20854	610	720	T	3		2	Physiology	Physiology	Regulation of acid-base balance	Prof. Dr. Mustafa GÜL	Class 2
+L	20854	780	830	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the hypophysis, Thyroid and parathyroid glands, Thymus and the mammary glands	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20854	840	890	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the The kidneys, the ureters, the urinary bladder and the urethra, The Pelvis and Perineum	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20854	900	1010	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Thyroid, Parathyroid and Adrenal Glands)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20857	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20857	550	660	T	1		2	Medical Biochemistry	Biochemistry	Hormones Introduction	Doç. Dr. Muhammet ÇELİK	Class 2
+L	20857	670	720	T	3		1	Physiology	Physiology	Micturition and diuretics	Prof. Dr. Mustafa GÜL	Class 2
+L	20857	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20858	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20858	610	720	T	3		2	Physiology	Physiology	Thyroid hormones	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20858	780	890	T	2		2	Histology and Embryology	Histology	Histology of Adrenal Glands	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20858	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20859	490	600	T	0		2	Anatomy	Anatomy	Female Genital Organs-I	Prof. Dr. Samet KAPAKİN	Class 2
+L	20859	610	720	T	2		2	Histology and Embryology	Histology	Histology of Testis	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20859	780	890	T	3		2	Physiology	Physiology	Introduction to the hormonal physiology	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20859	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20860	490	600	T	3		2	Physiology	Physiology	Hormones of hypophysis and hypothalamus	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20860	610	720	T	1		2	Medical Biochemistry	Biochemistry	Pancreatic Hormones	Doç. Dr. Muhammet ÇELİK	Class 2
+L	20860	780	890	T	2		2	Histology and Embryology	Histology	Development of Endocrine Organs	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20860	900	1010	T	0		2	Anatomy	Anatomy	Female Genital Organs-II	Prof. Dr. Samet KAPAKİN	Class 2
+L	20861	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20861	610	660	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the Female Genital Organs-I	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20861	670	720	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the Female Genital Organs-II	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20861	780	890	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Testis)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20861	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20864	490	600	T	0		2	Anatomy	Anatomy	Male Genital Organs-I	Doç. Dr. Cengiz ÖZTÜRK	Class 2
+L	20864	610	720	T	3		2	Physiology	Physiology	Pathophysiology of the renal insufficiency	Prof. Dr. Mustafa GÜL	Class 2
+L	20864	780	890	T	1		2	Medical Biochemistry	Biochemistry	Adrenal Cortex Hormones	Doç. Dr. Muhammet ÇELİK	Class 2
+L	20864	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20865	490	600	T	2		2	Histology and Embryology	Histology	Histology of Male Excretory Ducts and Auxiliary Glands	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20865	610	720	T	0		2	Anatomy	Anatomy	Male Genital Organs-II	Doç. Dr. Cengiz ÖZTÜRK	Class 2
+L	20865	780	890	T	3		2	Physiology	Physiology	Adrenal cortex hormones	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20865	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20866	490	600	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Male Excretory Ducts)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20866	610	660	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the Male Genital Organs-I	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20866	670	720	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the Male Genital Organs-II	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20866	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20867	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20867	610	720	T	0		2	Anatomy	Anatomy	The Pelvis and Perineum	Dr. Öğr. Üyesi Burhan YARAR	Class 2
+L	20867	780	890	T	3		2	Physiology	Physiology	Pancreas hormones	Doç. Dr. Murat KAYABEKİR	Class 2
+L	20867	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20868	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20868	780	950	T	1		3	Medical Biochemistry	Biochemistry	General Effects of Hormones and Mechanisms of Action	Doç. Dr. Muhammet ÇELİK	Class 2
+L	20868	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20871	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20871	610	720	T	3		2	Physiology	Physiology	Calcitropic hormones	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20871	780	890	T	1		2	Medical Biochemistry	Biochemistry	Pituitary and Hypothalamus Hormones	Doç. Dr. Muhammet ÇELİK	Class 2
+L	20871	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20872	490	600	T	0		2	Anatomy	Anatomy	The Pelvis and Perineum	Dr. Öğr. Üyesi Burhan YARAR	Class 2
+L	20872	610	720	T	2		2	Histology and Embryology	Histology	Histology of Ovary and Tuba Uterina	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20872	780	890	T	3		2	Physiology	Physiology	Physiology of the male reproductive system	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20872	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20873	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20873	550	720	T	3		3	Physiology	Physiology	Physiology of the female reproductive system	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20873	780	890	T	2		2	Histology and Embryology	Histology	Histology of Uterus, Vagina, External Genitalia	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20873	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20874	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20874	610	720	T	1		2	Medical Biochemistry	Biochemistry	Adrenal Medulla Hormones	Doç. Dr. Muhammet ÇELİK	Class 2
+L	20874	780	890	T	2		2	Histology and Embryology	Histology	Development of Male and Female Genital Organs	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20874	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20875	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20875	780	890	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Ovary, Tuba Uterina, Uterus)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20875	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20878	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20878	610	720	T	2		2	Histology and Embryology	Histology	Development of Urinary System	Prof. Dr. Tuba DEMİRCİ	Class 2
+L	20878	780	890	T	1		2	Medical Biochemistry	Biochemistry	Gonad Hormones	Doç. Dr. Muhammet ÇELİK	Class 2
+L	20878	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20879	490	600	D	7		2	Family Medicine	Family Medicine	Social Responsibility Projects	Dr. Öğr. Üyesi Suat SİNCAN	Class 2
+L	20879	610	720	T	1		2	Medical Biochemistry	Biochemistry	Metabolism of Ca, P and Mg	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20879	780	890	T	2		2	Histology and Embryology	Histology	Histology of Ureter, Urinary Bladder, Urethra	Prof. Dr. Tuba DEMİRCİ	Class 2
+L	20879	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20880	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20880	610	720	T	2		2	Histology and Embryology	Histology	Histology of Kidney	Prof. Dr. Tuba DEMİRCİ	Class 2
+L	20880	780	890	T	0		2	Anatomy	Anatomy	The kidneys, the ureters, the urinary bladder and the urethra	Prof. Dr. Samet KAPAKİN	Class 2
+L	20880	900	1010	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Kidney and Uriner Excretory Ducts)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20881	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20881	550	660	T	3		2	Physiology	Physiology	Pregnancy and delivery of the baby	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20881	670	720	T	3		1	Physiology	Physiology	Lactation	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20881	780	890	T	9		2	Radiology	Radiology	Radiological imaging techniques, normal radiological findings and pathologies of genitourinary and endocrinology system	Prof. Dr. Ümmügülsüm BAYRAKTUTAN	Class 2
+L	20881	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20882	490	720	K	7		4	SSRC (Student Scientific Research Congress-2027)	Congress	Scientific Research Project Presentation and Evaluation	Doç. Dr. Kamber KAŞALİ, Doç. Dr. Esra ÇINAR TANRIVERDİ	
+L	20882	780	1010	K	7		4	SSRC (Student Scientific Research Congress-2027)	Congress	Scientific Research Project Presentation and Evaluation	Doç. Dr. Kamber KAŞALİ, Doç. Dr. Esra ÇINAR TANRIVERDİ	
+L	20885	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20885	780	1010	H	5		4	Feast of Ramadan (Arefe)	Feast of Ramadan (Arefe)			
+L	20886	490	1010	H	5		8	Feast of Ramadan	Feast of Ramadan			
+L	20887	490	1010	H	5		8	Feast of Ramadan	Feast of Ramadan			
+L	20888	490	1010	H	5		8	Feast of Ramadan	Feast of Ramadan			
+L	20891	490	1010	H	9		8	Feast of Medicine	Feast of Medicine			
+L	20892	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20892	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20893	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20893	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20899	490	540	D	5		1	Coordinator	Coordinator	Evaluation of committee exam	Lecturer	Class 2
+L	20899	550	600	D	5		1	Coordinator	Coordinator	Committee 6 Aims and Objectives	Lecturer	Class 2
+L	20899	610	660	T	0		1	Anatomy	Anatomy	Introduction to nervous system and General Considerations	Doç. Dr. Cengiz ÖZTÜRK	Class 2
+L	20899	670	720	T	0		1	Anatomy	Anatomy	Spinal Cord: Ascending pathways	Prof. Dr. Samet KAPAKİN	Class 2
+L	20899	780	890	T	2		2	Histology and Embryology	Histology	Histology of Central Nervous System	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20899	900	1010	T	3		2	Physiology	Physiology	Autonomic nervous system and adrenal medulla	Doç. Dr. Murat KAYABEKİR	Class 2
+L	20900	490	540	T	0		1	Anatomy	Anatomy	The Meninges and sinuses of the brain	Uzm. Dr. Melike TAÇCİ	Class 2
+L	20900	550	600	T	0		1	Anatomy	Anatomy	Brain ventricles and cerebrospinal fluid	Uzm. Dr. Melike TAÇCİ	Class 2
+L	20900	610	720	T	3		2	Physiology	Physiology	Brain blood flow and cerebrospinal fluid	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20900	780	890	T	0		2	Anatomy	Anatomy	Spinal cord: General topography	Prof. Dr. Samet KAPAKİN	Class 2
+L	20900	900	950	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the The Meninges and sinuses of the brain	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20900	960	1010	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the Brain ventricles and cerebrospinal fluid	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20901	490	600	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Central Nervous System)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20901	610	660	T	0		1	Anatomy	Anatomy	Spinal Cord: Ascending pathways	Prof. Dr. Samet KAPAKİN	Class 2
+L	20901	670	720	T	0		1	Anatomy	Anatomy	Spinal cord: Descending pathways	Prof. Dr. Samet KAPAKİN	Class 2
+L	20901	780	830	T	3		1	Physiology	Physiology	Brain stem	Doç. Dr. Murat KAYABEKİR	Class 2
+L	20901	840	890	T	3		1	Physiology	Physiology	Reticular activating system	Doç. Dr. Murat KAYABEKİR	Class 2
+L	20901	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20902	490	540	T	2		1	Histology and Embryology	Histology	Histology of Peripheral Nervous System	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20902	550	600	T	2		1	Histology and Embryology	Histology	Development of Peripheral Nervous System	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20902	610	720	T	1		2	Medical Biochemistry	Biochemistry	Neurochemistry and Nervous tissue Biochemistry	Doç. Dr. Muhammet ÇELİK	Class 2
+L	20902	780	830	T	0		1	Anatomy	Anatomy	Medulla oblongata	Dr. Öğr. Üyesi Burhan YARAR	Class 2
+L	20902	840	890	T	0		1	Anatomy	Anatomy	Pons	Dr. Öğr. Üyesi Burhan YARAR	Class 2
+L	20902	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20903	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20903	610	660	T	2		1	Histology and Embryology	Histology	Development of Central Nervous System	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20903	670	720	T	2		1	Histology and Embryology	Histology	Histology of Peripheral Nervous System	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20903	780	890	T	3		2	Physiology	Physiology	Physiology of the spinal cord	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20903	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20906	550	660	T	3		2	Physiology	Physiology	Hypothalamus and limbic system	Doç. Dr. Murat KAYABEKİR	Class 2
+L	20906	670	720	T	0		1	Anatomy	Anatomy	Mesencephalon	Dr. Öğr. Üyesi Burhan YARAR	Class 2
+L	20906	780	890	P	3	E	2	Physiology	Physiology	Physiology Practice (Reflexes)	Doç. Dr. Murat KAYABEKİR	Fizyoloji Lab.
+L	20906	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20907	490	540	T	0		1	Anatomy	Anatomy	Thalamus	Doç. Dr. Cengiz ÖZTÜRK	Class 2
+L	20907	550	600	T	0		1	Anatomy	Anatomy	Epithalamus and subthalamic nucleus	Doç. Dr. Cengiz ÖZTÜRK	Class 2
+L	20907	610	660	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the Spinal Cord: Ascending pathways	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20907	670	720	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the Spinal cord: Descending pathways	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20907	780	890	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Peripheral Nervous System)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20907	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20908	490	600	T	0		2	Anatomy	Anatomy	Cerebellum	Dr. Öğr. Üyesi Burhan YARAR	Class 2
+L	20908	610	720	T	3		2	Physiology	Physiology	Cerebellum	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20908	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20909	490	600	T	3		2	Physiology	Physiology	Somatic sensations	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20909	610	660	T	0		1	Anatomy	Anatomy	Hypothalamus	Doç. Dr. Cengiz ÖZTÜRK	Class 2
+L	20909	670	720	T	0		1	Anatomy	Anatomy	Basal ganglia	Doç. Dr. Cengiz ÖZTÜRK	Class 2
+L	20909	780	890	T	3		2	Physiology	Physiology	Physiology of the pain	Doç. Dr. Murat KAYABEKİR	Class 2
+L	20909	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20910	490	540	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the Medulla oblongata, Pons, and Mesencephalon	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20910	550	600	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the reticuler formation and cerebellum	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20910	610	660	T	9		1	Radiology	Radiology	Radiological imaging techniques and normal radiological findings of neuroradiology	Prof. Dr. Ahmet YALÇIN	Class 2
+L	20910	670	720	T	9		1	Radiology	Radiology	Sectional radiological evaluation of brain and medulla spinalis	Prof. Dr. Ahmet YALÇIN	Class 2
+L	20910	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20913	490	540	T	0		1	Anatomy	Anatomy	Reticular formation	Doç. Dr. Cengiz ÖZTÜRK	Class 2
+L	20913	550	600	T	0		1	Anatomy	Anatomy	Limbic system	Doç. Dr. Cengiz ÖZTÜRK	Class 2
+L	20913	610	720	T	3		2	Physiology	Physiology	Intellectual functions of the brain	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20913	780	890	T	0		2	Anatomy	Anatomy	Cranial nerves-I	Prof. Dr. Samet KAPAKİN	Class 2
+L	20913	900	950	T	3		1	Physiology	Physiology	Motor cortex	Doç. Dr. Murat KAYABEKİR	Class 2
+L	20913	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20914	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20914	550	600	T	0		1	Anatomy	Anatomy	Cerebral hemispheres: General topography	Dr. Öğr. Üyesi Burhan YARAR	Class 2
+L	20914	610	660	T	0		1	Anatomy	Anatomy	Cerebral hemispheres: motor and sensory areas	Dr. Öğr. Üyesi Burhan YARAR	Class 2
+L	20914	670	720	T	0		1	Anatomy	Anatomy	The accessory visual structures	Uzm. Dr. Melike TAÇCİ	Class 2
+L	20914	780	830	T	3		1	Physiology	Physiology	Sensory cortex and association areas	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20914	840	890	T	3		1	Physiology	Physiology	Coma and brain death	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20914	900	1010	T	0		2	Anatomy	Anatomy	Cranial nerves-II	Prof. Dr. Samet KAPAKİN	Class 2
+L	20915	490	600	T	0		2	Anatomy	Anatomy	The eyeball	Uzm. Dr. Melike TAÇCİ	Class 2
+L	20915	610	720	T	3		2	Physiology	Physiology	Physiology of the vision	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20915	780	890	T	2		2	Histology and Embryology	Histology	Histology of Eye	Prof. Dr. Tuba DEMİRCİ	Class 2
+L	20915	900	1010	T	0		2	Anatomy	Anatomy	Autonomic nervous system: The parasympathetic system	Doç. Dr. Cengiz ÖZTÜRK	Class 2
+L	20916	490	540	T	3		1	Physiology	Physiology	Physiology of the vision	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20916	550	600	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the cranial nerves	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20916	610	660	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the autonomic nervous system	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20916	670	720	T	6		1	Biophysics	Biophysics	Visual biophysics	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 2
+L	20916	780	890	T	2		2	Histology and Embryology	Histology	Development of Eye	Prof. Dr. Tuba DEMİRCİ	Class 2
+L	20916	900	1010	P	3	E	2	Physiology	Physiology	Physiology Practice (Perimetry)	Prof. Dr. Mustafa GÜL	Fizyoloji Lab.
+L	20917	490	600	T	0		2	Anatomy	Anatomy	The ear	Dr. Öğr. Üyesi Burhan YARAR	Class 2
+L	20917	610	660	T	1		1	Medical Biochemistry	Biochemistry	Sight biochemistry	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20917	670	720	T	1		1	Medical Biochemistry	Biochemistry	Sight Biochemistry	Doç. Dr. Zafer BAYRAKTUTAN	Class 2
+L	20917	780	890	T	3		2	Physiology	Physiology	Physiology of hearing	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20917	900	1010	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Eye)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20920	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20920	780	830	T	2		1	Histology and Embryology	Histology	Development of Ear	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20920	840	950	T	3		2	Physiology	Physiology	Basal ganglia	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20920	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20921	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20921	610	720	T	2		2	Histology and Embryology	Histology	Histology of Skin	Prof. Dr. Tuba DEMİRCİ	Class 2
+L	20921	780	830	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the The eyeball and The accessory visual structures	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20921	840	890	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the Ear	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20921	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20922	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20922	610	720	T	0		2	Anatomy	Anatomy	Brain vessels	Uzm. Dr. Melike TAÇCİ	Class 2
+L	20922	780	890	T	3		2	Physiology	Physiology	Physiology of sleep	Doç. Dr. Murat KAYABEKİR	Class 2
+L	20922	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20923	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20923	550	660	T	2		2	Histology and Embryology	Histology	Development of Skin	Prof. Dr. Tuba DEMİRCİ	Class 2
+L	20923	670	720	T	0		1	Anatomy	Anatomy	The auditory pathways	Dr. Öğr. Üyesi Burhan YARAR	Class 2
+L	20923	810	890	T	3		2	Physiology	Physiology	Physiology of taste and smelling	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20923	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20924	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20924	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20927	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20927	550	660	T	2		2	Histology and Embryology	Histology	Histology of Ear	Prof. Dr. Osman Nuri KELEŞ	Class 2
+L	20927	670	720	T	3		1	Physiology	Physiology	Physiology of aging	Doç. Dr. Murat KAYABEKİR	Class 2
+L	20927	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20928	490	600	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Skin)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20928	610	720	T	3		2	Physiology	Physiology	Physiology of the balance	Doç. Dr. Mustafa Can GÜLER	Class 2
+L	20928	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20929	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20929	610	660	T	6		1	Biophysics	Biophysics	Biophysics of hearing	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 2
+L	20929	670	720	T	6		1	Biophysics	Biophysics	Evoked potentials	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 2
+L	20929	780	890	P	3	E	2	Physiology	Physiology	Physiology Practice (Hearing tests)	Prof. Dr. Mustafa GÜL	Fizyoloji Lab.
+L	20929	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20930	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20930	810	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20931	490	1010	H	7		8	National Sovereignty and Children's Day	National Sovereignty and Children's Day			
+L	20934	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20934	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20935	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20935	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20939	490	1010	H	7		8	Labor and Solidarity Day	Labor and Solidarity Day			
+L	20941	490	540	D	5		1	Coordinator	Coordinator	Evaluation of committee exam	Lecturer	Class 2
+L	20941	550	600	D	5		1	Coordinator	Coordinator	Committee 7 Aims and Objectives	Lecturer	Class 2
+L	20941	610	720	T	4		2	Medical Microbiology	Microbiology	Introduction to immunology and natural immunity	Prof. Dr. Hakan USLU	Class 2
+L	20941	780	830	T	5		1	Medical Pharmacology	Pharmacology	Introduction to pharmacology	Prof. Dr. Mohammed SHOAIB	Class 2
+L	20941	840	1010	T	8		3	Medical Pathology	Pathology	Introduction to neoplasia and nomenclature	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 2
+L	20942	490	540	T	5		1	Medical Pharmacology	Pharmacology	Absorption and Distribution of drugs	Prof. Dr. Elif ÇADIRCI	Class 2
+L	20942	550	600	T	5		1	Medical Pharmacology	Pharmacology	Metabolism and Excration of drugs	Prof. Dr. Elif ÇADIRCI	Class 2
+L	20942	610	720	T	8		2	Medical Pathology	Pathology	Overview of Cell Injury and Cell Death (Apoptosis, Necrosis)	Prof. Dr. Elif DEMİRCİ	Class 2
+L	20942	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20943	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20943	780	830	T	5		1	Medical Pharmacology	Pharmacology	Routes of drug administration	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 2
+L	20943	840	890	T	5		1	Medical Pharmacology	Pharmacology	Mechanisms of drug action, receptors and drug-receptor relationship	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 2
+L	20943	900	950	T	4		1	Medical Microbiology	Microbiology	Immune system organs (Lymphoid organs)	Prof. Dr. Hakan USLU	Class 2
+L	20943	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20944	490	540	T	5		1	Medical Pharmacology	Pharmacology	Forms of pharmaceutical drugs, types and dose	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 2
+L	20944	550	600	T	5		1	Medical Pharmacology	Pharmacology	Types of interactions between drugs	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 2
+L	20944	610	720	T	8		2	Medical Pathology	Pathology	Acute inflammation	Prof. Dr. Elif DEMİRCİ	Class 2
+L	20944	780	890	T	4		2	Medical Microbiology	Microbiology	Lymphoid cells and immune response.	Prof. Dr. Muhammet Hamidullah UYANIK	Class 2
+L	20944	900	950	T	1		1	Medical Biochemistry	Biochemistry	Biochemistry of body fluids	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20944	960	1010	T	1		1	Medical Biochemistry	Biochemistry	Cell cycle and Growth factors	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20945	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20945	610	720	T	2		2	Medical Genetics	Genetics	Immunogenetics	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 2
+L	20945	780	890	T	8		2	Medical Pathology	Pathology	Chronic inflammation	Prof. Dr. Elif DEMİRCİ	Class 2
+L	20945	900	950	T	1		1	Medical Biochemistry	Biochemistry	Cancer Biochemistry	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20945	960	1010	T	1		1	Medical Biochemistry	Biochemistry	Tumor markers	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20948	490	600	T	8		2	Medical Pathology	Pathology	Technique and function of pathology laboratory	Prof. Dr. Elif DEMİRCİ	Class 2
+L	20948	610	720	T	4		2	Medical Microbiology	Microbiology	Immunoglobulins	Prof. Dr. Halil YAZGI	Class 2
+L	20948	780	830	T	5		1	Medical Pharmacology	Pharmacology	The relationships between drug concentration-dose-effect	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 2
+L	20948	840	890	T	5		1	Medical Pharmacology	Pharmacology	Factors of modifying the effect of drugs	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 2
+L	20948	900	1010	T	8		2	Medical Pathology	Pathology	Characteristics of benign and malignant neoplasms	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 2
+L	20949	490	600	T	4		2	Medical Microbiology	Microbiology	Antigen structure and types	Prof. Dr. Muhammet Hamidullah UYANIK	Class 2
+L	20949	610	720	T	8		2	Medical Pathology	Pathology	Mediators of inflammation	Prof. Dr. Elif DEMİRCİ	Class 2
+L	20949	780	890	T	1		2	Medical Biochemistry	Biochemistry	Nutrition Biochemistry	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20949	900	950	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20949	960	1010	T	7		1	Medical Education	Medical Education	Hospital Orientation Information	Doç. Dr. Esra ÇINAR TANRIVERDİ	Class 2
+L	20950	490	600	T	2		2	Histology and Embryology	Histology	Histology of Thymus and Spleen	Prof. Dr. Tuba DEMİRCİ	Class 2
+L	20950	610	720	T	8		2	Medical Pathology	Pathology	Wound healing	Prof. Dr. Elif DEMİRCİ	Class 2
+L	20950	780	830	T	4		1	Medical Microbiology	Microbiology	Cytokines	Prof. Dr. Muhammet Hamidullah UYANIK	Class 2
+L	20950	840	950	T	4		2	Medical Microbiology	Microbiology	In vitro Antigen-Antibody interactions	Prof. Dr. Muhammet Hamidullah UYANIK	Class 2
+L	20950	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20951	490	720	P	7	E1	4	Medical Education	Medical Education	Hospital Orientation (Communication Skills Observation)	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinikler
+L	20951	780	1010	P	7	E2	4	Medical Education	Medical Education	Hospital Orientation (Communication Skills Observation)	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinikler
+L	20952	490	600	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Spleen and Thymus)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20952	610	660	T	8		1	Medical Pathology	Pathology	Tissue regeneration	Prof. Dr. Elif DEMİRCİ	Class 2
+L	20952	670	720	T	8		1	Medical Pathology	Pathology	Tissue repair	Prof. Dr. Elif DEMİRCİ	Class 2
+L	20952	780	890	T	4		2	Medical Microbiology	Microbiology	The complement system	Prof. Dr. Muhammet Hamidullah UYANIK	Class 2
+L	20952	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20953	780	1010	H	7		4	Feast of Sacrifice (Arefe)	Feast of Sacrifice (Arefe)			
+L	20954	490	1010	H	7		8	Feast of Sacrifice	Feast of Sacrifice			
+L	20955	490	1010	H	7		8	Feast of Sacrifice	Feast of Sacrifice			
+L	20956	490	1010	H	7		8	Feast of Sacrifice	Feast of Sacrifice			
+L	20957	490	1010	H	7		8	Feast of Sacrifice	Feast of Sacrifice			
+L	20958	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20958	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20959	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20959	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20962	490	600	T	2		2	Histology and Embryology	Histology	Histology of Lymph Nodes and Mucosa Associated Lymphoid Tissue	Prof. Dr. Tuba DEMİRCİ	Class 2
+L	20962	610	720	T	4		2	Medical Microbiology	Microbiology	Autoimmunity and hypersensitivity reactions	Prof. Dr. Muhammet Hamidullah UYANIK	Class 2
+L	20962	780	830	T	5		1	Medical Pharmacology	Pharmacology	Drug allergy, the toxic effects of drugs and Pharmacovigilance	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 2
+L	20962	840	890	T	5		1	Medical Pharmacology	Pharmacology	Genaral information about auticoids and antihistaminics	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 2
+L	20962	900	1010	T	8		2	Medical Pathology	Pathology	Overview of Cell Injury and Cell Death (Apoptosis, Necrosis)	Prof. Dr. Elif DEMİRCİ	Class 2
+L	20963	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20963	550	600	T	7		1	Medical Education	Medical Education	Hospital Orientation (Communication Skills Feedback)	Doç. Dr. Esra ÇINAR TANRIVERDİ	Class 2
+L	20963	610	720	T	2		2	Histology and Embryology	Histology	Development of Lymphoid Organs	Prof. Dr. Tuba DEMİRCİ	Class 2
+L	20963	780	890	T	8		2	Medical Pathology	Pathology	Cell adaptation	Prof. Dr. Elif DEMİRCİ	Class 2
+L	20963	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20964	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20964	780	830	T	8		1	Medical Pathology	Pathology	Edema, hyperemia and congection	Prof. Dr. Elif DEMİRCİ	Class 2
+L	20964	840	890	T	8		1	Medical Pathology	Pathology	Hemostasis and thrombosis, embolism	Prof. Dr. Elif DEMİRCİ	Class 2
+L	20964	900	950	T	8		1	Medical Pathology	Pathology	İnfarction and shock	Prof. Dr. Elif DEMİRCİ	Class 2
+L	20964	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20965	490	600	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Tonsilla and Lymph Nodes)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20965	610	720	T	8		2	Medical Pathology	Pathology	Moleculer basis of cancer	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 2
+L	20965	810	830	T	5		1	Medical Pharmacology	Pharmacology	Eicosanoids and the other autacoids	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 2
+L	20965	840	890	T	5		1	Medical Pharmacology	Pharmacology	Serotonin receptor agonists and antagonists	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 2
+L	20965	900	1010	P	7	E	2	Medical Education	Medical Education	Communication skills 3, Interviewing with a simule patient	Doç. Dr. Esra ÇINAR TANRIVERDİ	Simülasyon Lab.
+L	20966	490	540	T	8		1	Medical Pathology	Pathology	Intracellular Accumulations- Pathologic Calcification	Prof. Dr. Elif DEMİRCİ	Class 2
+L	20966	550	600	T	8		1	Medical Pathology	Pathology	Overview of Inflammation: Definitions and General Features	Prof. Dr. Elif DEMİRCİ	Class 2
+L	20966	610	720	T	2		2	Medical Genetics	Genetics	Cancer Genetics	Dr. Öğr. Üyesi Büşra SARUHAN	Class 2
+L	20966	780	890	D	7		2	Family Medicine	Family Medicine	Social Responsibility Projects	Dr. Öğr. Üyesi Suat SİNCAN	Class 2
+L	20966	900	1010	P	8	E	2	Medical Pathology	Pathology	Medical Pathology Practice(Introduction to neoplasia and nomenclature-Neoplazm)	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Patoloji Lab.
+L	20969	490	600	T	4		2	Medical Microbiology	Microbiology	Immunity against virus, bacteria and parasites	Dr. Öğr Üyesi Sümeyra Ebru UMUDUM	Class 2
+L	20969	610	720	T	8		2	Medical Pathology	Pathology	Molecular basis of multistep carcinogenesis	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 2
+L	20969	780	890	T	4		2	Medical Microbiology	Microbiology	Active and passive immunization	Prof. Dr. Halil YAZGI	Class 2
+L	20969	900	950	T	5		1	Medical Pharmacology	Pharmacology	Peptide autacoids (Angiotensins,Kinins)	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 2
+L	20969	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20970	490	600	T	8		2	Medical Pathology	Pathology	Molecular basis of multistep carcinogenesis	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 2
+L	20970	610	720	T	2		2	Medical Genetics	Genetics	Pharmacogenetics	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 2
+L	20970	780	890	P	7	E	2	Medical Education	Medical Education	Communication skills 4, Interviewing with a patient (Debrfiring)	Doç. Dr. Esra ÇINAR TANRIVERDİ	PDO-5
+L	20970	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20971	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20971	610	660	P	8	E	1	Medical Pathology	Pathology	Medical Pathology Practice(Cell adaptation)	Prof. Dr. Elif DEMİRCİ	Patoloji Lab.
+L	20971	670	720	P	8	E	1	Medical Pathology	Pathology	Medical Pathology Practice(Acute inflammation)	Prof. Dr. Elif DEMİRCİ	Patoloji Lab.
+L	20971	780	890	T	1		2	Medical Biochemistry	Biochemistry	Obesity	Prof. Dr. Ahmet KIZILTUNÇ	Class 2
+L	20971	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20972	490	720	K	9		4	Social Responsibility Project	Social Responsibility Project	Social Responsibility Project Presentation and Evaluation	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	
+L	20972	780	1010	K	9		4	Social Responsibility Project	Social Responsibility Project	Social Responsibility Project Presentation and Evaluation	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	
+L	20973	490	600	P	1	E	2	Medical Biochemistry	Biochemistry	Determination of alkaline phosphatase in serum	Prof. Dr. Ahmet KIZILTUNÇ	Biyokimya Lab.
+L	20973	610	720	P	4	E	2	Medical Microbiology	Microbiology	Practice (Serological test methods)	Dr. Öğr Üyesi Sümeyra Ebru UMUDUM	Mikrobiyoloji Lab.
+L	20973	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20976	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20976	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 2
+L	20977	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20977	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1

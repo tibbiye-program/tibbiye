@@ -1,0 +1,750 @@
+K	1	20717	20749	Cell - Tissue Sciences-1
+K	2	20752	20777	Cell - Tissue Sciences-2
+K	3	20780	20805	Cell - Tissue Sciences-3
+K	4	20808	20833	Cell - Tissue Sciences-4
+K	5	20850	20896	Cell - Tissue Sciences-5
+K	6	20899	20938	Cell - Tissue Sciences 6 and Basic Properties of Microorganisms
+K	7	20941	20980	Cell - Tissue Sciences 7 and Introduction to Research Methods
+W	20717	1
+W	20724	2
+W	20731	3
+W	20738	4
+W	20745	5
+W	20752	6
+W	20759	7
+W	20766	8
+W	20773	9
+W	20780	10
+W	20787	11
+W	20794	12
+W	20801	13
+W	20808	14
+W	20815	15
+W	20822	16
+W	20829	17
+W	20836	18
+W	20843	19
+W	20850	20
+W	20857	21
+W	20864	22
+W	20871	23
+W	20878	24
+W	20885	25
+W	20892	26
+W	20899	27
+W	20906	28
+W	20913	29
+W	20920	30
+W	20927	31
+W	20934	32
+W	20941	33
+W	20948	34
+W	20955	35
+W	20962	36
+W	20969	37
+W	20976	37
+X	20748	490	1010	1	Pratik	Laboratories	0	
+X	20749	570	720	1	Teorik	Amfi 3	0	
+X	20776	490	1010	2	Pratik	Laboratories	0	
+X	20777	570	720	2	Teorik	Amfi 3	0	
+X	20791	610	660		Atatürk's Principles and History of Turkish Revolution I (Midterm exam-I)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
+X	20791	670	720		Turkish Language (Midterm exam-I)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
+X	20804	490	1010	3	Pratik	Laboratories	0	
+X	20805	570	720	3	Teorik	Amfi 3	0	
+X	20832	490	1010	4	Pratik	Laboratories	0	
+X	20833	570	720	4	Teorik	Amfi 3	0	
+X	20875	610	660		Atatürk's Principles and History of Turkish Revolution I (Midterm exam-II)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
+X	20875	670	720		Turkish Language (Midterm exam-II)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
+X	20895	490	1010	5	Pratik	Laboratories	0	
+X	20896	570	720	5	Teorik	Amfi 3	1	Ders programında saat 09:10–12:00 yazıyor.
+X	20937	490	1010	6	Pratik	Laboratories	0	
+X	20938	810	1010	6	Teorik	Amfi 3	2	Ders programında saat 09:10–12:00 yazıyor. Fakülteden teyit et.
+X	20966	610	660		Atatürk's Principles and History of Turkish Revolution I (Final exam)	Online-DBS	2	Sınav Takvimi sayfasında 15.05.2026 yazıyor. Ders programındaki tarih kullanıldı. Ders programında yer Amfi 1-2 yazıyor.
+X	20966	670	720		Turkish Language (Final exam)	Online-DBS	2	Sınav Takvimi sayfasında 15.05.2026 yazıyor. Ders programındaki tarih kullanıldı. Ders programında yer Amfi 1-2 yazıyor.
+X	20979	490	1010	7	Pratik	Laboratories	0	
+X	20980	570	720	7	Teorik	Amfi 3	1	Ders programında saat 09:10–12:00 yazıyor.
+X	20999	490	1010	YS	Pratik	Laboratories	0	
+X	21000	570	720	YS	Teorik	Amfi 3	0	
+X	21020	490	1010	BS	Pratik	Laboratories	0	
+X	21021	570	720	BS	Teorik	Amfi 3	1	Ders programında yer Amfi 1 yazıyor.
+L	20717	490	540	D	9		1	Orientation Programme	Orientation Programme			Amfi 1
+L	20717	550	600	D	9		1	Orientation Programme	Orientation Programme	*Opening *Welcome Address, Q&A	Prof. Dr. Meltem ALKAN MELİKOĞLU (Tıp Fakültesi Dekanı)	Amfi 1
+L	20717	610	660	D	9		1	Orientation Programme	Orientation Programme	University and Faculty Introduction, Campus Life	Prof. Dr. Ayşenur DOSTBİL, Prof. Dr. Mustafa KARA (Dekan Yardımcıları)	Amfi 1
+L	20717	670	720	D	9		1	Orientation Programme	Orientation Programme	Question and Answer	Prof. Dr. Ayşenur DOSTBİL, Prof. Dr. Mustafa KARA (Dekan Yardımcıları)	Amfi 1
+L	20717	780	830	D	9		1	Orientation Programme	Orientation Programme	Academic Procedures, Systems, Student Services, Departments	Doç. Dr. Esra ÇINAR TANRIVERDİ	Amfi 1
+L	20717	840	890	D	9		1	Orientation Programme	Orientation Programme	Question and Answer	Doç. Dr. Esra ÇINAR TANRIVERDİ	Amfi 1
+L	20717	900	950	D	9		1	Orientation Programme	Orientation Programme	Term 1, Preparatory Class, Exchange Programs	Dr. Öğr. Üyesi Burhan YARAR, Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL, Dr. Öğr. Üyesi Mehmet Akif NAS	Amfi 1
+L	20717	960	1010	D	9		1	Orientation Programme	Orientation Programme	Question and Answer	Dr. Öğr. Üyesi Burhan YARAR, Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL, Dr. Öğr. Üyesi Mehmet Akif NAS	Amfi 1
+L	20718	490	540	T	6		1	Medical Biology	Biology	The cell; definition, prokaryotes, eukaryotes, animal and plant cells	Dr. Öğr. Üyesi Fatih AKDEMİR	Class 1
+L	20718	550	600	T	6		1	Medical Biology	Biology	Cellular organelles; structure and fucntion; structure and function of cell membrane; stucture and function of mitochondria	Dr. Öğr. Üyesi Fatih AKDEMİR	Class 1
+L	20718	610	720	T	1		2	Medical Biochemistry	Biochemistry	Introduction to Biochemistry	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20718	780	890	T	2		2	Histology and Embryology	Histology	Introduction to Histology and Basic Histological Techniques	Prof. Dr. Tuba DEMİRCİ	Class 1
+L	20718	900	1010	T	0		2	Anatomy	Anatomy	Introduction to anatomy	Prof. Dr. Samet KAPAKİN	Class 1
+L	20719	490	540	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20719	550	600	T	7		1	Medical Education	Medical Education	Regulation on Teaching-Learning and Examination of the Faculty, Principles of Implementation	Doç. Dr. Esra ÇINAR TANRIVERDİ	Class 1
+L	20719	610	720	T	1		2	Medical Biochemistry	Biochemistry	Bonud types in biomolecules	Doç. Dr. Esra LALOĞLU	Class 1
+L	20719	780	830	T	1		1	Medical Biochemistry	Biochemistry	Acids - Bases and the pH Concept	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20719	840	890	T	1		1	Medical Biochemistry	Biochemistry	Buffer Sln and Buffer systems of the body	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20719	900	950	T	6		1	Medical Biology	Biology	Cellular organelles; structure and function; ribosome; endoplasmic reticulum; Golgi complex	Dr. Öğr. Üyesi Fatih AKDEMİR	Class 1
+L	20719	960	1010	T	6		1	Medical Biology	Biology	Cellular organelles; structure and function; lisosome; lisosomal diseases; peroxisome and centriole	Dr. Öğr. Üyesi Fatih AKDEMİR	Class 1
+L	20720	490	540	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20720	550	600	T	1		1	Medical Biochemistry	Biochemistry	Water and Hydrogen Bonds	Doç. Dr. Muhammet ÇELİK	Class 1
+L	20720	610	720	T	6		2	Medical Biology	Biology	Biomolecules	Dr. Öğr. Üyesi Fatih AKDEMİR	Class 1
+L	20720	780	830	T	7		1	Family Medicine	Family Medicine	Primary care medicine	Prof. Dr. Yasemin ÇAYIR	Class 1
+L	20720	840	890	T	7		1	Family Medicine	Family Medicine	Definition and Principles of Family Medicine	Prof. Dr. Yasemin ÇAYIR	Class 1
+L	20720	900	1010	T	1		2	Medical Biochemistry	Biochemistry	Aqueous solutions	Doç. Dr. Esra LALOĞLU	Class 1
+L	20721	490	600	P	1	E	2	Medical Biochemistry	Biochemistry	Rules of Laboratory	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20721	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20721	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20721	900	1010	D	7		2	University Elective Course 1 (UEC-1)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20724	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20724	610	720	T	8		2	Behavioral Sciences	Behavioral Sciences	Introduction to behavioral sciences	Doç. Dr. Halil ÖZCAN	Class 1
+L	20724	780	830	T	1		1	Medical Biochemistry	Biochemistry	Organic Functional Groups	Doç. Dr. Muhammet ÇELİK	Class 1
+L	20724	840	890	T	1		1	Medical Biochemistry	Biochemistry	Concept of stereoisomerism	Doç. Dr. Muhammet ÇELİK	Class 1
+L	20724	900	950	T	6		1	Medical Biology	Biology	Nucleus and nucleolus	Dr. Öğr. Üyesi Fatih AKDEMİR	Class 1
+L	20724	960	1010	T	6		1	Medical Biology	Biology	Membrane differentiation: microvillae,cilia, flagella	Dr. Öğr. Üyesi Fatih AKDEMİR	Class 1
+L	20725	490	600	T	2		2	Histology and Embryology	Histology	Histology of Epithelial Tissue (Covering Epithelium)	Prof. Dr. Tuba DEMİRCİ	Class 1
+L	20725	610	720	T	7		2	Medical Education	Medical Education	Corporate identity and physician identity (Flipped Classroom)	Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Class 1
+L	20725	780	890	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Presentation of the histology laboratory)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20725	900	1010	P	1	E	2	Medical Biochemistry	Biochemistry	Lab of Preparation of the solutions	Doç. Dr. Muhammet ÇELİK	Biyokimya Lab.
+L	20726	490	600	T	0		2	Anatomy	Anatomy	Terminology	Dr. Öğr. Üyesi Burhan YARAR	Class 1
+L	20726	610	720	T	8		2	Behavioral Sciences	Behavioral Sciences	Biologic bases of behavior	Doç. Dr. Halil ÖZCAN	Class 1
+L	20726	780	830	T	1		1	Medical Biochemistry	Biochemistry	Peptides	Doç. Dr. Muhammet ÇELİK	Class 1
+L	20726	840	890	T	1		1	Medical Biochemistry	Biochemistry	Biomedical importance of Proteins	Doç. Dr. Muhammet ÇELİK	Class 1
+L	20726	900	950	T	6		1	Medical Biology	Biology	Cell cycle and cell division (mitosis)	Dr. Öğr. Üyesi Fatih AKDEMİR	Class 1
+L	20726	960	1010	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20727	490	600	P	1	E	2	Medical Biochemistry	Biochemistry	Lab of Spectrophotometric measurement	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20727	610	720	T	6		2	Medical Biology	Biology	Intercellular junctions (tight junctions, tight, gap, adherens, and desmosomal junctions)	Dr. Öğr. Üyesi Fatih AKDEMİR	Class 1
+L	20727	780	830	T	1		1	Medical Biochemistry	Biochemistry	Three-Dimensional structure of Proteins	Doç. Dr. Muhammet ÇELİK	Class 1
+L	20727	840	890	T	1		1	Medical Biochemistry	Biochemistry	Structural organisations of Proteins	Doç. Dr. Muhammet ÇELİK	Class 1
+L	20727	900	950	T	1		1	Medical Biochemistry	Biochemistry	Biomedical importance of amino acids and peptides	Doç. Dr. Esra LALOĞLU	Class 1
+L	20727	960	1010	T	1		1	Medical Biochemistry	Biochemistry	structure and properties of amino acids	Doç. Dr. Esra LALOĞLU	Class 1
+L	20728	490	600	T	6		2	Medical Biology	Biology	The cell membrane and its features	Dr. Öğr. Üyesi Fatih AKDEMİR	Class 1
+L	20728	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20728	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20728	900	1010	D	7		2	University Elective Course 1 (UEC-1)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20731	490	540	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20731	550	600	T	2		1	Histology and Embryology	Histology	Histology of Epithelial Tissue (Glandular Epithelium)	Prof. Dr. Tuba DEMİRCİ	Class 1
+L	20731	610	660	T	5		1	Medical History and Deontology	Deontology	Knowledge/ Types of Knowledge	Prof. Dr. Ahmet Nezih KÖK	Class 1
+L	20731	670	720	T	5		1	Medical History and Deontology	Deontology	Social Solidarity	Prof. Dr. Ahmet Nezih KÖK	Class 1
+L	20731	780	890	T	1		2	Medical Biochemistry	Biochemistry	Superseconder structures of proteins	Doç. Dr. Muhammet ÇELİK	Class 1
+L	20731	900	1010	T	6		2	Medical Biology	Biology	Molecular structure of the cell skeleton	Dr. Öğr. Üyesi Fatih AKDEMİR	Class 1
+L	20732	490	540	T	1		1	Medical Biochemistry	Biochemistry	Protein folding	Doç. Dr. Muhammet ÇELİK	Class 1
+L	20732	550	600	T	1		1	Medical Biochemistry	Biochemistry	Structure-function relationship of proteins	Doç. Dr. Muhammet ÇELİK	Class 1
+L	20732	610	660	T	6		1	Medical Biology	Biology	Cell division (meiosis)	Dr. Öğr. Üyesi Fatih AKDEMİR	Class 1
+L	20732	670	720	T	6		1	Medical Biology	Biology	Cell cycle control	Dr. Öğr. Üyesi Fatih AKDEMİR	Class 1
+L	20732	780	830	T	8		1	Behavioral Sciences	Behavioral Sciences	Attention, memory and their disorders	Doç. Dr. Halil ÖZCAN	Class 1
+L	20732	840	890	T	8		1	Behavioral Sciences	Behavioral Sciences	Thought, language, and their disorders	Doç. Dr. Halil ÖZCAN	Class 1
+L	20732	900	1010	P	1	E	2	Medical Biochemistry	Biochemistry	Blood collection and tube introduction	Doç. Dr. Esra LALOĞLU	Biyokimya Lab.
+L	20733	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20733	610	720	T	1		2	Medical Biochemistry	Biochemistry	Hemoglobin and Myoglobin;Structure and function	Doç. Dr. Esra LALOĞLU	Class 1
+L	20733	780	890	P	7	E	2	Medical Education	Medical Education	(MBL) Hand washing , Putting on the Mask and Taking it off	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20733	900	1010	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Covering Epithelium)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20734	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20734	610	720	T	8		2	Behavioral Sciences	Behavioral Sciences	Emotion, mood, anxiety and symptoms	Doç. Dr. Halil ÖZCAN	Class 1
+L	20734	780	890	T	6		2	Medical Biology	Biology	Extracellular matrix	Dr. Öğr. Üyesi Fatih AKDEMİR	Class 1
+L	20734	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20735	490	600	T	5		2	Medical History and Deontology	Deontology	Turkish Medical History	Prof. Dr. Ahmet Nezih KÖK	Class 1
+L	20735	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20735	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20735	900	1010	D	7		2	University Elective Course 1 (UEC-1)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20738	490	540	T	5		1	Medical History and Deontology	Deontology	Medicine (Definition, Aim, Branches)	Prof. Dr. Ahmet Nezih KÖK	Class 1
+L	20738	550	600	T	5		1	Medical History and Deontology	Deontology	Methodology in Medicine (Scientific Method / Clinical Method)	Prof. Dr. Ahmet Nezih KÖK	Class 1
+L	20738	610	720	P	7	E	2	Medical Education	Medical Education	(MBL) Putting on the Sterile Gloves and Taking off the Contaminated Gloves	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20738	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20739	490	540	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20739	550	600	T	5		1	Medical History and Deontology	Deontology	Medicine in Babylonia, Ancient Egypt, Ancient China and Ancient India)	Prof. Dr. Ahmet Nezih KÖK	Class 1
+L	20739	610	720	P	1	E	2	Medical Biochemistry	Biochemistry	Clinical Chemistry Analysis-Routine Laboratory	Doç. Dr. Muhammet ÇELİK	Biyokimya Lab.
+L	20739	780	830	T	8		1	Behavioral Sciences	Behavioral Sciences	Perception and its disorders	Doç. Dr. Halil ÖZCAN	Class 1
+L	20739	840	890	T	8		1	Behavioral Sciences	Behavioral Sciences	Sleep	Doç. Dr. Halil ÖZCAN	Class 1
+L	20739	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20740	490	600	T	5		2	Medical History and Deontology	Deontology	Medicine in Ancient Greece	Prof. Dr. Ahmet Nezih KÖK	Class 1
+L	20740	610	720	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Glandular Epithelium)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20740	780	890	P	1	E	2	Medical Biochemistry	Biochemistry	Preanalytical Errors-Routine Laboratory	Doç. Dr. Esra LALOĞLU	Biyokimya Lab.
+L	20740	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20741	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20741	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20742	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20742	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20742	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20742	900	1010	D	7		2	University Elective Course 1 (UEC-1)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20745	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20745	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20746	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20746	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20747	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20747	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20752	490	540	D	5		1	Coordinator	Coordinator	Evaluation of committee exam	Lecturer	Class 1
+L	20752	550	600	D	5		1	Coordinator	Coordinator	Committee 2 Aims and Objectives	Lecturer	Class 1
+L	20752	610	720	T	7		2	Medical Education	Medical Education	How do I learn? (Flipped Classroom)	Doç. Dr. Esra ÇINAR TANRIVERDİ	Class 1
+L	20752	780	890	T	2		2	Histology and Embryology	Histology	Histology of Connective Tissue	Prof. Dr. Tuba DEMİRCİ	Class 1
+L	20752	900	1010	T	1		2	Medical Biochemistry	Biochemistry	Biochemical Basis of Diseases	Prof. Dr. Nurinnisa ÖZTÜRK	Class 1
+L	20753	490	540	T	8		1	Behavioral Sciences	Behavioral Sciences	Components of mental structure	Dr. Öğr. Üyesi Esat Fahri AYDIN	Class 1
+L	20753	550	660	T	0		2	Anatomy	Anatomy	General information about bones	Doç. Dr. Cengiz ÖZTÜRK	Class 1
+L	20753	670	720	T	5		1	Medical History and Deontology	Deontology	Deontology / Ethics / Law	Prof. Dr. Ahmet Nezih KÖK	Class 1
+L	20753	780	830	T	7		1	Family Medicine	Family Medicine	Clinical case presentation (obesity)	Prof. Dr. Yasemin ÇAYIR	Class 1
+L	20753	840	950	T	0		2	Anatomy	Anatomy	Anatomy of the spine	Prof. Dr. Samet KAPAKİN	Class 1
+L	20753	960	1010	T	2		1	Histology and Embryology	Histology	Histology of Connective Tissue	Prof. Dr. Tuba DEMİRCİ	Class 1
+L	20754	490	540	D	9		1	Conversation with the Dean of the Faculty	Dean talk		Dean of the Faculty of Medicine	Amfi 1
+L	20754	550	600	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20754	610	720	P	0	E	2	Anatomy	Anatomy	Anatomy Practice of the Spine	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20754	780	1010	H	7		4	Day of Republic	Day of Republic			
+L	20755	490	1010	H	7		8	Day of Republic	Day of Republic			
+L	20756	490	600	T	1		2	Medical Biochemistry	Biochemistry	Enzymes and Classification	Doç. Dr. Zafer BAYRAKTUTAN	Class 1
+L	20756	610	720	T	2		2	Medical Genetics	Genetics	Cytogenetic Laboratory Methods	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 1
+L	20756	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20759	490	540	T	0		1	Anatomy	Anatomy	Anatomy of ribs, sternum, and thorax	Dr. Öğr. Üyesi Burhan YARAR	Class 1
+L	20759	550	600	T	0		1	Anatomy	Anatomy	Anatomy of Clavicle and Scapula	Dr. Öğr. Üyesi Burhan YARAR	Class 1
+L	20759	610	720	T	8		2	Behavioral Sciences	Behavioral Sciences	Ego and defense mechanisms	Dr. Öğr. Üyesi Esat Fahri AYDIN	Class 1
+L	20759	780	890	T	1		2	Medical Biochemistry	Biochemistry	Coenzymes and related Vitamins	Doç. Dr. Esra LALOĞLU	Class 1
+L	20759	900	1010	T	1		2	Medical Biochemistry	Biochemistry	Connective tissue biochemistry	Doç. Dr. Nurinnisa ÖZTÜRK	Class 1
+L	20760	490	600	T	2		2	Histology and Embryology	Histology	Histology of Cartilage Tissue	Prof. Dr. Tuba DEMİRCİ	Class 1
+L	20760	610	660	T	5		1	Medical History and Deontology	Deontology	The Concept of Human Rights	Prof. Dr. Ahmet Nezih KÖK	Class 1
+L	20760	670	720	T	5		1	Medical History and Deontology	Deontology	Legal Meaning of the Physician – Patient Relationship	Prof. Dr. Ahmet Nezih KÖK	Class 1
+L	20760	780	890	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Connective Tissue)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20760	900	950	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the ribs, sternum, and thorax	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20760	960	1010	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the clavicle and scapula	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20761	490	600	T	0		2	Anatomy	Anatomy	Pelvis and lower bones (coxa, femur, tibia, fibula)	Uzm. Dr. Melike TAÇCİ	Class 1
+L	20761	610	720	T	5		2	Medical History and Deontology	Deontology	Patient Rights and Legal Statute	Prof. Dr. Ahmet Nezih KÖK	Class 1
+L	20761	780	830	T	0		1	Anatomy	Anatomy	Upper extremity bones (humerus, radius, ulna)	Prof. Dr. Samet KAPAKİN	Class 1
+L	20761	840	890	T	0		1	Anatomy	Anatomy	Upper extremity bones (ossa manus)	Prof. Dr. Samet KAPAKİN	Class 1
+L	20761	900	1010	T	1		2	Medical Biochemistry	Biochemistry	Enzyme Kinetics	Doç. Dr. Muhammet ÇELİK	Class 1
+L	20762	490	540	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the humerus, radius, and ulna	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20762	550	600	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the ossa manus	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20762	610	720	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Cartilage Tissue)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20762	780	890	P	1	E	2	Medical Biochemistry	Biochemistry	Protein Electrophoresis-Rutin Lab	Prof. Dr. Nurinnisa ÖZTÜRK	Biyokimya Lab.
+L	20762	900	950	T	7		1	Medical Education	Medical Education	Continuous professional development (Flipped Classroom)	Doç. Dr. Esra ÇINAR TANRIVERDİ	Class 1
+L	20762	960	1010	T	7		1	Medical Education	Medical Education	Time management (Flipped Classroom)	Doç. Dr. Esra ÇINAR TANRIVERDİ	Class 1
+L	20763	490	600	T	2		2	Medical Genetics	Genetics	Genetics, Introduction	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 1
+L	20763	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20763	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20763	900	1010	D	7		2	University Elective Course 1 (UEC-1)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20766	490	600	T	1		2	Medical Biochemistry	Biochemistry	Enzyme Inhibition	Doç. Dr. Muhammet ÇELİK	Class 1
+L	20766	610	720	T	0		2	Anatomy	Anatomy	Lower extremity bones (ossa pedis)	Doç. Dr. Cengiz ÖZTÜRK	Class 1
+L	20766	780	890	T	2		2	Medical Genetics	Genetics	Nucleic acids structure and Functions	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 1
+L	20766	900	1010	T	2		2	Histology and Embryology	Histology	Histology of Blood Tissue	Prof. Dr. Osman Nuri KELEŞ	Class 1
+L	20767	490	540	T	5		1	Medical History and Deontology	Deontology	Patient Safety and Evidence-Based Medicine	Prof. Dr. Ahmet Nezih KÖK	Class 1
+L	20767	550	600	T	5		1	Medical History and Deontology	Deontology	Health Literacy / Physician Rights	Prof. Dr. Ahmet Nezih KÖK	Class 1
+L	20767	610	720	T	2		2	Medical Genetics	Genetics	DNA replication	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 1
+L	20767	780	890	T	1		2	Medical Biochemistry	Biochemistry	Bone tissue biochemistry	Doç. Dr. Zafer BAYRAKTUTAN	Class 1
+L	20767	900	1010	T	8		2	Behavioral Sciences	Behavioral Sciences	Personality, temper, and character	Dr. Öğr. Üyesi Esat Fahri AYDIN	Class 1
+L	20768	490	600	T	2		2	Medical Genetics	Genetics	Transcription	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 1
+L	20768	610	720	P	1	E	2	Medical Biochemistry	Biochemistry	Hemogram-Sedim Analysis-Routine Laboratory	Prof. Dr. Ahmet KIZILTUNÇ	Biyokimya Lab.
+L	20768	780	890	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Blood Tissue)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20768	900	950	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the coxa, femur, tibia, fibula	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20768	960	1010	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the ossa pedis	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20769	490	600	T	7		2	Medical Education	Medical Education	View and protectionof sexually transmitted diseases HIV (Integrated Session)	Doç. Dr. Esra ÇINAR TANRIVERDİ, Zülal ÖZKURT	Class 1
+L	20769	610	720	T	2		2	Medical Genetics	Genetics	Translation	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 1
+L	20769	780	890	P	1	E	2	Medical Biochemistry	Biochemistry	Coagulation Analysis-Routine Laboratory	Prof. Dr. Nurinnisa ÖZTÜRK	Biyokimya Lab.
+L	20769	900	1010	P	7	E	2	Medical Education	Medical Education	(MBL) Measuring Temperature Via Thermoscan	Doç. Dr. Esra ÇINAR TANRIVERDİ	Klinik Beceri Lab 1
+L	20770	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20770	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20773	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ	Klinik Beceri Lab 1
+L	20773	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ	Klinik Beceri Lab 1
+L	20774	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20774	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20775	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20775	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20780	490	540	D	5		1	Coordinator	Coordinator	Evaluation of committee exam	Lecturer	Class 1
+L	20780	550	600	D	5		1	Coordinator	Coordinator	Committee 3 Aims and Objectives	Lecturer	Class 1
+L	20780	610	720	T	0		2	Anatomy	Anatomy	Neurocranium bones (frontal, parietal, occipital)	Prof. Dr. Samet KAPAKİN	Class 1
+L	20780	780	890	T	7		2	Family Medicine	Family Medicine	Healthy life counseling	Dr. Öğr. Üyesi Suat SİNCAN	Class 1
+L	20780	900	950	T	6		1	Medical Biology	Biology	Stem cell biology	Dr. Öğr. Üyesi Fatih AKDEMİR	Class 1
+L	20780	960	1010	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20781	490	540	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20781	550	600	T	8		1	Behavioral Sciences	Behavioral Sciences	Parent attitudes and child	Doç. Dr. Esen YILDIRIM DEMİRDÖĞEN	Class 1
+L	20781	610	720	T	0		2	Anatomy	Anatomy	Neurocranium bones (temporal,sphenoid,ethmoid)	Prof. Dr. Samet KAPAKİN	Class 1
+L	20781	780	890	T	2		2	Medical Genetics	Genetics	The structure of the Genes and the Genome, DNA package	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 1
+L	20781	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20782	490	540	T	6		1	Medical Biology	Biology	Recombinant DNA technologies	Dr. Öğr. Üyesi Fatih AKDEMİR	Class 1
+L	20782	550	600	T	6		1	Medical Biology	Biology	Control of gene expression	Dr. Öğr. Üyesi Fatih AKDEMİR	Class 1
+L	20782	610	660	T	9		1	Artificial Intelligence	Artificial Intelligence	Introduction to AI and Using AI in Medicine	Prof. Dr. Ahmet YALÇIN	Class 1
+L	20782	670	720	T	9		1	Artificial Intelligence	Artificial Intelligence	Preparation and Processing of Medical Data	Prof. Dr. Ahmet YALÇIN	Class 1
+L	20782	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20783	490	600	T	6		2	Medical Biology	Biology	Cells and Genomes	Prof. Dr. Hasan TÜRKEZ	Class 1
+L	20783	610	660	T	1		1	Medical Biochemistry	Biochemistry	Nucleic Acids : nucleotides and nucleosides	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20783	670	720	T	1		1	Medical Biochemistry	Biochemistry	Nucleic Acids : DNA Assembly	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20783	780	830	T	2		1	Histology and Embryology	Histology	Histology of Bone Tissue	Prof. Dr. Osman Nuri KELEŞ	Class 1
+L	20783	840	890	T	2		1	Histology and Embryology	Histology	Ossification	Prof. Dr. Osman Nuri KELEŞ	Class 1
+L	20783	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20784	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20784	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20784	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20784	900	1010	D	7		2	University Elective Course 1 (UEC-1)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20787	550	600	T	8		1	Behavioral Sciences	Behavioral Sciences	Childhood psychiatric problems	Doç. Dr. Abdullah BOZKURT	Class 1
+L	20787	610	720	T	0		2	Anatomy	Anatomy	Visserocranium bones	Dr. Öğr. Üyesi Burhan YARAR	Class 1
+L	20787	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20788	490	540	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20788	550	600	T	7		1	Family Medicine	Family Medicine	Career Planning (Flipped Classroom)	Dr. Öğr. Üyesi Mehmet Akif NAS	Class 1
+L	20788	610	660	T	5		1	Medical History and Deontology	Deontology	Good Medical Practice / Medical Malpractice	Prof. Dr. Ahmet Nezih KÖK	Class 1
+L	20788	670	720	T	0		1	Anatomy	Anatomy	Visserocranium bones	Dr. Öğr. Üyesi Burhan YARAR	Class 1
+L	20788	780	830	T	1		1	Medical Biochemistry	Biochemistry	Nucleic Acids : RNAs	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20788	840	890	T	1		1	Medical Biochemistry	Biochemistry	The functions of nucleic acids	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20788	900	950	T	7		1	Family Medicine	Family Medicine	Biopsychosocioal approach	Prof. Dr. Yasemin ÇAYIR	Class 1
+L	20788	960	1010	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20789	490	600	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Bone Tissue)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20789	610	660	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the Neurocranium bones	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20789	670	720	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the Visserocranium bones	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20789	780	890	P	1	E	2	Medical Biochemistry	Biochemistry	Urine Analysis-Routine Laboratory	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20789	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20790	490	540	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20790	550	600	T	7		1	Family Medicine	Family Medicine	Medical records	Dr. Öğr. Üyesi Suat SİNCAN	Class 1
+L	20790	610	720	T	6		2	Medical Biology	Biology	Structure and function of HLA	Dr. Öğr. Üyesi Fatih AKDEMİR	Class 1
+L	20790	780	890	T	2		2	Medical Genetics	Genetics	Mutations and Repair Mechanism	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 1
+L	20790	900	950	T	7		1	Family Medicine	Family Medicine	Career Planning (Flipped Classroom)	Dr. Öğr. Üyesi Mehmet Akif NAS	Class 1
+L	20790	960	1010	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20791	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20791	780	890	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20791	900	1010	D	7		2	University Elective Course 1 (UEC-1)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20794	490	540	T	5		1	Medical History and Deontology	Deontology	Physician Responsibility in the Criminal Law	Prof. Dr. Ahmet Nezih KÖK	Class 1
+L	20794	550	600	T	5		1	Medical History and Deontology	Deontology	Physician Responsibility in the Compensation Law	Prof. Dr. Ahmet Nezih KÖK	Class 1
+L	20794	610	720	T	0		2	Anatomy	Anatomy	Head skeleton	Uzm. Dr. Melike TAÇCİ	Class 1
+L	20794	780	830	T	7		1	Family Medicine	Family Medicine	Genogram and family cycle in family medicine	Dr. Öğr. Üyesi Suat SİNCAN	Class 1
+L	20794	840	890	T	7		1	Family Medicine	Family Medicine	Clinical case presentation (Acute appendicitis)	Dr. Öğr. Üyesi Suat SİNCAN	Class 1
+L	20794	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20795	490	540	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20795	550	600	T	7		1	Family Medicine	Family Medicine	Family life cycle and health	Doç. Dr. Mustafa BAYRAKTAR	Class 1
+L	20795	610	720	T	2		2	Medical Genetics	Genetics	Molecular-Cytogenetic Laboratory Methods	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 1
+L	20795	780	890	T	6		2	Medical Biology	Biology	Transplant imunology	Dr. Öğr. Üyesi Fatih AKDEMİR	Class 1
+L	20795	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20796	490	600	T	0		2	Anatomy	Anatomy	Fossa in the skull	Doç. Dr. Cengiz ÖZTÜRK	Class 1
+L	20796	610	660	T	5		1	Medical History and Deontology	Deontology	Health Problems in Turkey and on the World	Prof. Dr. Ahmet Nezih KÖK	Class 1
+L	20796	670	720	T	5		1	Medical History and Deontology	Deontology	Health Organizations in Turkey and on the World	Prof. Dr. Ahmet Nezih KÖK	Class 1
+L	20796	780	890	T	2		2	Medical Genetics	Genetics	Molecular Laboratory Methods	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 1
+L	20796	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20797	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20797	610	660	T	7		1	Family Medicine	Family Medicine	Morbidity patterns in family practice	Dr. Öğr. Üyesi Suat SİNCAN	Class 1
+L	20797	670	720	T	7		1	Family Medicine	Family Medicine	Clinical case presentation (Diabetes)	Dr. Öğr. Üyesi Suat SİNCAN	Class 1
+L	20797	780	890	P	7	E	2	Medical Education	Medical Education	(MBL) Taking a blood sample from fingertip	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20797	900	950	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the head skeleton	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20797	960	1010	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the fossa in the skull	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20798	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20798	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20798	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20798	900	1010	D	7		2	University Elective Course 1 (UEC-1)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20801	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20801	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20802	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20802	780	950	D	7		3	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20802	960	1010	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20803	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20803	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20808	490	540	D	5		1	Coordinator	Coordinator	Evaluation of committee exam	Lecturer	Class 1
+L	20808	550	600	D	5		1	Coordinator	Coordinator	Committee 4 Aims and Objectives	Lecturer	Class 1
+L	20808	610	720	T	3		2	Physiology	Physiology	Homeostasis and body control systems	Doç. Dr. Murat KAYABEKİR	Class 1
+L	20808	780	830	T	6		1	Biophysics	Biophysics	Introduction to Biophysics	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 1
+L	20808	840	890	T	6		1	Biophysics	Biophysics	Fundamental physical variables in biophysics	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 1
+L	20808	900	950	T	1		1	Medical Biochemistry	Biochemistry	Separation of subcellular organelles	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20808	960	1010	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20809	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20809	610	660	T	0		1	Anatomy	Anatomy	General information about joints	Doç. Dr. Cengiz ÖZTÜRK	Class 1
+L	20809	670	720	T	0		1	Anatomy	Anatomy	Immobile joints	Doç. Dr. Cengiz ÖZTÜRK	Class 1
+L	20809	780	830	T	2		1	Medical Genetics	Genetics	Medical Genetics, Introduction	Dr. Öğr. Üyesi Büşra SARUHAN	Class 1
+L	20809	840	890	T	2		1	Medical Genetics	Genetics	Mendel's Genetics	Dr. Öğr. Üyesi Büşra SARUHAN	Class 1
+L	20809	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20810	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20810	610	720	T	1		2	Medical Biochemistry	Biochemistry	Biochemistry of Subcellular organelles	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20810	780	830	T	0		1	Anatomy	Anatomy	Immobile joints	Doç. Dr. Cengiz ÖZTÜRK	Class 1
+L	20810	840	950	T	0		2	Anatomy	Anatomy	Movable joints	Prof. Dr. Samet KAPAKİN	Class 1
+L	20810	960	1010	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20811	490	600	T	3		2	Physiology	Physiology	Signal transmission in the cell	Prof. Dr. Mustafa GÜL	Class 1
+L	20811	610	660	T	6		1	Biophysics	Biophysics	Body fluid volumes and their measurement	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 1
+L	20811	670	720	T	6		1	Biophysics	Biophysics	Equilibrium potential at semi-permiable membranes	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 1
+L	20811	780	890	T	2		2	Medical Genetics	Genetics	Autosomal Dominant Inheritance	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 1
+L	20811	900	1010	T	1		2	Medical Biochemistry	Biochemistry	structure and Function of carbohydrates	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20812	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20812	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20812	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20812	900	1010	D	7		2	University Elective Course 1 (UEC-1)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20815	490	540	T	6		1	Biophysics	Biophysics	Graded potentials	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 1
+L	20815	550	600	T	6		1	Biophysics	Biophysics	Measurement of action potentials	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 1
+L	20815	610	720	T	1		2	Medical Biochemistry	Biochemistry	Proteoglycans, glycoproteins, glycolipids	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20815	780	890	T	0		2	Anatomy	Anatomy	Columna vertabralis and thorax joints	Prof. Dr. Samet KAPAKİN	Class 1
+L	20815	900	1010	T	2		2	Medical Genetics	Genetics	Autosomal Recessive Inheritance	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 1
+L	20816	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20816	610	720	T	3		2	Physiology	Physiology	Receptor physiology	Prof. Dr. Mustafa GÜL	Class 1
+L	20816	780	830	T	8		1	Behavioral Sciences	Behavioral Sciences	Psychopathology ; normality and abnormality	Doç. Dr. Halil ÖZCAN	Class 1
+L	20816	840	890	T	8		1	Behavioral Sciences	Behavioral Sciences	Classification of psychiatric disorders	Doç. Dr. Halil ÖZCAN	Class 1
+L	20816	900	1010	P	0	E	2	Anatomy	Anatomy	Anatomy Practice of the Columna vertabralis and thorax joints	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20817	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20817	610	660	T	0		1	Anatomy	Anatomy	Pelvis joints	Doç. Dr. Cengiz ÖZTÜRK	Class 1
+L	20817	670	720	T	0		1	Anatomy	Anatomy	Upper extremity joints (shoulder, arm)	Uzm. Dr. Melike TAÇCİ	Class 1
+L	20817	780	890	T	2		2	Medical Genetics	Genetics	Sex Linked Inheritance	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 1
+L	20817	900	1010	T	1		2	Medical Biochemistry	Biochemistry	Structure and function of lipids	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20818	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20818	610	720	T	0		2	Anatomy	Anatomy	Upper extremity joints (front arm, hand)	Uzm. Dr. Melike TAÇCİ	Class 1
+L	20818	780	890	P	0	E	2	Anatomy	Anatomy	Anatomy Practice of the Upper extremity joints	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20818	900	1010	P	1	E	2	Medical Biochemistry	Biochemistry	Hormone Analysis-Routine Laboratory	Prof. Dr. Ahmet KIZILTUNÇ	Biyokimya Lab.
+L	20819	490	1010	H	10		8	New Year's Day	New Year's Day			
+L	20822	490	600	T	2		2	Medical Genetics	Genetics	Nontraditional Modes of Inheritance	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 1
+L	20822	610	720	T	0		2	Anatomy	Anatomy	Lower extremity joints (thigh, knee)	Dr. Öğr. Üyesi Burhan YARAR	Class 1
+L	20822	780	830	T	6		1	Biophysics	Biophysics	Radiation physics	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 1
+L	20822	840	890	T	6		1	Biophysics	Biophysics	Radiation safety	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 1
+L	20822	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20823	490	540	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20823	550	600	T	7		1	Family Medicine	Family Medicine	Clinical case presentation (Chest Pain)	Dr. Öğr. Üyesi Suat SİNCAN	Class 1
+L	20823	610	720	T	1		2	Medical Biochemistry	Biochemistry	Structure of Membrane	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20823	780	890	P	0	E	2	Anatomy	Anatomy	Anatomy Practice of the lower extremity joints	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20823	900	1010	T	2		2	Medical Genetics	Genetics	Polygenic and Multifactorial Inheritance	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 1
+L	20824	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20824	610	720	P	7	E	2	Medical Education	Medical Education	Communication in Medical Education-1 (Movie) and Discussion	Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Class 1
+L	20824	780	890	T	2		2	Medical Genetics	Genetics	Mitochondrial Inheritance	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 1
+L	20824	900	950	T	6		1	Biophysics	Biophysics	Electromyography (EMG)	Prof. Dr. Mustafa Erdem SAĞSÖZ	Class 1
+L	20824	960	1010	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20825	490	600	T	0		2	Anatomy	Anatomy	Lower extremity joints (foot)	Dr. Öğr. Üyesi Burhan YARAR	Class 1
+L	20825	610	660	T	1		1	Medical Biochemistry	Biochemistry	Classification of lipids	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20825	670	720	T	1		1	Medical Biochemistry	Biochemistry	Specific functions of lipids	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20825	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20826	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20826	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20826	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20826	900	1010	D	7		2	University Elective Course 1 (UEC-1)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20829	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20829	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20830	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20830	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20831	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20831	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20834	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20835	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20836	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20837	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20838	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20839	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20840	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20841	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20842	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20843	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20844	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20845	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20846	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20847	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20850	490	540	D	5		1	Coordinator	Coordinator	Committee 5 Aims and Objectives	Lecturer	Class 1
+L	20850	550	600	T	7		1	Family Medicine	Family Medicine	Clinical case presentation (Migraine)	Prof. Dr. Yasemin ÇAYIR	Class 1
+L	20850	610	660	T	10		1	Emergency Medicine	Emergency Medicine	Patient transportation techniques	Doç. Dr. İbrahim ÖZLÜ	Class 1
+L	20850	670	720	T	10		1	Emergency Medicine	Emergency Medicine	Management of a Patient with Multiple Trauma	Doç. Dr. İbrahim ÖZLÜ	Class 1
+L	20850	780	890	T	2		2	Histology and Embryology	Histology	Histology of Muscle Tissue	Prof. Dr. Tuba DEMİRCİ	Class 1
+L	20850	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20851	490	600	T	3		2	Physiology	Physiology	Characteristics of cell membrane and transport systems	Doç. Dr. Murat KAYABEKİR	Class 1
+L	20851	610	720	T	0		2	Anatomy	Anatomy	Axilla and Brachial Plexus	Doç. Dr. Cengiz ÖZTÜRK	Class 1
+L	20851	780	830	T	10		1	Emergency Medicine	Emergency Medicine	Basic life support in Adults	Dr. Öğr. Üyesi Fatma TORTUM	Class 1
+L	20851	840	890	T	10		1	Emergency Medicine	Emergency Medicine	Basic life support in Children	Dr. Öğr. Üyesi Fatma TORTUM	Class 1
+L	20851	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20852	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20852	610	720	T	3		2	Physiology	Physiology	Electrophysiology of the cell	Doç. Dr. Murat KAYABEKİR	Class 1
+L	20852	780	830	T	10		1	Emergency Medicine	Emergency Medicine	Basic life support in the Newborn	Dr. Öğr. Üyesi Mevlana GÜL	Class 1
+L	20852	840	890	T	10		1	Emergency Medicine	Emergency Medicine	Basic life support in the Pregnant	Dr. Öğr. Üyesi Ayça ÇALBAY	Class 1
+L	20852	900	1010	P	9	E	2	Medical Informatics Applications	Informatics	Databases in Medicine (PubMed, Web of Science, Scopus, etc.)	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20853	490	540	T	3		1	Physiology	Physiology	Muscle physiology (Skeletal muscle: sliding flaments theory)	Doç. Dr. Murat KAYABEKİR	Class 1
+L	20853	550	600	T	3		1	Physiology	Physiology	Muscle physiology (Skeletal muscle:Neuromuscular transmission)	Doç. Dr. Murat KAYABEKİR	Class 1
+L	20853	610	660	T	0		1	Anatomy	Anatomy	The back and Superficial Back Muscles	Prof. Dr. Samet KAPAKİN	Class 1
+L	20853	670	720	T	0		1	Anatomy	Anatomy	Posterior Aspect of the Shoulder and Arm	Dr. Öğr. Üyesi Burhan YARAR	Class 1
+L	20853	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20854	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20854	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20854	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20854	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20857	490	540	T	0		1	Anatomy	Anatomy	Muscles, General Introduction	Dr. Öğr. Üyesi Burhan YARAR	Class 1
+L	20857	550	600	T	0		1	Anatomy	Anatomy	Peripheral Nerves	Dr. Öğr. Üyesi Burhan YARAR	Class 1
+L	20857	610	660	T	3		1	Physiology	Physiology	Muscle physiology (Skeletal muscle:Excitation-contraction coupling)	Doç. Dr. Murat KAYABEKİR	Class 1
+L	20857	670	720	T	3		1	Physiology	Physiology	Muscle physiology (Smooth muscle)	Doç. Dr. Murat KAYABEKİR	Class 1
+L	20857	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20858	490	540	T	0		1	Anatomy	Anatomy	Anterior Aspect of the Shoulder and Arm	Dr. Öğr. Üyesi Burhan YARAR	Class 1
+L	20858	550	600	T	0		1	Anatomy	Anatomy	Pectoral Region	Uzm. Dr. Melike TAÇCİ	Class 1
+L	20858	610	660	T	3		1	Physiology	Physiology	Muscle physiology (Smooth muscle)	Doç. Dr. Murat KAYABEKİR	Class 1
+L	20858	670	720	T	3		1	Physiology	Physiology	Muscle physiology (Heart muscle)	Doç. Dr. Murat KAYABEKİR	Class 1
+L	20858	780	830	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the Back, shoulder and arm muscles	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20858	840	890	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the pectoral region, axilla, and brachial plexus	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20858	900	1010	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Muscle Tissue)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20859	490	600	D	10		2	Entrepreneurship and Innovation	Entrepreneur.	Entrepreneurship	Doç. Dr. Kamber KAŞALİ	Class 1
+L	20859	610	660	T	3		1	Physiology	Physiology	Muscle physiology (Heart muscle)	Doç. Dr. Murat KAYABEKİR	Class 1
+L	20859	670	720	T	3		1	Physiology	Physiology	The effects of exercise on muscles and skeleton	Doç. Dr. Murat KAYABEKİR	Class 1
+L	20859	780	890	T	0		2	Anatomy	Anatomy	The Flexor Aspect of the Forearm and Fossa Cubiti	Prof. Dr. Samet KAPAKİN	Class 1
+L	20859	900	950	T	10		1	Emergency Medicine	Emergency Medicine	Respiratory act security and open techniques	Doç. Dr. İbrahim ÖZLÜ	Class 1
+L	20859	960	1010	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20860	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20860	610	720	T	0		2	Anatomy	Anatomy	The Extensor Aspect of The Forearm	Doç. Dr. Cengiz ÖZTÜRK	Class 1
+L	20860	780	830	T	3		1	Physiology	Physiology	Factors affecting bone growth	Prof. Dr. Mustafa GÜL	Class 1
+L	20860	840	890	T	3		1	Physiology	Physiology	Physiopathology of the osteoporosis	Prof. Dr. Mustafa GÜL	Class 1
+L	20860	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20861	490	540	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the fossa cubiti and forearm muscles	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20861	550	600	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the hand muscles	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20861	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20861	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20861	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20864	490	540	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20864	550	660	T	3		2	Physiology	Physiology	Physiopathology of the muscle diseases	Doç. Dr. Murat KAYABEKİR	Class 1
+L	20864	670	720	T	10		1	Emergency Medicine	Emergency Medicine	Foreign body aspiration and emergency intervertion	Dr. Öğr. Üyesi Mevlana GÜL	Class 1
+L	20864	780	890	P	3	E	2	Physiology	Physiology	Physiology Practice (Leukocyte count)	Prof. Dr. Mustafa GÜL	Fizyoloji Lab.
+L	20864	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20865	490	600	T	0		2	Anatomy	Anatomy	Anatomy of the Hand	Uzm. Dr. Melike TAÇCİ	Class 1
+L	20865	610	720	T	3		2	Physiology	Physiology	Blood physiology (Blood groups and transfusion)	Prof. Dr. Mustafa GÜL	Class 1
+L	20865	780	830	T	10		1	Emergency Medicine	Emergency Medicine	Carbon monoxide poisoning	Doç. Dr. Ali GÜR	Class 1
+L	20865	840	890	T	10		1	Emergency Medicine	Emergency Medicine	Allergic reactions and anaphylaxis	Doç. Dr. Ali GÜR	Class 1
+L	20865	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20866	490	600	P	3	E	2	Physiology	Physiology	Physiology Practice (Determination of blood groups)	Prof. Dr. Ayhan TANYELİ	Fizyoloji Lab.
+L	20866	610	720	P	9	E	2	Medical Informatics Applications	Informatics	IBM SPSS Statistics 20	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20866	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20867	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20867	610	720	T	3		2	Physiology	Physiology	Blood physiology (erythrocytes)	Prof. Dr. Mustafa GÜL	Class 1
+L	20867	780	890	T	1		2	Medical Biochemistry	Biochemistry	Heart and muscle tissue biochemistry	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20867	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20868	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20868	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20868	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20868	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20871	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20871	610	720	P	9	E	2	Medical Informatics Applications	Informatics	Microsoft Word and Microsoft PowerPoint	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20871	780	890	T	3		2	Physiology	Physiology	Blood physiology (leucocytes)	Prof. Dr. Mustafa GÜL	Class 1
+L	20871	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20872	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20872	610	720	P	3	E	2	Physiology	Physiology	Physiology Practice (Osmotic fragility of erythrocytes)	Prof. Dr. Mustafa GÜL	Fizyoloji Lab.
+L	20872	780	890	P	7	E	2	Medical Education	Medical Education	(MBL) IV access and blood withdrawal skills	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20872	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20873	490	540	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20873	550	600	T	10		1	Emergency Medicine	Emergency Medicine	General approach to toxicity	Dr. Öğr. Üyesi Mevlana GÜL	Class 1
+L	20873	610	720	T	3		2	Physiology	Physiology	Blood physiology (Lymphocytes)	Prof. Dr. Mustafa GÜL	Class 1
+L	20873	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20874	490	540	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20874	550	600	T	10		1	Emergency Medicine	Emergency Medicine	Mushroom poisonings	Dr. Öğr. Üyesi Fatma TORTUM	Class 1
+L	20874	610	720	D	10		2	Entrepreneurship and Innovation	Entrepreneur.	Innovation	Doç. Dr. Kamber KAŞALİ	Class 1
+L	20874	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20875	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20875	780	890	P	3	E	2	Physiology	Physiology	Physiology Practice (Erythrocyte sedimentation rate)	Prof. Dr. Mustafa GÜL	Fizyoloji Lab.
+L	20875	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20878	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20878	610	720	D	10		2	Entrepreneurship and Innovation	Entrepreneur.	National and international funders for Innovative Projects	Doç. Dr. Kamber KAŞALİ	Class 1
+L	20878	780	890	P	9	E	2	Medical Informatics Applications	Informatics	Microsoft Excel	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20878	900	1010	P	3	E	2	Physiology	Physiology	Physiology Practice (Determination of hemoglobin and hematocrit)	Prof. Dr. Mustafa GÜL	Fizyoloji Lab.
+L	20879	490	600	P	7	E	2	Medical Education	Medical Education	Communication in Medical Education-2 (Movie) and Discussion	Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Class 1
+L	20879	610	720	T	3		2	Physiology	Physiology	Blood physiology (Hemostasis and blood coagulation)	Prof. Dr. Mustafa GÜL	Class 1
+L	20879	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20880	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20880	610	720	P	3	E	2	Physiology	Physiology	Physiology Practice (Determination of bleeding and coagulation times)	Doç. Dr. Mustafa Can GÜLER	Fizyoloji Lab.
+L	20880	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20881	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20881	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20882	490	600	P	3	E	2	Physiology	Physiology	Physiology Practice (Peripheral blood smear)	Prof. Dr. Mustafa GÜL	Fizyoloji Lab.
+L	20882	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20882	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20882	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20885	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20885	780	1010	H	5		4	Feast of Ramadan (Arefe)	Feast of Ramadan (Arefe)			
+L	20886	490	1010	H	5		8	Feast of Ramadan	Feast of Ramadan			
+L	20887	490	1010	H	5		8	Feast of Ramadan	Feast of Ramadan			
+L	20888	490	1010	H	5		8	Feast of Ramadan	Feast of Ramadan			
+L	20889	490	540	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20889	570	600	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20889	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20889	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20889	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20891	490	1010	H	9		8	Feast of Medicine	Feast of Medicine			
+L	20892	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20892	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20893	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20893	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20894	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20894	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20899	490	540	D	5		1	Coordinator	Coordinator	Evaluation of committee exam	Lecturer	Class 1
+L	20899	550	600	D	5		1	Coordinator	Coordinator	Committee 6 Aims and Objectives	Lecturer	Class 1
+L	20899	610	720	T	0		2	Anatomy	Anatomy	Gluteal Region	Dr. Öğr. Üyesi Burhan YARAR	Class 1
+L	20899	780	890	T	1		2	Medical Biochemistry	Biochemistry	Energy changes in reactions	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20899	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20900	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20900	610	660	T	4		1	Medical Microbiology	Microbiology	Introduction to microbiology	Prof. Dr. Halil YAZGI	Class 1
+L	20900	670	720	T	4		1	Medical Microbiology	Microbiology	Classification of infectious agents	Prof. Dr. Halil YAZGI	Class 1
+L	20900	780	890	D	10		2	Entrepreneurship and Innovation	Entrepreneur.	Separation of students into groups-determination of project topics	Doç. Dr. Kamber KAŞALİ	Class 1
+L	20900	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20901	490	540	T	0		1	Anatomy	Anatomy	The Lumbosacral Plexus	Dr. Öğr. Üyesi Burhan YARAR	Class 1
+L	20901	550	600	T	0		1	Anatomy	Anatomy	The Anterior and Medial Aspects of the Thigh	Dr. Öğr. Üyesi Burhan YARAR	Class 1
+L	20901	610	660	T	4		1	Medical Microbiology	Microbiology	Bacterial metabolism	Doç. Dr. Özgür ÇELEBİ	Class 1
+L	20901	670	720	T	1		1	Medical Biochemistry	Biochemistry	Energy changes in reactions	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20901	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20902	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20902	610	720	T	4		2	Medical Microbiology	Microbiology	Bacterial cell structure	Prof. Dr. Hakan USLU	Class 1
+L	20902	780	830	T	4		1	Medical Microbiology	Microbiology	Epidemiology in microbiology	Prof. Dr. Muhammet Hamidullah UYANIK	Class 1
+L	20902	840	950	T	1		2	Medical Biochemistry	Biochemistry	Mitochondrial transport systems	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20902	960	1010	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20903	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20903	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20903	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20903	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20906	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20906	610	720	T	1		2	Medical Biochemistry	Biochemistry	Oxidation-reduction reactions	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20906	780	890	T	4		2	Medical Microbiology	Microbiology	Bacterial genetics	Dr. Öğr. Üyesi Sümeyra Ebru UMUDUM	Class 1
+L	20906	900	950	D	10		1	Entrepreneurship and Innovation	Entrepreneur.	Evaluation of the project method and work schedule	Danışman Öğretim Üyesi	Class 1
+L	20906	960	1010	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20907	490	600	T	4		2	Medical Microbiology	Microbiology	Host-parasite relationships and chain of infection	Prof. Dr. Halil YAZGI	Class 1
+L	20907	610	720	T	0		2	Anatomy	Anatomy	Lateral and Posterior Aspect of the Thigh, Popliteal Fossa	Doç. Dr. Cengiz ÖZTÜRK	Class 1
+L	20907	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20908	490	600	T	0		2	Anatomy	Anatomy	Anterior , posteior and lateral aspect of the leg	Uzm. Dr. Melike TAÇCİ	Class 1
+L	20908	610	720	T	1		2	Medical Biochemistry	Biochemistry	Biological oxidation	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20908	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20909	490	600	T	0		2	Anatomy	Anatomy	Muscles of the foot	Doç. Dr. Cengiz ÖZTÜRK	Class 1
+L	20909	610	660	T	1		1	Medical Biochemistry	Biochemistry	Biological oxidation	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20909	670	720	T	1		1	Medical Biochemistry	Biochemistry	Electron transport chain and oxidative phosphorylation	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20909	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20910	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20910	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20910	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20910	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20913	490	600	T	4		2	Medical Microbiology	Microbiology	Microbial flora (microbiota) of the body	Dr. Öğr. Üyesi Sümeyra Ebru UMUDUM	Class 1
+L	20913	610	660	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the gluteal region and lumbosacral plexus	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20913	670	720	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the thigh muscles and popliteal fossa	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20913	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20914	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20914	780	890	P	1	E	2	Medical Biochemistry	Biochemistry	Blood Gas Analysis-Routine Laboratory	Prof. Dr. Nurinnisa ÖZTÜRK	Biyokimya Lab.
+L	20914	900	1010	P	4	E	2	Medical Microbiology	Microbiology	Practice (Lab instruments and equipment, microscope types, sterilization and disinfection)	Dr. Öğr. Üyesi Sümeyra Ebru UMUDUM	Mikrobiyoloji Lab.
+L	20915	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20915	610	660	T	9		1	Artificial Intelligence	Artificial Intelligence	Basic Machine Learning Algorithms	Prof. Dr. Ahmet YALÇIN	Class 1
+L	20915	670	720	T	9		1	Artificial Intelligence	Artificial Intelligence	Deep Learning, Large Language Models, Generative AI and Current Applications in Medicine	Prof. Dr. Ahmet YALÇIN	Class 1
+L	20915	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20916	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20916	610	720	T	4		2	Medical Microbiology	Microbiology	Growth of bacteria, and mediums	Prof. Dr. Halil YAZGI	Class 1
+L	20916	780	890	P	10	E	2	Emergency Medicine	Emergency Medicine	Opening the airway	Dr. Öğr. Üyesi Mevlana GÜL	Klinik Beceri Lab 1
+L	20916	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20917	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20917	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20917	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20917	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20920	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20920	610	720	D	10		2	Entrepreneurship and Innovation	Entrepreneur.	Project feasibility analysis and budget evaluation	Danışman Öğretim Üyesi	Class 1
+L	20920	780	890	T	4		2	Medical Microbiology	Microbiology	Introduction to medical mycology	Prof. Dr. Hakan USLU	Class 1
+L	20920	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20921	490	600	T	1		2	Medical Biochemistry	Biochemistry	Electron transport chain and oxidative phosphorylation	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20921	610	720	T	4		2	Medical Microbiology	Microbiology	Introduction to medical parasitology	Prof. Dr. Hakan USLU	Class 1
+L	20921	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20922	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20922	610	720	P	7	E	2	Medical Education	Medical Education	(MBL) Palpating the Pulse (Radial Artery) and Measuring the Blood Pressure	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20922	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20923	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20923	780	890	T	4		2	Medical Microbiology	Microbiology	Sterilization and disinfection	Prof. Dr. Muhammet Hamidullah UYANIK	Class 1
+L	20923	900	1010	P	4	E	2	Medical Microbiology	Microbiology	Practice (mediums, inoculation methods and coloni structure)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20924	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20924	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20924	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20924	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20927	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20927	780	890	T	2		2	Histology and Embryology	Histology	Histology of Nervous Tissue	Prof. Dr. Osman Nuri KELEŞ	Class 1
+L	20927	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20928	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20928	780	890	P	4	E	2	Medical Microbiology	Microbiology	Practice (Preparation for staining; microscopic examination with and without staining)	Dr. Mahmut UÇAR	Mikrobiyoloji Lab.
+L	20928	900	1010	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Nervous Tissue)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20929	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20929	610	720	D	10		2	Entrepreneurship and Innovation	Entrepreneur.	Finalizing the project to be submitted to the relevant funders	Danışman Öğretim Üyesi	Class 1
+L	20929	780	890	P	10	E	2	Emergency Medicine	Emergency Medicine	Basic life support during cardiac arrest	Dr. Öğr. Üyesi Fatma TORTUM	Klinik Beceri Lab 1
+L	20929	900	950	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the leg muscles	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20929	960	1010	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the foot muscles	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20930	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20930	780	830	T	7		1	Family Medicine	Family Medicine	Clinical case presentation (neonatal jaundice)	Prof. Dr. Yasemin ÇAYIR	Class 1
+L	20930	840	950	T	4		2	Medical Microbiology	Microbiology	Introduction to medical virology	Dr. Öğr. Üyesi Sümeyra Ebru UMUDUM	Class 1
+L	20930	960	1010	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20931	490	1010	H	7		8	National Sovereignty and Children's Day	National Sovereignty and Children's Day			
+L	20934	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20934	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20935	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20935	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20936	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20936	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20939	490	1010	H	7		8	Labor and Solidarity Day	Labor and Solidarity Day			
+L	20941	490	540	D	5		1	Coordinator	Coordinator	Evaluation of committee exam	Lecturer	Class 1
+L	20941	550	600	D	5		1	Coordinator	Coordinator	Committee 7 Aims and Objectives	Lecturer	Class 1
+L	20941	610	660	T	6		1	Public Health	Public Health	Basic Public Health	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Class 1
+L	20941	670	720	T	6		1	Public Health	Public Health	Disease and Health Concept in Society	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Class 1
+L	20941	780	830	T	9		1	Biostatistics	Biostatistics	Introduction to Biostatistics and Data types	Doç. Dr. Kamber KAŞALİ	Class 1
+L	20941	840	890	T	9		1	Biostatistics	Biostatistics	Hypothesis tests and their usage	Doç. Dr. Kamber KAŞALİ	Class 1
+L	20941	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20942	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20942	610	720	T	0		2	Anatomy	Anatomy	Superficial structures of the Face	Prof. Dr. Samet KAPAKİN	Class 1
+L	20942	780	890	T	2		2	Histology and Embryology	Histology	Spermatogenesis	Prof. Dr. Osman Nuri KELEŞ	Class 1
+L	20942	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20943	490	540	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20943	550	660	T	0		2	Anatomy	Anatomy	Muscles of Mastication	Uzm. Dr. Melike TAÇCİ	Class 1
+L	20943	670	720	T	6		1	Public Health	Public Health	Women and Health	Dr. Öğr. Üyesi Aysun ARAS	Class 1
+L	20943	780	830	T	9		1	Biostatistics	Biostatistics	Measures of central tendency	Doç. Dr. Kamber KAŞALİ	Class 1
+L	20943	840	890	T	9		1	Biostatistics	Biostatistics	Measures of central spread	Doç. Dr. Kamber KAŞALİ	Class 1
+L	20943	900	1010	T	2		2	Histology and Embryology	Histology	First and Second Week of Development of an Embryo	Prof. Dr. Osman Nuri KELEŞ	Class 1
+L	20944	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20944	610	720	T	0		2	Anatomy	Anatomy	The Suboccipital Region and Deep Muscles of the Back	Doç. Dr. Cengiz ÖZTÜRK	Class 1
+L	20944	780	830	T	6		1	Public Health	Public Health	Environment and Health Relationship	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Class 1
+L	20944	840	890	T	9		1	Biostatistics	Biostatistics	Theory distributions (normal distribution)	Doç. Dr. Kamber KAŞALİ	Class 1
+L	20944	900	950	T	9		1	Biostatistics	Biostatistics	Other theory distributions	Doç. Dr. Kamber KAŞALİ	Class 1
+L	20944	960	1010	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20945	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20945	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20945	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20945	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20948	490	600	T	2		2	Histology and Embryology	Histology	Oogenesis and Menstrual Cycle	Prof. Dr. Osman Nuri KELEŞ	Class 1
+L	20948	610	660	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the face and muscles of mastication	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20948	670	720	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of The Suboccipital Region and Deep Muscles of the Back	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20948	780	890	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Spermatogenesis-Oogenesis)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20948	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20949	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20949	610	660	T	6		1	Public Health	Public Health	Vaccination Services	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Class 1
+L	20949	670	720	T	6		1	Public Health	Public Health	Child and Health	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Class 1
+L	20949	780	830	T	9		1	Biostatistics	Biostatistics	Study design 1	Doç. Dr. Kamber KAŞALİ	Class 1
+L	20949	840	890	T	9		1	Biostatistics	Biostatistics	Study design 2	Doç. Dr. Kamber KAŞALİ	Class 1
+L	20949	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20950	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20950	610	660	T	6		1	Public Health	Public Health	Control of Infectious Diseases	Dr. Öğr. Üyesi Sinan YILMAZ	Class 1
+L	20950	670	720	T	6		1	Public Health	Public Health	Epidemiology of Chronic Diseases	Dr. Öğr. Üyesi Sinan YILMAZ	Class 1
+L	20950	780	890	T	2		2	Histology and Embryology	Histology	Third Week of Development of an Embryo	Prof. Dr. Tuba DEMİRCİ	Class 1
+L	20950	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20951	490	540	T	9		1	Biostatistics	Biostatistics	Sampling and sampling distribution	Doç. Dr. Kamber KAŞALİ	Class 1
+L	20951	550	600	T	9		1	Biostatistics	Biostatistics	Data conversion and Confidence intervals	Doç. Dr. Kamber KAŞALİ	Class 1
+L	20951	610	720	T	0		2	Anatomy	Anatomy	Anatomy of anterior and lateral aspects of neck	Dr. Öğr. Üyesi Burhan YARAR	Class 1
+L	20951	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20952	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20952	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20952	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20952	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20953	780	1010	H	7		4	Feast of Sacrifice (Arefe)	Feast of Sacrifice (Arefe)			
+L	20954	490	1010	H	7		8	Feast of Sacrifice	Feast of Sacrifice			
+L	20955	490	1010	H	7		8	Feast of Sacrifice	Feast of Sacrifice			
+L	20956	490	1010	H	7		8	Feast of Sacrifice	Feast of Sacrifice			
+L	20957	490	1010	H	7		8	Feast of Sacrifice	Feast of Sacrifice			
+L	20958	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20958	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20959	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20959	610	720	D	5		2	Turkish Language	Turkish Language		Türk Dili Öğr. Üyesi	Class 1
+L	20959	780	890	D	10		2	History of Atatürk's Revolution	Atatürk History		İnk Tar. Öğr. Üyesi	Class 1
+L	20959	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20962	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20962	610	720	T	2		2	Histology and Embryology	Histology	Fetal Membranes, Development of placenta and Twins	Prof. Dr. Osman Nuri KELEŞ	Class 1
+L	20962	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20963	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20963	610	660	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the anterior aspect of the neck	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20963	670	720	P	0	E	1	Anatomy	Anatomy	Anatomy Practice of the lateral aspect of the neck	Dep. of Anatomy all lecturers	Anatomi Lab.3
+L	20963	780	890	T	1		2	Medical Biochemistry	Biochemistry	Free oxygen radicals and lipid peroxidation	Prof. Dr. Ahmet KIZILTUNÇ	Class 1
+L	20963	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20964	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20964	780	830	T	6		1	Public Health	Public Health	Smoking and Health	Dr. Öğr. Üyesi Aysun ARAS	Class 1
+L	20964	840	890	T	7		1	Family Medicine	Family Medicine	Clinical case presentation (Hypertension)	Prof. Dr. Yasemin ÇAYIR	Class 1
+L	20964	900	950	T	9		1	Biostatistics	Biostatistics	Case control studies	Doç. Dr. Kamber KAŞALİ	Class 1
+L	20964	960	1010	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20965	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20965	780	890	T	2		2	Histology and Embryology	Histology	Fourth and Eighth Week of Development of an Embryo	Prof. Dr. Osman Nuri KELEŞ	Class 1
+L	20965	900	1010	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20966	490	600	F	11		2	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20966	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20969	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20969	780	890	T	2		2	Histology and Embryology	Histology	Birth Defects and Teratology	Prof. Dr. Osman Nuri KELEŞ	Class 1
+L	20969	900	950	T	6		1	Public Health	Public Health	Nutrition and health	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Class 1
+L	20969	960	1010	F	11		1	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20970	490	600	P	7	E	2	Medical Education	Medical Education	(MBL) Drug preparation and intramuscular injection skills	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20970	610	720	T	2		2	Histology and Embryology	Histology	Assisted Reproductive Technics	Prof. Dr. Tuba DEMİRCİ	Class 1
+L	20970	780	830	T	9		1	Biostatistics	Biostatistics	Cohort studies	Doç. Dr. Kamber KAŞALİ	Class 1
+L	20970	840	890	T	9		1	Biostatistics	Biostatistics	Clinical studies	Doç. Dr. Kamber KAŞALİ	Class 1
+L	20970	900	1010	P	2	E	2	Histology and Embryology	Histology	Histology Practice (Placenta)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20971	490	720	K	7		4	Enterpreneurship and Innovation Student Congres-5	Congress	Project Presentations and Evaluation	Doç. Dr. Kamber KAŞALİ	
+L	20971	780	1010	K	7		4	Enterpreneurship and Innovation Student Congres-5	Congress	Project Presentations and Evaluation	Doç. Dr. Kamber KAŞALİ	
+L	20972	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20972	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20973	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20973	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20976	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20976	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20977	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20977	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20978	490	720	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1
+L	20978	780	1010	F	11		4	Independent Working Hour	Independent study		Medical education department lecturers and koordinators	Class 1

@@ -1,0 +1,904 @@
+K	1	20717	20749	Hücre - Doku Bilimleri 1
+K	2	20752	20777	Hücre - Doku Bilimleri 2
+K	3	20780	20805	Hücre - Doku Bilimleri 3
+K	4	20808	20833	Hücre - Doku Bilimleri 4
+K	5	20850	20896	Hücre - Doku Bilimleri 5
+K	6	20899	20938	Hücre - Doku Bilimleri 6 ve Mikroorganizmaların Temel Özellikleri
+K	7	20941	20980	Hücre - Doku Bilimleri 7 ve Araştırma Yöntemlerine Giriş
+W	20717	1
+W	20724	2
+W	20731	3
+W	20738	4
+W	20745	5
+W	20752	6
+W	20759	7
+W	20766	8
+W	20773	9
+W	20780	10
+W	20787	11
+W	20794	12
+W	20801	13
+W	20808	14
+W	20815	15
+W	20822	16
+W	20829	17
+W	20836	18
+W	20843	19
+W	20850	20
+W	20857	21
+W	20864	22
+W	20871	23
+W	20878	24
+W	20885	25
+W	20892	26
+W	20899	27
+W	20906	28
+W	20913	29
+W	20920	30
+W	20927	31
+W	20934	32
+W	20941	33
+W	20948	34
+W	20955	35
+W	20962	36
+W	20969	37
+W	20976	37
+X	20741	960	1010		Yabancı Dil Muafiyet Sınavı		0	
+X	20748	490	1010	1	Pratik	Laboratuvarlar	0	
+X	20749	570	720	1	Teorik	Amfi 1-2	0	
+X	20776	490	1010	2	Pratik	Laboratuvarlar	0	
+X	20777	570	720	2	Teorik	Amfi 1-2	0	
+X	20791	610	660		Atatürk İlk.ve İnk.Tar. (I. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
+X	20791	670	720		Türk Dili (I. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
+X	20791	780	830		Yabancı Dil - I (I. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
+X	20804	490	1010	3	Pratik	Laboratuvarlar	0	
+X	20805	570	720	3	Teorik	Amfi 1-2	0	
+X	20832	490	1010	4	Pratik	Laboratuvarlar	0	
+X	20833	570	720	4	Teorik	Amfi 1-2	0	
+X	20875	610	660		Atatürk İlk.ve İnk.Tar. (II. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
+X	20875	670	720		Türk Dili (II. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
+X	20875	780	830		Yabancı Dil - I (II. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
+X	20895	490	1010	5	Pratik	Laboratuvarlar	0	
+X	20896	570	720	5	Teorik	Amfi 1-2	1	Ders programında saat 09:10–12:00 yazıyor.
+X	20937	490	1010	6	Pratik	Laboratuvarlar	0	
+X	20938	810	1010	6	Teorik	Amfi 1-2	2	Ders programında saat 09:10–12:00 yazıyor. Fakülteden teyit et.
+X	20966	610	660		Atatürk İlk.ve İnk.Tar. (Yıl Sonu Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
+X	20966	670	720		Türk Dili (Yıl Sonu Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
+X	20966	780	830		Yabancı Dil - I (Yıl Sonu Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
+X	20979	490	1010	7	Pratik	Laboratuvarlar	0	
+X	20980	570	720	7	Teorik	Amfi 1-2	1	Ders programında saat 09:10–12:00 yazıyor.
+X	20999	490	1010	YS	Pratik	Laboratuvarlar	0	
+X	21000	570	720	YS	Teorik	Amfi 1-2	0	
+X	21020	490	1010	BS	Pratik	Laboratuvarlar	0	
+X	21021	570	720	BS	Teorik	Amfi 1-2	1	Ders programında yer Amfi 1 yazıyor.
+L	20717	490	540	D	5		1	Oryantasyon Programı	Oryantasyon Programı		Oryantasyon Programı	Amfi 1
+L	20717	540	630	D	5		1	Oryantasyon Programı	Oryantasyon Programı	*Açılış *Hoş Geldiniz Konuşması, Soru - Cevap	Prof. Dr. Meltem ALKAN MELİKOĞLU (Tıp Fakültesi Dekanı)	Amfi 1
+L	20717	630	690	D	5		1	Oryantasyon Programı	Oryantasyon Programı	Üniversite - Fakülte Tanıtım Kampüste Yaşam	Prof. Dr. Ayşenur DOSTBİL, Prof. Dr. Mustafa KARA (Dekan Yardımcıları)	Amfi 1
+L	20717	690	720	D	5		1	Oryantasyon Programı	Oryantasyon Programı	Soru - Cevap	Prof. Dr. Ayşenur DOSTBİL, Prof. Dr. Mustafa KARA (Dekan Yardımcıları)	Amfi 1
+L	20717	780	830	D	5		1	Oryantasyon Programı	Oryantasyon Programı	Akademik İşleyiş, Sistemler, Öğrenci İşleri, Bölümler	Doç. Dr. Esra ÇINAR TANRIVERDİ	Amfi 1
+L	20717	840	870	D	5		1	Oryantasyon Programı	Oryantasyon Programı	Soru - Cevap	Doç. Dr. Esra ÇINAR TANRIVERDİ	Amfi 1
+L	20717	900	960	D	5		1	Oryantasyon Programı	Oryantasyon Programı	Dönem 1, Hazırlık Sınıfı, Değişim Programları	Dr. Öğr. Üyesi Burhan YARAR, Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL, Dr. Öğr. Üyesi Mehmet Akif NAS	Amfi 1
+L	20717	960	990	D	5		1	Oryantasyon Programı	Oryantasyon Programı	Soru - Cevap	Dr. Öğr. Üyesi Burhan YARAR, Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL, Dr. Öğr. Üyesi Mehmet Akif NAS	Amfi 1
+L	20718	490	600	T	0		2	Anatomi	Anatomi	Anatomiye Giriş	Prof. Dr. Samet KAPAKİN	Amfi 1
+L	20718	610	660	T	6		1	Tıbbi Biyoloji	Biyoloji	Hücre; Tanımı, Prokaryotik ve Ökaryotik Hücreler Bitkisel ve Hayvansal Hücreler	Prof. Dr. Eda BALKAN	Amfi 1
+L	20718	670	720	T	6		1	Tıbbi Biyoloji	Biyoloji	Hücre Organelleri; Yapı ve Fonksiyonu Hücre Membranı Yapısı ve Fonksiyonu; Mikotondrium Yapısı ve Fonksiyonu	Prof. Dr. Eda BALKAN	Amfi 1
+L	20718	780	890	T	1		2	Tıbbi Biyokimya	Biyokimya	Biyokimyaya giriş	Prof. Dr. Ahmet KIZILTUNÇ	Amfi 1
+L	20718	900	1010	T	8		2	Davranış Bilimleri	Davranış Bilimleri	Davranış bilimlerine giriş	Doç. Dr. Fatma TUYGAR OKUTUCU	Amfi 1
+L	20719	490	600	T	1		2	Tıbbi Biyokimya	Biyokimya	Biyomoleküllerdeki bağ çeşitleri	Doç. Dr. Esra LALOĞLU	Amfi 1
+L	20719	610	720	T	0		2	Anatomi	Anatomi	Terminoloji	Doç. Dr. Cengiz ÖZTÜRK	Amfi 1
+L	20719	780	830	T	1		1	Tıbbi Biyokimya	Biyokimya	Su ve hidrojen bağları	Doç. Dr. Muhammet ÇELİK	Amfi 1
+L	20719	840	890	T	1		1	Tıbbi Biyokimya	Biyokimya	Asit-Baz-pH kavramı	Doç. Dr. Muhammet ÇELİK	Amfi 1
+L	20719	900	1010	T	6		2	Tıbbi Biyoloji	Biyoloji	Biyomoleküller	Prof. Dr. Hasan DOĞAN	Amfi 1
+L	20720	490	600	P	1	A	2	Tıbbi Biyokimya	Biyokimya	Labaratuvar kuralları ve malzeme tanıtımı	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20720	610	720	P	1	B	2	Tıbbi Biyokimya	Biyokimya	Labaratuvar kuralları ve malzeme tanıtımı	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20720	780	890	P	1	C	2	Tıbbi Biyokimya	Biyokimya	Labaratuvar kuralları ve malzeme tanıtımı	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20720	900	1010	P	1	D	2	Tıbbi Biyokimya	Biyokimya	Labaratuvar kuralları ve malzeme tanıtımı	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20721	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20721	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20721	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20721	900	1010	D	7		2	Üniversite Seçmeli Ders-1 (ÜSD-1)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20724	490	600	T	2		2	Histoloji ve Embriyoloji	Histoloji	Histolojiye Giriş ve Teknikler	Prof. Dr. Tuba DEMİRCİ	Amfi 1
+L	20724	610	660	T	1		1	Tıbbi Biyokimya	Biyokimya	Tampon çözeltiler ve biyolojik tampon sistemleri	Doç. Dr. Muhammet ÇELİK	Amfi 1
+L	20724	670	720	T	1		1	Tıbbi Biyokimya	Biyokimya	Organik Fonksiyonel Gruplar	Doç. Dr. Muhammet ÇELİK	Amfi 1
+L	20724	780	890	T	6		2	Tıbbi Biyoloji	Biyoloji	Hücre membranı ve özellikleri	Prof. Dr. Eda BALKAN	Amfi 1
+L	20724	900	950	T	1		1	Tıbbi Biyokimya	Biyokimya	Amino asit ve peptitlerin biyomedikal önemi	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20724	960	1010	T	1		1	Tıbbi Biyokimya	Biyokimya	Amino asitlerin Yapı ve Özellikleri	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20725	490	540	T	1		1	Tıbbi Biyokimya	Biyokimya	Steroizomeri Kavramı	Doç. Dr. Muhammet ÇELİK	Amfi 1
+L	20725	550	600	T	5		1	Tıp Tarihi ve Deontoloji	Deontoloji	Bilgi/Bilgi Çeşitleri	Prof. Dr. Ahmet Nezih KÖK	Amfi 1
+L	20725	610	660	T	1		1	Tıbbi Biyokimya	Biyokimya	Peptitler	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20725	670	720	T	1		1	Tıbbi Biyokimya	Biyokimya	Proteinlerin biyomedikal önemi	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20725	780	830	T	6		1	Tıbbi Biyoloji	Biyoloji	Lipid protein biyosentezi ve hücre içi trafiği	Prof. Dr. Eda BALKAN	Amfi 1
+L	20725	840	890	T	6		1	Tıbbi Biyoloji	Biyoloji	Nukleus ve Nukleolus	Prof. Dr. Eda BALKAN	Amfi 1
+L	20725	900	1010	T	1		2	Tıbbi Biyokimya	Biyokimya	Sulu çözeltiler	Doç. Dr. Esra LALOĞLU	Amfi 1
+L	20726	490	600	P	2	D	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Histoloji laboratuvarının tanıtımı)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20726	490	600	P	1	C	2	Tıbbi Biyokimya	Biyokimya	Çözelti hazırlama Laboratuvarı	Prof. Dr. Ahmet KIZILTUNÇ	Biyokimya Lab.
+L	20726	610	720	P	2	C	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Histoloji laboratuvarının tanıtımı)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20726	610	720	P	1	D	2	Tıbbi Biyokimya	Biyokimya	Çözelti hazırlama Laboratuvarı	Prof. Dr. Ahmet KIZILTUNÇ	Biyokimya Lab.
+L	20726	780	890	P	2	B	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Histoloji laboratuvarının tanıtımı)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20726	780	890	P	1	A	2	Tıbbi Biyokimya	Biyokimya	Çözelti hazırlama Laboratuvarı	Prof. Dr. Ahmet KIZILTUNÇ	Biyokimya Lab.
+L	20726	900	1010	P	2	A	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Histoloji laboratuvarının tanıtımı)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20726	900	1010	P	1	B	2	Tıbbi Biyokimya	Biyokimya	Çözelti hazırlama Laboratuvarı	Prof. Dr. Ahmet KIZILTUNÇ	Biyokimya Lab.
+L	20727	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20727	550	600	T	7		1	Tıp Eğitimi	Tıp Eğitimi	Fakültemizin Eğitim-Öğretim ve Sınav Yönetmeliği, Uygulama Esasları	Doç. Dr. Esra ÇINAR TANRIVERDİ	Amfi 1
+L	20727	610	660	T	6		1	Tıbbi Biyoloji	Biyoloji	Hücre Organelleri; Yapı ve Fonksiyonu Ribozom, Endoplazmik Retikulum (Düz ve Granüllü), Golgi kompleksi	Prof. Dr. Eda BALKAN	Amfi 1
+L	20727	670	720	T	6		1	Tıbbi Biyoloji	Biyoloji	Hücre Organelleri; Yapı ve Fonksiyonu Lizozom-lizazomal Hastalıklar, peroksizom ve sentriol	Prof. Dr. Eda BALKAN	Amfi 1
+L	20727	780	830	T	1		1	Tıbbi Biyokimya	Biyokimya	Proteinlerin üç boyutlu yapısı	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20727	840	890	T	1		1	Tıbbi Biyokimya	Biyokimya	Proteinlerde yapısal organizazyon	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20727	900	1010	T	2		2	Histoloji ve Embriyoloji	Histoloji	Epitel Doku (Örtü epiteli) Histolojisi	Prof. Dr. Tuba DEMİRCİ	Amfi 1
+L	20728	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20728	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20728	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20728	900	1010	D	7		2	Üniversite Seçmeli Ders-1 (ÜSD-1)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20731	490	600	P	1	A	2	Tıbbi Biyokimya	Biyokimya	Spektrofotometrik ölçüm Laboratuvarı	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20731	490	600	P	7	B	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) El Yıkama, Maske, Bone Takma ve Çıkarma Becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20731	610	720	P	1	B	2	Tıbbi Biyokimya	Biyokimya	Spektrofotometrik ölçüm Laboratuvarı	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20731	610	720	P	7	A	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) El Yıkama, Maske, Bone Takma ve Çıkarma Becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20731	780	890	P	1	C	2	Tıbbi Biyokimya	Biyokimya	Spektrofotometrik ölçüm Laboratuvarı	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20731	780	890	P	7	D	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) El Yıkama, Maske, Bone Takma ve Çıkarma Becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20731	900	1010	P	1	D	2	Tıbbi Biyokimya	Biyokimya	Spektrofotometrik ölçüm Laboratuvarı	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20731	900	1010	P	7	C	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) El Yıkama, Maske, Bone Takma ve Çıkarma Becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20732	490	540	T	5		1	Tıp Tarihi ve Deontoloji	Deontoloji	Sosyal Dayanışma Kavramı	Prof. Dr. Ahmet Nezih KÖK	Amfi 1
+L	20732	550	600	T	5		1	Tıp Tarihi ve Deontoloji	Deontoloji	Tıpta Metodoloji (Bilimsel ve Klinik Yöntem)	Prof. Dr. Ahmet Nezih KÖK	Amfi 1
+L	20732	610	660	T	6		1	Tıbbi Biyoloji	Biyoloji	Hücre Döngüsü ve Hücre bölünmesi (mitoz)	Prof. Dr. Hasan DOĞAN	Amfi 1
+L	20732	670	720	T	6		1	Tıbbi Biyoloji	Biyoloji	Hücre siklusunun kontrolü	Prof. Dr. Hasan DOĞAN	Amfi 1
+L	20732	780	890	T	1		2	Tıbbi Biyokimya	Biyokimya	Proteinlerde supersekonder yapılar	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20732	900	1010	T	8		2	Davranış Bilimleri	Davranış Bilimleri	Davranışın biyolojik kökenleri	Doç. Dr. Fatma TUYGAR OKUTUCU	Amfi 1
+L	20733	490	600	T	7		2	Tıp Eğitimi	Tıp Eğitimi	Kurum kimliği ve Hekim Kimliği (Ters Yüz Sınıf Uygulaması)	Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Amfi 1
+L	20733	610	720	T	6		2	Tıbbi Biyoloji	Biyoloji	Hücre iskeletinin moleküler yapısı	Prof. Dr. Eda BALKAN	Amfi 1
+L	20733	780	830	T	7		1	Aile Hekimliği	Aile Hekimliği	Aile Hekimliğinin Tanımı ve Temel Özellikleri	Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL	Amfi 1
+L	20733	840	890	T	8		1	Davranış Bilimleri	Davranış Bilimleri	Dikkat, bellek ve bozuklukları	Doç. Dr. Fatma TUYGAR OKUTUCU	Amfi 1
+L	20733	900	950	T	6		1	Tıbbi Biyoloji	Biyoloji	Hücre Bölünmesi (Mayoz)	Prof. Dr. Hasan DOĞAN	Amfi 1
+L	20733	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20734	490	600	P	2	D	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Örtü Epiteli)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20734	490	600	P	1	C	2	Tıbbi Biyokimya	Biyokimya	Tüp tanıtımı ve Serum Plazma ayrılması Laboratuvarı	Doç. Dr. Esra LALOĞLU	Biyokimya Lab.
+L	20734	610	720	P	2	C	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Örtü Epiteli)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20734	610	720	P	1	D	2	Tıbbi Biyokimya	Biyokimya	Tüp tanıtımı ve Serum Plazma ayrılması Laboratuvarı	Doç. Dr. Esra LALOĞLU	Biyokimya Lab.
+L	20734	780	890	P	2	B	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Örtü Epiteli)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20734	780	890	P	1	A	2	Tıbbi Biyokimya	Biyokimya	Tüp tanıtımı ve Serum Plazma ayrılması Laboratuvarı	Doç. Dr. Esra LALOĞLU	Biyokimya Lab.
+L	20734	900	1010	P	2	A	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Örtü Epiteli)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20734	900	1010	P	1	B	2	Tıbbi Biyokimya	Biyokimya	Tüp tanıtımı ve Serum Plazma ayrılması Laboratuvarı	Doç. Dr. Esra LALOĞLU	Biyokimya Lab.
+L	20735	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20735	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20735	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20735	900	1010	D	7		2	Üniversite Seçmeli Ders-1 (ÜSD-1)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20738	490	540	T	8		1	Davranış Bilimleri	Davranış Bilimleri	Uyku	Doç. Dr. Ömer Faruk UYGUR	Amfi 1
+L	20738	550	600	T	7		1	Aile Hekimliği	Aile Hekimliği	Birinci basamak hekimliği	Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL	Amfi 1
+L	20738	610	660	T	5		1	Tıp Tarihi ve Deontoloji	Deontoloji	Dünya Tıp Tarihi (Eski Babil, Eski Hint, Eski Mısır, Eski Çin Tıbbı)	Prof. Dr. Ahmet Nezih KÖK	Amfi 1
+L	20738	670	720	T	5		1	Tıp Tarihi ve Deontoloji	Deontoloji	Tıp (Tanım, Amaç, Sınıflama)	Prof. Dr. Ahmet Nezih KÖK	Amfi 1
+L	20738	780	830	T	1		1	Tıbbi Biyokimya	Biyokimya	Protein katlanması	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20738	840	890	T	1		1	Tıbbi Biyokimya	Biyokimya	Proteinlerde yapı-fonksiyon ilişkisi	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20738	900	950	T	2		1	Histoloji ve Embriyoloji	Histoloji	Epitel Doku (Salgı epiteli) Histolojisi	Prof. Dr. Tuba DEMİRCİ	Amfi 1
+L	20738	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20739	490	540	T	8		1	Davranış Bilimleri	Davranış Bilimleri	Algılama ve bozuklukları	Doç. Dr. Fatma TUYGAR OKUTUCU	Amfi 1
+L	20739	550	600	T	8		1	Davranış Bilimleri	Davranış Bilimleri	Düşünce, dil ve bozuklukları	Doç. Dr. Fatma TUYGAR OKUTUCU	Amfi 1
+L	20739	610	720	T	5		2	Tıp Tarihi ve Deontoloji	Deontoloji	Dünya Tıp Tarihi (Eski Yunan Tıbbı)	Prof. Dr. Ahmet Nezih KÖK	Amfi 1
+L	20739	780	890	T	6		2	Tıbbi Biyoloji	Biyoloji	Ekstrasellüler matriks	Prof. Dr. Hasan DOĞAN	Amfi 1
+L	20739	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20740	490	600	T	1		2	Tıbbi Biyokimya	Biyokimya	Hemoglobin ve Miyoglobin: Yapı ve Fonksiyon	Doç. Dr. Esra LALOĞLU	Amfi 1
+L	20740	610	720	T	5		2	Tıp Tarihi ve Deontoloji	Deontoloji	Türk Tıp Tarihi	Prof. Dr. Ahmet Nezih KÖK	Amfi 1
+L	20740	780	890	T	6		2	Tıbbi Biyoloji	Biyoloji	Hücreler arası bağlantılar (hücre adezyon molekülleri)	Prof. Dr. Hasan DOĞAN	Amfi 1
+L	20740	900	1010	T	8		2	Davranış Bilimleri	Davranış Bilimleri	Duygu, duygudurum, anksiyete ve belirtileri	Doç. Dr. Fatma TUYGAR OKUTUCU	Amfi 1
+L	20741	490	600	P	2	C	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Salgı Epiteli)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20741	490	600	P	1	A	2	Tıbbi Biyokimya	Biyokimya	Klinik Kimya Analizleri-Rutin Laboratuvar	Doç. Dr. Muhammet ÇELİK	Biyokimya Lab.
+L	20741	490	600	P	7	B	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Steril Eldiven Giyme ve Kullanılmış Eldiveni Çıkarma Becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20741	610	720	P	2	D	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Salgı Epiteli)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20741	610	720	P	1	B	2	Tıbbi Biyokimya	Biyokimya	Klinik Kimya Analizleri-Rutin Laboratuvar	Doç. Dr. Muhammet ÇELİK	Biyokimya Lab.
+L	20741	610	720	P	7	A	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Steril Eldiven Giyme ve Kullanılmış Eldiveni Çıkarma Becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20741	780	890	P	2	A	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Salgı Epiteli)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20741	780	890	P	1	C	2	Tıbbi Biyokimya	Biyokimya	Klinik Kimya Analizleri-Rutin Laboratuvar	Doç. Dr. Muhammet ÇELİK	Biyokimya Lab.
+L	20741	780	890	P	7	D	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Steril Eldiven Giyme ve Kullanılmış Eldiveni Çıkarma Becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20741	900	1010	P	2	B	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Salgı Epiteli)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20741	900	1010	P	1	D	2	Tıbbi Biyokimya	Biyokimya	Klinik Kimya Analizleri-Rutin Laboratuvar	Doç. Dr. Muhammet ÇELİK	Biyokimya Lab.
+L	20741	900	1010	P	7	C	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Steril Eldiven Giyme ve Kullanılmış Eldiveni Çıkarma Becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20742	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20742	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20742	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20742	900	1010	D	7		2	Üniversite Seçmeli Ders-1 (ÜSD-1)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20745	490	600	P	1	D	2	Tıbbi Biyokimya	Biyokimya	Preanalitik Hatalar-Rutin Laboratuvar	Doç. Dr. Esra LALOĞLU	Biyokimya Lab.
+L	20745	610	720	P	1	C	2	Tıbbi Biyokimya	Biyokimya	Preanalitik Hatalar-Rutin Laboratuvar	Doç. Dr. Esra LALOĞLU	Biyokimya Lab.
+L	20745	780	890	P	1	B	2	Tıbbi Biyokimya	Biyokimya	Preanalitik Hatalar-Rutin Laboratuvar	Doç. Dr. Esra LALOĞLU	Biyokimya Lab.
+L	20745	900	1010	P	1	A	2	Tıbbi Biyokimya	Biyokimya	Preanalitik Hatalar-Rutin Laboratuvar	Doç. Dr. Esra LALOĞLU	Biyokimya Lab.
+L	20746	490	720	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20746	780	1010	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20747	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20747	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20752	490	540	D	10		1	Koordinatör	Koordinatör	Kurul sınavının tartışılması	Kurul eğiticileri	Amfi 1
+L	20752	550	600	D	10		1	Koordinatör	Koordinatör	Kurul-2 Amaç ve Hedefleri	Kurul eğiticileri	Amfi 1
+L	20752	610	720	T	8		2	Davranış Bilimleri	Davranış Bilimleri	Benlik ve savunma mekanizmaları	Doç. Dr. Ömer Faruk UYGUR	Amfi 1
+L	20752	780	890	T	0		2	Anatomi	Anatomi	Columna Vertebralis Anatomisi	Prof. Dr. Samet KAPAKİN	Amfi 1
+L	20752	900	1010	T	7		2	Tıp Eğitimi	Tıp Eğitimi	Ben nasıl öğrenirim? (Ters Yüz Sınıf Uygulaması)	Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Amfi 1
+L	20753	490	600	T	1		2	Tıbbi Biyokimya	Biyokimya	Enzimler ve Sınıflandırılması	Doç. Dr. Zafer BAYRAKTUTAN	Amfi 1
+L	20753	610	720	T	2		2	Tıbbi Genetik	Genetik	Genetiğe giriş	Prof. Dr. Abdulgani TATAR	Amfi 1
+L	20753	780	890	T	0		2	Anatomi	Anatomi	Kemikler hakkında genel bilgiler	Doç. Dr. Cengiz ÖZTÜRK	Amfi 1
+L	20753	900	1010	T	1		2	Tıbbi Biyokimya	Biyokimya	Koenzimler ve ilgili vitaminler	Doç. Dr. Esra LALOĞLU	Amfi 1
+L	20754	490	540	D	5		1	Fakültemiz Dekanı ile Söyleşi	Dekan söyleşisi		Tıp Fakültesi Dekanı	Amfi 1
+L	20754	550	660	T	2		2	Tıbbi Genetik	Genetik	Nükleik asitlerin yapısı ve fonksiyonu	Prof. Dr. Abdulgani TATAR	Amfi 1
+L	20754	670	720	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20754	780	1010	H	5		4	Cumhuriyet Bayramı	Cumhuriyet Bayramı			
+L	20755	490	1010	H	5		8	Cumhuriyet Bayramı	Cumhuriyet Bayramı			
+L	20756	490	600	P	0	A	2	Anatomi	Anatomi	Anatomi Pratik (Columna Vertebralis)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20756	610	720	P	0	B	2	Anatomi	Anatomi	Anatomi Pratik (Columna Vertebralis)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20756	780	890	P	0	C	2	Anatomi	Anatomi	Anatomi Pratik (Columna Vertebralis)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20756	900	1010	P	0	D	2	Anatomi	Anatomi	Anatomi Pratik (Columna Vertebralis)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20759	490	540	T	0		1	Anatomi	Anatomi	Üst ekstremite kemikleri (humerus, radius, ulna)	Prof. Dr. Samet KAPAKİN	Amfi 1
+L	20759	550	600	T	0		1	Anatomi	Anatomi	Üst ekstremite kemikleri (ossa manus)	Prof. Dr. Samet KAPAKİN	Amfi 1
+L	20759	610	720	T	1		2	Tıbbi Biyokimya	Biyokimya	Enzim Kinetiği	Doç. Dr. Muhammet ÇELİK	Amfi 1
+L	20759	780	830	T	0		1	Anatomi	Anatomi	Costa, sternum, thorax anatomisi	Dr. Öğr. Üyesi Burhan YARAR	Amfi 1
+L	20759	840	890	T	0		1	Anatomi	Anatomi	Clavicula, scapula anatomisi	Dr. Öğr. Üyesi Burhan YARAR	Amfi 1
+L	20759	900	1010	T	2		2	Histoloji ve Embriyoloji	Histoloji	Bağ Doku Histolojisi	Prof. Dr. Tuba DEMİRCİ	Amfi 1
+L	20760	490	540	T	7		1	Aile Hekimliği	Aile Hekimliği	Klinik vaka sunumu (Obezite)	Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL	Amfi 1
+L	20760	550	600	T	5		1	Tıp Tarihi ve Deontoloji	Deontoloji	Deontoloji-Etik-Hukuk Kavramları	Prof. Dr. Ahmet Nezih KÖK	Amfi 1
+L	20760	610	720	T	1		2	Tıbbi Biyokimya	Biyokimya	Enzim İnhibisyonu	Doç. Dr. Muhammet ÇELİK	Amfi 1
+L	20760	780	830	T	8		1	Davranış Bilimleri	Davranış Bilimleri	Ruhsal yapının bileşenleri	Doç. Dr. Ömer Faruk UYGUR	Amfi 1
+L	20760	840	950	T	2		2	Tıbbi Genetik	Genetik	DNA'nın replikasyonu	Prof. Dr. Abdulgani TATAR	Amfi 1
+L	20760	960	1010	T	2		1	Histoloji ve Embriyoloji	Histoloji	Bağ Doku Histolojisi	Prof. Dr. Tuba DEMİRCİ	Amfi 1
+L	20761	490	540	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik (Costa, sternum, thorax)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20761	490	600	P	2	D	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Bağ Doku)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20761	550	600	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik (clavicula, scapula)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20761	610	660	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik (Costa, sternum, thorax)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20761	610	720	P	2	C	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Bağ Doku)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20761	670	720	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik (clavicula, scapula)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20761	780	830	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik (Costa, sternum, thorax)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20761	780	890	P	2	B	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Bağ Doku)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20761	840	890	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik (clavicula, scapula)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20761	900	950	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik (Costa, sternum, thorax)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20761	900	1010	P	2	A	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Bağ Doku)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20761	960	1010	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik (clavicula, scapula)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20762	490	600	T	2		2	Histoloji ve Embriyoloji	Histoloji	Kıkırdak Doku Histolojisi	Prof. Dr. Tuba DEMİRCİ	Amfi 1
+L	20762	610	660	T	5		1	Tıp Tarihi ve Deontoloji	Deontoloji	İnsan Hakları Kavramı	Prof. Dr. Ahmet Nezih KÖK	Amfi 1
+L	20762	670	720	T	5		1	Tıp Tarihi ve Deontoloji	Deontoloji	Hekim Hasta İlişkisinin Hukuki Anlamı	Prof. Dr. Ahmet Nezih KÖK	Amfi 1
+L	20762	780	890	T	2		2	Tıbbi Genetik	Genetik	DNA'nın transkripsiyonu	Prof. Dr. Abdulgani TATAR	Amfi 1
+L	20762	900	1010	T	1		2	Tıbbi Biyokimya	Biyokimya	Bağ dokusu biyokimyası	Doç. Dr. Muhammet ÇELİK	Amfi 1
+L	20763	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20763	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20763	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20763	900	1010	D	7		2	Üniversite Seçmeli Ders-1 (ÜSD-1)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20766	490	600	T	0		2	Anatomi	Anatomi	Pelvis ve alt ekstremite kemikleri (coxa, femur, tibia, fibula)	Uzm. Dr. Melike TAÇCİ	Amfi 1
+L	20766	610	720	T	5		2	Tıp Tarihi ve Deontoloji	Deontoloji	Hasta Hakları Kavramı ve Hukuki Mevzuat	Prof. Dr. Ahmet Nezih KÖK	Amfi 1
+L	20766	780	890	T	7		2	Tıp Eğitimi	Tıp Eğitimi	Cinsel yolla bulaşan hastalıklara bakış ve korunma HIV (Entegre Oturum)	Doç. Dr. Esra ÇINAR TANRIVERDİ, Prof. Dr. Zülal ÖZKURT	Amfi 1
+L	20766	900	1010	T	1		2	Tıbbi Biyokimya	Biyokimya	Kemik doku biyokimyası	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20767	490	600	P	1	A	2	Tıbbi Biyokimya	Biyokimya	Protein Elektroforezi-Rutin Lab	Prof. Dr. Nurinnisa ÖZTÜRK	Biyokimya Lab.
+L	20767	490	600	P	7	B	2	Tıp Eğitimi	Tıp Eğitimi	Beden sıcaklığını ölçme becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20767	610	720	P	1	B	2	Tıbbi Biyokimya	Biyokimya	Protein Elektroforezi-Rutin Lab	Prof. Dr. Nurinnisa ÖZTÜRK	Biyokimya Lab.
+L	20767	610	720	P	7	A	2	Tıp Eğitimi	Tıp Eğitimi	Beden sıcaklığını ölçme becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20767	780	890	P	1	C	2	Tıbbi Biyokimya	Biyokimya	Protein Elektroforezi-Rutin Lab	Prof. Dr. Nurinnisa ÖZTÜRK	Biyokimya Lab.
+L	20767	780	890	P	7	D	2	Tıp Eğitimi	Tıp Eğitimi	Beden sıcaklığını ölçme becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20767	900	1010	P	1	D	2	Tıbbi Biyokimya	Biyokimya	Protein Elektroforezi-Rutin Lab	Prof. Dr. Nurinnisa ÖZTÜRK	Biyokimya Lab.
+L	20767	900	1010	P	7	C	2	Tıp Eğitimi	Tıp Eğitimi	Beden sıcaklığını ölçme becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20768	490	600	T	0		2	Anatomi	Anatomi	Alt extremite kemikleri (ossa pedis)	Doç. Dr. Cengiz ÖZTÜRK	Amfi 1
+L	20768	610	720	T	8		2	Davranış Bilimleri	Davranış Bilimleri	Kişilik, huy ve karakter	Doç. Dr. Ömer Faruk UYGUR	Amfi 1
+L	20768	780	890	T	2		2	Tıbbi Genetik	Genetik	Sitogenetik yöntemler	Prof. Dr. Abdulgani TATAR	Amfi 1
+L	20768	900	1010	T	1		2	Tıbbi Biyokimya	Biyokimya	Hastalıkların Biyokimyasal Temelleri	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20769	490	600	T	2		2	Tıbbi Genetik	Genetik	DNA'nın translasyonu	Prof. Dr. Abdulgani TATAR	Amfi 1
+L	20769	610	660	T	5		1	Tıp Tarihi ve Deontoloji	Deontoloji	Hasta Güvenliği ve Kanıta Dayalı Tıp Kavramı	Prof. Dr. Ahmet Nezih KÖK	Amfi 1
+L	20769	670	720	T	5		1	Tıp Tarihi ve Deontoloji	Deontoloji	Sağlık Okuryazarlığı / Hekim Hakları	Prof. Dr. Ahmet Nezih KÖK	Amfi 1
+L	20769	780	890	T	2		2	Histoloji ve Embriyoloji	Histoloji	Kan Doku Histolojisi	Prof. Dr. Osman Nuri KELEŞ	Amfi 1
+L	20769	900	950	T	7		1	Tıp Eğitimi	Tıp Eğitimi	Sürekli mesleksel gelişim (Ters Yüz Sınıf Uygulaması)	Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Amfi 1
+L	20769	960	1010	T	7		1	Tıp Eğitimi	Tıp Eğitimi	Zaman yönetimi (Ters Yüz Sınıf Uygulaması)	Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Amfi 1
+L	20770	490	540	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik (humerus, radius, ulna)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20770	490	600	P	2	B	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Kan Doku)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20770	490	600	P	1	C	2	Tıbbi Biyokimya	Biyokimya	Hemogram-Sedim Analizleri-Rutin Laboratuvar	Prof. Dr. Ahmet KIZILTUNÇ	Biyokimya Lab.
+L	20770	550	600	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik (ossa manus)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20770	610	660	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik (humerus, radius, ulna)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20770	610	720	P	2	A	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Kan Doku)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20770	610	720	P	1	D	2	Tıbbi Biyokimya	Biyokimya	Hemogram-Sedim Analizleri-Rutin Laboratuvar	Prof. Dr. Ahmet KIZILTUNÇ	Biyokimya Lab.
+L	20770	670	720	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik (ossa manus)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20770	780	830	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik (humerus, radius, ulna)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20770	780	890	P	2	D	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Kan Doku)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20770	780	890	P	1	A	2	Tıbbi Biyokimya	Biyokimya	Hemogram-Sedim Analizleri-Rutin Laboratuvar	Prof. Dr. Ahmet KIZILTUNÇ	Biyokimya Lab.
+L	20770	840	890	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik (ossa manus)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20770	900	950	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik (humerus, radius, ulna)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20770	900	1010	P	2	C	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Kan Doku)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20770	900	1010	P	1	B	2	Tıbbi Biyokimya	Biyokimya	Hemogram-Sedim Analizleri-Rutin Laboratuvar	Prof. Dr. Ahmet KIZILTUNÇ	Biyokimya Lab.
+L	20770	960	1010	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik (ossa manus)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20773	490	720	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20773	780	1010	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20774	490	540	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik (coxa, femur, tibia, fibula)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20774	490	600	P	2	B	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Kıkırdak Doku)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20774	490	600	P	1	D	2	Tıbbi Biyokimya	Biyokimya	Koagülasyon Analizleri-Rutin Laboratuvar	Prof. Dr. Nurinnisa ÖZTÜRK	Biyokimya Lab.
+L	20774	550	600	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik (ossa pedis)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20774	610	660	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik (coxa, femur, tibia, fibula)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20774	610	720	P	2	A	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Kıkırdak Doku)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20774	610	720	P	1	C	2	Tıbbi Biyokimya	Biyokimya	Koagülasyon Analizleri-Rutin Laboratuvar	Prof. Dr. Nurinnisa ÖZTÜRK	Biyokimya Lab.
+L	20774	670	720	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik (ossa pedis)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20774	780	830	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik (coxa, femur, tibia, fibula)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20774	780	890	P	2	D	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Kıkırdak Doku)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20774	780	890	P	1	B	2	Tıbbi Biyokimya	Biyokimya	Koagülasyon Analizleri-Rutin Laboratuvar	Prof. Dr. Nurinnisa ÖZTÜRK	Biyokimya Lab.
+L	20774	840	890	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik (ossa pedis)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20774	900	950	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik (coxa, femur, tibia, fibula)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20774	900	1010	P	2	C	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Kıkırdak Doku)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20774	900	1010	P	1	A	2	Tıbbi Biyokimya	Biyokimya	Koagülasyon Analizleri-Rutin Laboratuvar	Prof. Dr. Nurinnisa ÖZTÜRK	Biyokimya Lab.
+L	20774	960	1010	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik (ossa pedis)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20775	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20775	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20780	490	540	D	10		1	Koordinatör	Koordinatör	Kurul sınavının tartışılması	Kurul eğiticileri	Amfi 1
+L	20780	550	600	D	10		1	Koordinatör	Koordinatör	Kurul-3 Amaç ve Hedefleri	Kurul eğiticileri	Amfi 1
+L	20780	610	720	T	2		2	Tıbbi Genetik	Genetik	DNA'nın paketlenmesi	Prof. Dr. Abdulgani TATAR	Amfi 1
+L	20780	780	830	T	0		1	Anatomi	Anatomi	Visserokranium kemikleri	Dr. Öğr. Üyesi Burhan YARAR	Amfi 1
+L	20780	840	890	T	7		1	Aile Hekimliği	Aile Hekimliği	Aile yaşam döngüsü sağlık	Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL	Amfi 1
+L	20780	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20781	490	540	T	8		1	Davranış Bilimleri	Davranış Bilimleri	Anne-Baba tutumları ve çocuk	Doç. Dr. Esen YILDIRIM DEMİRDÖĞEN	Amfi 1
+L	20781	550	600	T	6		1	Tıbbi Biyoloji	Biyoloji	Kök hücre biyolojisi	Dr. Öğr. Üyesi Fatih AKDEMİR	Amfi 1
+L	20781	610	720	T	7		2	Aile Hekimliği	Aile Hekimliği	Sağlıklı yaşam danışmanlığı	Prof. Dr. Yasemin ÇAYIR	Amfi 1
+L	20781	780	890	T	0		2	Anatomi	Anatomi	Nörokranium kemikleri (Frontal,parietal,oksipital)	Prof. Dr. Samet KAPAKİN	Amfi 1
+L	20781	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20782	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20782	550	600	T	7		1	Aile Hekimliği	Aile Hekimliği	Kariyer Planlama (Ters Yüz Sınıf Uygulaması)	Dr. Öğr. Üyesi Mehmet Akif NAS	Amfi 1
+L	20782	610	720	T	2		2	Tıbbi Genetik	Genetik	Mutasyonlar ve onarım mekanizmaları	Dr. Öğr. Üyesi Büşra SARUHAN	Amfi 1
+L	20782	780	890	T	0		2	Anatomi	Anatomi	Nörokranium kemikleri (Temporal,sphenoid,ethmoid)	Prof. Dr. Samet KAPAKİN	Amfi 1
+L	20782	900	950	T	9		1	Yapay Zeka	Yapay Zeka	Yapay Zekâya Genel Giriş ve Tıpta Kullanım Alanları	Doç. Dr. Şaban Oğuz DEMİRDÖĞEN	Amfi 1
+L	20782	960	1010	T	9		1	Yapay Zeka	Yapay Zeka	Medikal Verinin Yapısı ve Veri Hazırlama	Doç. Dr. Şaban Oğuz DEMİRDÖĞEN	Amfi 1
+L	20783	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20783	610	660	T	1		1	Tıbbi Biyokimya	Biyokimya	Nükleik Asitler: Nükleotidler ve Nükleozitler	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20783	670	720	T	1		1	Tıbbi Biyokimya	Biyokimya	Nükleik Asitler: DNA Dizaynı	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20783	780	830	T	6		1	Tıbbi Biyoloji	Biyoloji	Rekombinant DNA teknolojileri	Dr. Öğr. Üyesi Fatih AKDEMİR	Amfi 1
+L	20783	840	890	T	6		1	Tıbbi Biyoloji	Biyoloji	Gen ekspresyonunun kontrolü	Dr. Öğr. Üyesi Fatih AKDEMİR	Amfi 1
+L	20783	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20784	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20784	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20784	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20784	900	1010	D	7		2	Üniversite Seçmeli Ders-1 (ÜSD-1)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20787	490	600	T	0		2	Anatomi	Anatomi	Visserokranium kemikleri	Dr. Öğr. Üyesi Burhan YARAR	Amfi 1
+L	20787	610	660	T	7		1	Aile Hekimliği	Aile Hekimliği	Biyopsikososyal yaklaşım	Dr. Öğr. Üyesi Mehmet Akif NAS	Amfi 1
+L	20787	670	720	T	5		1	Tıp Tarihi ve Deontoloji	Deontoloji	İyi Tıbbi Uygulamalar / Tıbbın Kötü Uygulanması	Prof. Dr. Ahmet Nezih KÖK	Amfi 1
+L	20787	780	830	T	1		1	Tıbbi Biyokimya	Biyokimya	Nükleik Asitler: RNA	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20787	840	890	T	1		1	Tıbbi Biyokimya	Biyokimya	Nükleik Asitlerin fonksiyonları	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20787	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20788	490	540	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik Neurocranium Kemikleri	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20788	490	600	P	1	D	2	Tıbbi Biyokimya	Biyokimya	İdrar Analizleri-Rutin Laboratuvar	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20788	550	600	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik Viscerocranium Kemikleri	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20788	610	660	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik Neurocranium Kemikleri	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20788	610	720	P	1	C	2	Tıbbi Biyokimya	Biyokimya	İdrar Analizleri-Rutin Laboratuvar	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20788	670	720	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik Viscerocranium Kemikleri	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20788	780	830	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik Neurocranium Kemikleri	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20788	780	890	P	1	A	2	Tıbbi Biyokimya	Biyokimya	İdrar Analizleri-Rutin Laboratuvar	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20788	840	890	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik Viscerocranium Kemikleri	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20788	900	950	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik Neurocranium Kemikleri	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20788	900	1010	P	1	B	2	Tıbbi Biyokimya	Biyokimya	İdrar Analizleri-Rutin Laboratuvar	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20788	960	1010	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik Viscerocranium Kemikleri	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20789	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20789	610	720	T	2		2	Tıbbi Genetik	Genetik	Moleküler sitogenetik yöntemler	Prof. Dr. Abdulgani TATAR	Amfi 1
+L	20789	780	890	T	6		2	Tıbbi Biyoloji	Biyoloji	Hücre ve Genom	Prof. Dr. Hasan TÜRKEZ	Amfi 1
+L	20789	900	950	T	7		1	Aile Hekimliği	Aile Hekimliği	Kariyer Planlama (Ters Yüz Sınıf Uygulaması)	Dr. Öğr. Üyesi Mehmet Akif NAS	Amfi 1
+L	20789	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20790	490	600	T	0		2	Anatomi	Anatomi	Baş iskeletinin bütünü	Uzm. Dr. Melike TAÇCİ	Amfi 1
+L	20790	610	660	T	5		1	Tıp Tarihi ve Deontoloji	Deontoloji	Hekimin Ceza Hukuku Yönünden Sorumluluğu	Prof. Dr. Ahmet Nezih KÖK	Amfi 1
+L	20790	670	720	T	5		1	Tıp Tarihi ve Deontoloji	Deontoloji	Hekimin Tazminat Hukuku Yönünden Sorumluluğu	Prof. Dr. Ahmet Nezih KÖK	Amfi 1
+L	20790	780	830	T	7		1	Aile Hekimliği	Aile Hekimliği	Klinik pratiğe giriş (Diyabet)	Dr. Öğr. Üyesi Suat SİNCAN	Amfi 1
+L	20790	840	890	T	7		1	Aile Hekimliği	Aile Hekimliği	Aile Hekimliğinde Bilgi Sistemi ve Tıbbi Kayıtlar	Dr. Öğr. Üyesi Suat SİNCAN	Amfi 1
+L	20790	900	950	T	8		1	Davranış Bilimleri	Davranış Bilimleri	Çocukluk çağı ruhsal sorunları	Doç. Dr. Abdullah BOZKURT	Amfi 1
+L	20790	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20791	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20791	840	890	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20791	900	1010	D	7		2	Üniversite Seçmeli Ders-1 (ÜSD-1)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20794	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20794	550	600	T	7		1	Aile Hekimliği	Aile Hekimliği	Klinik vaka sunumu (Akut apandisit)	Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL	Amfi 1
+L	20794	610	720	T	0		2	Anatomi	Anatomi	Baş iskeletindeki fossalar	Doç. Dr. Cengiz ÖZTÜRK	Amfi 1
+L	20794	780	890	T	6		2	Tıbbi Biyoloji	Biyoloji	HLA'nın yapısı ve fonksiyonları	Prof. Dr. Eda BALKAN	Amfi 1
+L	20794	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20795	490	540	T	7		1	Aile Hekimliği	Aile Hekimliği	Aile Hekimliğinde Genogram ve Aile Çemberi	Dr. Öğr. Üyesi Mehmet Akif NAS	Amfi 1
+L	20795	550	600	T	7		1	Aile Hekimliği	Aile Hekimliği	Aile hekimliğinde hastalıklar (morbidite paternleri)	Dr. Öğr. Üyesi Mehmet Akif NAS	Amfi 1
+L	20795	610	660	T	2		1	Histoloji ve Embriyoloji	Histoloji	Kemik Doku Histolojisi	Prof. Dr. Osman Nuri KELEŞ	Amfi 1
+L	20795	670	720	T	2		1	Histoloji ve Embriyoloji	Histoloji	Kemikleşme	Prof. Dr. Osman Nuri KELEŞ	Amfi 1
+L	20795	780	890	T	6		2	Tıbbi Biyoloji	Biyoloji	Transplant imunolojisi	Prof. Dr. Hasan DOĞAN	Amfi 1
+L	20795	900	1010	T	2		2	Tıbbi Genetik	Genetik	Moleküler yöntemler	Prof. Dr. Abdulgani TATAR	Amfi 1
+L	20796	490	540	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik (Baş iskeletinin bütünü)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20796	490	600	P	2	A	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Kemik Doku)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20796	490	600	P	7	B	2	Tıp Eğitimi	Tıp Eğitimi	Parmak ucundan kan alma ve glukometre ile kan şekeri ölçme becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20796	550	600	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik (Baş iskeletindeki fossalar)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20796	610	660	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik (Baş iskeletinin bütünü)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20796	610	720	P	2	B	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Kemik Doku)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20796	610	720	P	7	A	2	Tıp Eğitimi	Tıp Eğitimi	Parmak ucundan kan alma ve glukometre ile kan şekeri ölçme becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20796	670	720	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik (Baş iskeletindeki fossalar)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20796	780	830	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik (Baş iskeletinin bütünü)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20796	780	890	P	2	C	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Kemik Doku)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20796	780	890	P	7	D	2	Tıp Eğitimi	Tıp Eğitimi	Parmak ucundan kan alma ve glukometre ile kan şekeri ölçme becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20796	840	890	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik (Baş iskeletindeki fossalar)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20796	900	950	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik (Baş iskeletinin bütünü)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20796	900	1010	P	2	D	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Kemik Doku)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20796	900	1010	P	7	C	2	Tıp Eğitimi	Tıp Eğitimi	Parmak ucundan kan alma ve glukometre ile kan şekeri ölçme becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20796	960	1010	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik (Baş iskeletindeki fossalar)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20797	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20797	610	660	T	5		1	Tıp Tarihi ve Deontoloji	Deontoloji	Türkiye’de ve Dünyada Sağlık Sorunları	Prof. Dr. Ahmet Nezih KÖK	Amfi 1
+L	20797	670	720	T	5		1	Tıp Tarihi ve Deontoloji	Deontoloji	Türkiye’de ve Dünyada Sağlık Teşkilatlanması	Prof. Dr. Ahmet Nezih KÖK	Amfi 1
+L	20797	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20798	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20798	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20798	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20798	900	1010	D	7		2	Üniversite Seçmeli Ders-1 (ÜSD-1)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20801	490	720	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20801	780	1010	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20802	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20802	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20803	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20803	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20808	490	540	D	10		1	Koordinatör	Koordinatör	Kurul sınavının tartışılması	Kurul eğiticileri	Amfi 1
+L	20808	550	600	T	0		1	Anatomi	Anatomi	Eklemler hakkında genel bilgiler	Doç. Dr. Cengiz ÖZTÜRK	Amfi 1
+L	20808	610	720	T	0		2	Anatomi	Anatomi	Hareketsiz eklemler	Doç. Dr. Cengiz ÖZTÜRK	Amfi 1
+L	20808	780	890	T	1		2	Tıbbi Biyokimya	Biyokimya	Lipidlerde yapı ve fonksiyon	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20808	900	1010	T	0		2	Anatomi	Anatomi	Hareketli eklemler	Prof. Dr. Samet KAPAKİN	Amfi 1
+L	20809	490	540	T	6		1	Biyofizik	Biyofizik	Biyofiziğe Giriş	Prof. Dr. Mustafa Erdem SAĞSÖZ	Amfi 1
+L	20809	550	600	T	6		1	Biyofizik	Biyofizik	Biyofizikte Temel Fiziksel Değişkenler	Prof. Dr. Mustafa Erdem SAĞSÖZ	Amfi 1
+L	20809	610	720	T	3		2	Fizyoloji	Fizyoloji	Homeostazis ve vücudun kontrol sistemleri	Doç. Dr. Saime ÖZBEK ŞEBİN	Amfi 1
+L	20809	780	890	T	0		2	Anatomi	Anatomi	Columna vertebralis ve thorax eklemleri	Prof. Dr. Samet KAPAKİN	Amfi 1
+L	20809	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20810	490	600	P	0	A	2	Anatomi	Anatomi	Anatomi Pratik (Columna vertebralis ve thorax eklemleri)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20810	610	720	P	0	B	2	Anatomi	Anatomi	Anatomi Pratik (Columna vertebralis ve thorax eklemleri)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20810	780	890	P	0	C	2	Anatomi	Anatomi	Anatomi Pratik (Columna vertebralis ve thorax eklemleri)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20810	900	1010	P	0	D	2	Anatomi	Anatomi	Anatomi Pratik (Columna vertebralis ve thorax eklemleri)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20811	490	540	T	2		1	Tıbbi Genetik	Genetik	Tıbbi Genetiğe giriş	Dr. Öğr. Üyesi Büşra SARUHAN	Amfi 1
+L	20811	550	600	T	2		1	Tıbbi Genetik	Genetik	Mendel genetiği	Dr. Öğr. Üyesi Büşra SARUHAN	Amfi 1
+L	20811	610	720	T	3		2	Fizyoloji	Fizyoloji	Hücrede sinyal iletimi	Doç. Dr. Saime ÖZBEK ŞEBİN	Amfi 1
+L	20811	780	890	T	1		2	Tıbbi Biyokimya	Biyokimya	Subselüler organellerin biyokimyası	Doç. Dr. Esra LALOĞLU	Amfi 1
+L	20811	900	950	T	6		1	Biyofizik	Biyofizik	Vücut sıvı hacimleri ve bunların ölçülmesi	Prof. Dr. Mustafa Erdem SAĞSÖZ	Amfi 1
+L	20811	960	1010	T	6		1	Biyofizik	Biyofizik	Yarıgeçirgen zarlarda denge potansiyeli	Prof. Dr. Mustafa Erdem SAĞSÖZ	Amfi 1
+L	20812	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20812	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20812	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20812	900	1010	D	7		2	Üniversite Seçmeli Ders-1 (ÜSD-1)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20815	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20815	610	660	T	0		1	Anatomi	Anatomi	Pelvis eklemleri	Doç. Dr. Cengiz ÖZTÜRK	Amfi 1
+L	20815	670	720	T	1		1	Tıbbi Biyokimya	Biyokimya	Subselüler fraksiyonlama	Doç. Dr. Esra LALOĞLU	Amfi 1
+L	20815	780	830	T	6		1	Biyofizik	Biyofizik	Radyasyon fiziği	Prof. Dr. Mustafa Erdem SAĞSÖZ	Amfi 1
+L	20815	840	890	T	6		1	Biyofizik	Biyofizik	Radyasyon Güvenliği	Prof. Dr. Mustafa Erdem SAĞSÖZ	Amfi 1
+L	20815	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20816	490	600	T	0		2	Anatomi	Anatomi	Üst extremite eklemleri (önkol, el)	Uzm. Dr. Melike TAÇCİ	Amfi 1
+L	20816	610	660	T	1		1	Tıbbi Biyokimya	Biyokimya	Lipidlerin Sınıflandırılması	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20816	670	720	T	1		1	Tıbbi Biyokimya	Biyokimya	Lipidlerin Spesifik Fonksiyonları	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20816	780	890	T	2		2	Tıbbi Genetik	Genetik	Otozomal dominant kalıtım	Dr. Öğr. Üyesi Büşra SARUHAN	Amfi 1
+L	20816	900	1010	T	1		2	Tıbbi Biyokimya	Biyokimya	Karbonhidratlarda Yapı ve Fonksiyon	Doç. Dr. Esra LALOĞLU	Amfi 1
+L	20817	490	600	T	2		2	Tıbbi Genetik	Genetik	Otozomal resesif kalıtım	Dr. Öğr. Üyesi Büşra SARUHAN	Amfi 1
+L	20817	610	660	T	0		1	Anatomi	Anatomi	Üst extremite eklemleri (omuz, kol)	Uzm. Dr. Melike TAÇCİ	Amfi 1
+L	20817	670	720	T	7		1	Aile Hekimliği	Aile Hekimliği	Klinik vaka sunumu (Göğüs Ağrısı)	Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL	Amfi 1
+L	20817	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20818	490	540	T	6		1	Biyofizik	Biyofizik	Dereceli potansiyeller	Prof. Dr. Mustafa Erdem SAĞSÖZ	Amfi 1
+L	20818	550	600	T	6		1	Biyofizik	Biyofizik	Aksiyon potansiyelinin ölçülmesi	Prof. Dr. Mustafa Erdem SAĞSÖZ	Amfi 1
+L	20818	610	720	T	2		2	Tıbbi Genetik	Genetik	Cinsiyete bağlı kalıtım	Prof. Dr. Abdulgani TATAR	Amfi 1
+L	20818	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20819	490	1010	H	5		8	Yılbaşı Tatili	Yılbaşı Tatili			
+L	20822	490	600	T	0		2	Anatomi	Anatomi	Alt extremite eklemleri (kalça, diz)	Dr. Öğr. Üyesi Burhan YARAR	Amfi 1
+L	20822	610	720	T	2		2	Tıbbi Genetik	Genetik	Mendel dışı kalıtım modelleri	Prof. Dr. Abdulgani TATAR	Amfi 1
+L	20822	780	890	T	1		2	Tıbbi Biyokimya	Biyokimya	Proteoglikanlar, Glikoproteinler Glikolipidler	Doç. Dr. Muhammet ÇELİK	Amfi 1
+L	20822	900	950	T	6		1	Biyofizik	Biyofizik	Elektromiyografi (EMG)	Prof. Dr. Mustafa Erdem SAĞSÖZ	Amfi 1
+L	20822	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20823	490	600	T	0		2	Anatomi	Anatomi	Alt extremite eklemleri (Ayak)	Dr. Öğr. Üyesi Burhan YARAR	Amfi 1
+L	20823	610	720	T	2		2	Tıbbi Genetik	Genetik	Poligenik ve multifaktöriyel kalıtım	Prof. Dr. Abdulgani TATAR	Amfi 1
+L	20823	780	830	T	1		1	Tıbbi Biyokimya	Biyokimya	Membran Yapısı	Prof. Dr. Ahmet KIZILTUNÇ	Amfi 1
+L	20823	840	890	T	1		1	Tıbbi Biyokimya	Biyokimya	Membran yapısı	Prof. Dr. Ahmet KIZILTUNÇ	Amfi 1
+L	20823	900	1010	P	7	A-B-C-D	2	Tıp Eğitimi	Tıp Eğitimi	Tıp Eğitiminde iletişim-1 (Video) ve Tartışma	Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Amfi 1
+L	20824	490	600	P	0	A	2	Anatomi	Anatomi	Anatomi Pratik (Üst extremite eklemleri)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20824	490	600	P	1	B	2	Tıbbi Biyokimya	Biyokimya	Hormon Analizleri-Rutin Laboratuvar	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20824	610	720	P	0	B	2	Anatomi	Anatomi	Anatomi Pratik (Üst extremite eklemleri)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20824	610	720	P	1	A	2	Tıbbi Biyokimya	Biyokimya	Hormon Analizleri-Rutin Laboratuvar	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20824	780	890	P	0	C	2	Anatomi	Anatomi	Anatomi Pratik (Üst extremite eklemleri)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20824	780	890	P	1	D	2	Tıbbi Biyokimya	Biyokimya	Hormon Analizleri-Rutin Laboratuvar	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20824	900	1010	P	0	D	2	Anatomi	Anatomi	Anatomi Pratik (Üst extremite eklemleri)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20824	900	1010	P	1	C	2	Tıbbi Biyokimya	Biyokimya	Hormon Analizleri-Rutin Laboratuvar	Doç. Dr. Zafer BAYRAKTUTAN	Biyokimya Lab.
+L	20825	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20825	610	720	T	3		2	Fizyoloji	Fizyoloji	Reseptör fizyolojisi	Doç. Dr. Saime ÖZBEK ŞEBİN	Amfi 1
+L	20825	780	830	T	8		1	Davranış Bilimleri	Davranış Bilimleri	Psikopatoloji, normallik, anormallik	Doç. Dr. Ömer Faruk UYGUR	Amfi 1
+L	20825	840	890	T	8		1	Davranış Bilimleri	Davranış Bilimleri	Psikiyatrik bozuklukların sınıflandırılması	Doç. Dr. Ömer Faruk UYGUR	Amfi 1
+L	20825	900	1010	T	2		2	Tıbbi Genetik	Genetik	Mitokondriyal kalıtım	Prof. Dr. Abdulgani TATAR	Amfi 1
+L	20826	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20826	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20826	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20826	900	1010	D	7		2	Üniversite Seçmeli Ders-1 (ÜSD-1)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20829	490	600	P	0	C	2	Anatomi	Anatomi	Anatomi Pratik (Alt extremite eklemleri)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20829	610	720	P	0	D	2	Anatomi	Anatomi	Anatomi Pratik (Alt extremite eklemleri)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20829	780	890	P	0	A	2	Anatomi	Anatomi	Anatomi Pratik (Alt extremite eklemleri)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20829	900	1010	P	0	B	2	Anatomi	Anatomi	Anatomi Pratik (Alt extremite eklemleri)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20830	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20830	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20831	490	720	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20831	780	1010	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20834	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20835	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20836	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20837	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20838	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20839	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20840	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20841	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20842	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20843	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20844	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20845	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20846	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20847	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20848	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20849	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20850	490	540	D	10		1	Koordinatör	Koordinatör	Kurul-5 Amaç ve Hedefleri	Kurul eğiticileri	Amfi 1
+L	20850	550	600	T	0		1	Anatomi	Anatomi	Kaslar hakkında genel bilgiler	Doç. Dr. Cengiz ÖZTÜRK	Amfi 1
+L	20850	610	660	T	0		1	Anatomi	Anatomi	Periferik sinirler	Doç. Dr. Cengiz ÖZTÜRK	Amfi 1
+L	20850	670	720	T	0		1	Anatomi	Anatomi	Sırt ve yüzeyel sırt kasları	Prof. Dr. Samet KAPAKİN	Amfi 1
+L	20850	780	890	T	3		2	Fizyoloji	Fizyoloji	Hücre membranı özellikleri ve transport sistemleri	Doç. Dr. Murat KAYABEKİR	Amfi 1
+L	20850	900	1010	T	2		2	Histoloji ve Embriyoloji	Histoloji	Kas Doku Histolojisi	Prof. Dr. Tuba DEMİRCİ	Amfi 1
+L	20851	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20851	550	600	T	0		1	Anatomi	Anatomi	Omuz ve Kolun Arka Bölgesi	Dr. Öğr. Üyesi Burhan YARAR	Amfi 1
+L	20851	610	660	T	0		1	Anatomi	Anatomi	Omuz ve Kolun Ön Bölgesi	Dr. Öğr. Üyesi Burhan YARAR	Amfi 1
+L	20851	670	720	T	0		1	Anatomi	Anatomi	Pektoral bölge kasları	Uzm. Dr. Melike TAÇCİ	Amfi 1
+L	20851	780	890	T	3		2	Fizyoloji	Fizyoloji	Hücre elektrofizyolojisi	Doç. Dr. Murat KAYABEKİR	Amfi 1
+L	20851	900	950	T	3		1	Fizyoloji	Fizyoloji	Kas fizyolojisi (İskelet kası: kayan flamentler teorisi)	Prof. Dr. Ayhan TANYELİ	Amfi 1
+L	20851	960	1010	T	3		1	Fizyoloji	Fizyoloji	Kas fizyolojisi (İskelet kası: nöromüsküler ileti)	Prof. Dr. Ayhan TANYELİ	Amfi 1
+L	20852	490	600	T	0		2	Anatomi	Anatomi	Ön kolun ön bölgesi-fossa cubiti anatomisi	Prof. Dr. Samet KAPAKİN	Amfi 1
+L	20852	610	720	T	0		2	Anatomi	Anatomi	Axilla ve plexus brachialis	Dr. Öğr. Üyesi Burhan YARAR	Amfi 1
+L	20852	780	830	T	3		1	Fizyoloji	Fizyoloji	Kas fizyolojisi (Düz kaslar)	Prof. Dr. Ayhan TANYELİ	Amfi 1
+L	20852	840	890	T	3		1	Fizyoloji	Fizyoloji	Kas fizyolojisi (İskelet kası: eksitasyon-kontraksiyon eşleşmesi)	Prof. Dr. Ayhan TANYELİ	Amfi 1
+L	20852	900	950	T	3		1	Fizyoloji	Fizyoloji	Kas fizyolojisi (Düz kaslar)	Prof. Dr. Ayhan TANYELİ	Amfi 1
+L	20852	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20853	490	540	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik (sırt, omuz ve kol kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20853	490	600	P	2	B	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Kas Doku)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20853	490	600	P	9	C	2	Tıp Bilişimi Uygulamaları	Tıp Bilişimi	Tıp'ta veri tabanları (PubMed, Web of Science, Scopus.vb)	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20853	550	600	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik (pektoral bölge, axilla ve plexus brachialis)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20853	610	660	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik (sırt, omuz ve kol kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20853	610	720	P	2	A	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Kas Doku)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20853	610	720	P	9	D	2	Tıp Bilişimi Uygulamaları	Tıp Bilişimi	Tıp'ta veri tabanları (PubMed, Web of Science, Scopus.vb)	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20853	670	720	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik (pektoral bölge, axilla ve plexus brachialis)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20853	780	830	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik (sırt, omuz ve kol kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20853	780	890	P	2	D	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Kas Doku)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20853	780	890	P	9	A	2	Tıp Bilişimi Uygulamaları	Tıp Bilişimi	Tıp'ta veri tabanları (PubMed, Web of Science, Scopus.vb)	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20853	840	890	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik (pektoral bölge, axilla ve plexus brachialis)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20853	900	950	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik (sırt, omuz ve kol kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20853	900	1010	P	2	C	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Kas Doku)	Prof. Dr. Tuba DEMİRCİ	Histoloji Lab.
+L	20853	900	1010	P	9	B	2	Tıp Bilişimi Uygulamaları	Tıp Bilişimi	Tıp'ta veri tabanları (PubMed, Web of Science, Scopus.vb)	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20853	960	1010	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik (pektoral bölge, axilla ve plexus brachialis)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20854	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20854	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20854	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20854	900	1010	T	3		2	Fizyoloji	Fizyoloji	Kas fizyolojisi (Kalp kası)	Prof. Dr. Ayhan TANYELİ	Amfi 1
+L	20857	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20857	610	720	T	0		2	Anatomi	Anatomi	El anatomisi	Uzm. Dr. Melike TAÇCİ	Amfi 1
+L	20857	780	890	T	3		2	Fizyoloji	Fizyoloji	Kas hastalıklarının patofizyolojisi	Prof. Dr. Ayhan TANYELİ	Amfi 1
+L	20857	900	950	T	10		1	Acil Tıp	Acil Tıp	Çocukta Temel Yaşam Desteği	Doç. Dr. Erdal TEKİN	Amfi 1
+L	20857	960	1010	T	10		1	Acil Tıp	Acil Tıp	Yetişkinde Temel Yaşam Desteği	Doç. Dr. Erdal TEKİN	Amfi 1
+L	20858	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20858	550	600	T	3		1	Fizyoloji	Fizyoloji	Egzersizin kaslar ve iskelet üzerine etkileri	Prof. Dr. Ayhan TANYELİ	Amfi 1
+L	20858	610	660	T	3		1	Fizyoloji	Fizyoloji	Kemik büyümesine etkili faktörler	Prof. Dr. Ayhan TANYELİ	Amfi 1
+L	20858	670	720	T	3		1	Fizyoloji	Fizyoloji	Osteoporoz fizyopatolojisi	Prof. Dr. Ayhan TANYELİ	Amfi 1
+L	20858	780	890	T	1		2	Tıbbi Biyokimya	Biyokimya	Kalp ve kas dokusu Biyokimyası	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20858	900	950	T	10		1	Acil Tıp	Acil Tıp	Gebede Temel Yaşam Desteği	Doç. Dr. Sultan Tuna AKGÖL GÜR	Amfi 1
+L	20858	960	1010	T	10		1	Acil Tıp	Acil Tıp	Yenidoğanda Temel Yaşam Desteği	Doç. Dr. Sultan Tuna AKGÖL GÜR	Amfi 1
+L	20859	490	540	T	10		1	Acil Tıp	Acil Tıp	Havayolu Koruma ve Açma Teknikleri	Dr. Öğr. Üyesi Mehmet MERAL	Amfi 1
+L	20859	550	600	T	10		1	Acil Tıp	Acil Tıp	Hasta Taşıma Teknikleri	Dr. Öğr. Üyesi Mehmet MERAL	Amfi 1
+L	20859	610	720	T	0		2	Anatomi	Anatomi	Ön kolun arka bölgesi	Doç. Dr. Cengiz ÖZTÜRK	Amfi 1
+L	20859	780	890	T	3		2	Fizyoloji	Fizyoloji	Kan fizyolojisi (Kan grupları ve transfüzyon)	Prof. Dr. Ayhan TANYELİ	Amfi 1
+L	20859	900	950	T	10		1	Acil Tıp	Acil Tıp	Zehirlenmeye Genel Yaklaşım	Prof. Dr. Zeynep ÇAKIR	Amfi 1
+L	20859	960	1010	T	10		1	Acil Tıp	Acil Tıp	Yabancı Cisim aspirasyonu ve Acil Müdahalesi	Prof. Dr. Zeynep ÇAKIR	Amfi 1
+L	20860	490	540	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik (Fossa cubiti ve önkol kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20860	490	600	P	3	A	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Kan grubu tayini)	Doç. Dr. Murat KAYABEKİR	Fizyoloji Lab.
+L	20860	490	600	P	9	B	2	Tıp Bilişimi Uygulamaları	Tıp Bilişimi	Microsoft Word ve Microsoft PowerPoint	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20860	550	600	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik (El kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20860	610	660	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik (Fossa cubiti ve önkol kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20860	610	720	P	3	B	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Kan grubu tayini)	Doç. Dr. Murat KAYABEKİR	Fizyoloji Lab.
+L	20860	610	720	P	9	A	2	Tıp Bilişimi Uygulamaları	Tıp Bilişimi	Microsoft Word ve Microsoft PowerPoint	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20860	670	720	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik (El kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20860	780	830	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik (Fossa cubiti ve önkol kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20860	780	890	P	3	C	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Kan grubu tayini)	Doç. Dr. Murat KAYABEKİR	Fizyoloji Lab.
+L	20860	780	890	P	9	D	2	Tıp Bilişimi Uygulamaları	Tıp Bilişimi	Microsoft Word ve Microsoft PowerPoint	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20860	840	890	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik (El kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20860	900	950	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik (Fossa cubiti ve önkol kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20860	900	1010	P	3	D	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Kan grubu tayini)	Doç. Dr. Murat KAYABEKİR	Fizyoloji Lab.
+L	20860	900	1010	P	9	C	2	Tıp Bilişimi Uygulamaları	Tıp Bilişimi	Microsoft Word ve Microsoft PowerPoint	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20860	960	1010	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik (El kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20861	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20861	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20861	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20861	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20864	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20864	610	720	D	5		2	Girişimcilik ve İnovasyon	Girişimcilik	Girişimcilik	Doç. Dr. Kamber KAŞALİ	Amfi 1
+L	20864	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20865	490	540	T	10		1	Acil Tıp	Acil Tıp	Karbon Monoksit Zehirlenmesi	Dr. Öğr. Üyesi Mehmet MERAL	Amfi 1
+L	20865	550	660	D	5		2	Girişimcilik ve İnovasyon	Girişimcilik	İnovasyon	Doç. Dr. Kamber KAŞALİ	Amfi 1
+L	20865	670	720	T	10		1	Acil Tıp	Acil Tıp	Allerjik Reaksiyonlar ve Anafilaksi	Doç. Dr. Sultan Tuna AKGÖL GÜR	Amfi 1
+L	20865	780	890	T	3		2	Fizyoloji	Fizyoloji	Kan fizyolojisi (Eritrositler)	Prof. Dr. Ayhan TANYELİ	Amfi 1
+L	20865	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20866	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20866	610	660	T	10		1	Acil Tıp	Acil Tıp	Mantar Zehirlenmeleri	Dr. Öğr. Üyesi Ayça ÇALBAY	Amfi 1
+L	20866	670	720	T	10		1	Acil Tıp	Acil Tıp	Multitravmalı Hastasının Yönetimi	Dr. Öğr. Üyesi Ayça ÇALBAY	Amfi 1
+L	20866	780	890	T	3		2	Fizyoloji	Fizyoloji	Kan fizyolojisi (Lökositler)	Prof. Dr. Ayhan TANYELİ	Amfi 1
+L	20866	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20867	490	600	P	3	C	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Eritrosit sedimentasyonu tayini)	Doç. Dr. Mustafa Can GÜLER	Fizyoloji Lab.
+L	20867	490	600	P	7	D	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Koldan venöz kan alma becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20867	610	720	P	3	D	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Eritrosit sedimentasyonu tayini)	Doç. Dr. Mustafa Can GÜLER	Fizyoloji Lab.
+L	20867	610	720	P	7	C	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Koldan venöz kan alma becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20867	780	890	P	3	A	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Eritrosit sedimentasyonu tayini)	Doç. Dr. Mustafa Can GÜLER	Fizyoloji Lab.
+L	20867	780	890	P	7	B	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Koldan venöz kan alma becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20867	900	1010	P	3	B	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Eritrosit sedimentasyonu tayini)	Doç. Dr. Mustafa Can GÜLER	Fizyoloji Lab.
+L	20867	900	1010	P	7	A	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Koldan venöz kan alma becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20868	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20868	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20868	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20868	900	1010	T	3		2	Fizyoloji	Fizyoloji	Kan fizyolojisi (Lenfositler)	Prof. Dr. Ayhan TANYELİ	Amfi 1
+L	20871	490	600	P	3	C	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Eritrosit ozmotik frajilitesi)	Prof. Dr. Ayhan TANYELİ	Fizyoloji Lab.
+L	20871	610	720	P	3	D	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Eritrosit ozmotik frajilitesi)	Prof. Dr. Ayhan TANYELİ	Fizyoloji Lab.
+L	20871	780	890	P	3	A	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Eritrosit ozmotik frajilitesi)	Prof. Dr. Ayhan TANYELİ	Fizyoloji Lab.
+L	20871	900	1010	P	3	B	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Eritrosit ozmotik frajilitesi)	Prof. Dr. Ayhan TANYELİ	Fizyoloji Lab.
+L	20872	490	600	P	9	B	2	Tıp Bilişimi Uygulamaları	Tıp Bilişimi	Microsoft Excel	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20872	610	720	P	9	A	2	Tıp Bilişimi Uygulamaları	Tıp Bilişimi	Microsoft Excel	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20872	780	890	P	9	D	2	Tıp Bilişimi Uygulamaları	Tıp Bilişimi	Microsoft Excel	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20872	900	1010	P	9	C	2	Tıp Bilişimi Uygulamaları	Tıp Bilişimi	Microsoft Excel	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20873	490	600	P	3	D	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Hemoglobin ve hematokrit tayini)	Prof. Dr. Ayhan TANYELİ	Fizyoloji Lab.
+L	20873	610	720	P	3	C	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Hemoglobin ve hematokrit tayini)	Prof. Dr. Ayhan TANYELİ	Fizyoloji Lab.
+L	20873	780	890	P	3	B	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Hemoglobin ve hematokrit tayini)	Prof. Dr. Ayhan TANYELİ	Fizyoloji Lab.
+L	20873	900	1010	P	3	A	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Hemoglobin ve hematokrit tayini)	Prof. Dr. Ayhan TANYELİ	Fizyoloji Lab.
+L	20874	490	600	P	3	A	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Lökosit Sayımı)	Doç. Dr. Mustafa Can GÜLER	Fizyoloji Lab.
+L	20874	610	720	P	3	B	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Lökosit Sayımı)	Doç. Dr. Mustafa Can GÜLER	Fizyoloji Lab.
+L	20874	780	890	P	3	C	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Lökosit Sayımı)	Doç. Dr. Mustafa Can GÜLER	Fizyoloji Lab.
+L	20874	900	1010	P	3	D	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Lökosit Sayımı)	Doç. Dr. Mustafa Can GÜLER	Fizyoloji Lab.
+L	20875	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20875	840	1010	F	11		3	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20878	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20878	550	600	T	7		1	Aile Hekimliği	Aile Hekimliği	Klinik vaka sunumu (Migren)	Dr. Öğr. Üyesi Mehmet Akif NAS	Amfi 1
+L	20878	610	720	T	3		2	Fizyoloji	Fizyoloji	Kan fizyolojisi (Hemostaz ve kanın pıhtılaşması)	Prof. Dr. Ayhan TANYELİ	Amfi 1
+L	20878	780	890	P	7	A-B-C-D	2	Tıp Eğitimi	Tıp Eğitimi	Tıp Eğitiminde iletişim-2 (Video) ve Tartışma	Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Amfi 1
+L	20878	900	1010	D	5		2	Girişimcilik ve İnovasyon	Girişimcilik	İnovatif Projeler için ulusal ve uluslararası fon sağlayıcılar	Doç. Dr. Kamber KAŞALİ	Amfi 1
+L	20879	490	600	P	3	A	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Kanama ve pıhtılaşma zamanı tayini)	Prof. Dr. Ayhan TANYELİ	Fizyoloji Lab.
+L	20879	610	720	P	3	B	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Kanama ve pıhtılaşma zamanı tayini)	Prof. Dr. Ayhan TANYELİ	Fizyoloji Lab.
+L	20879	780	890	P	3	C	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Kanama ve pıhtılaşma zamanı tayini)	Prof. Dr. Ayhan TANYELİ	Fizyoloji Lab.
+L	20879	900	1010	P	3	D	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Kanama ve pıhtılaşma zamanı tayini)	Prof. Dr. Ayhan TANYELİ	Fizyoloji Lab.
+L	20880	490	600	P	9	C	2	Tıp Bilişimi Uygulamaları	Tıp Bilişimi	IBM SPSS Statistics 20	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20880	610	720	P	9	D	2	Tıp Bilişimi Uygulamaları	Tıp Bilişimi	IBM SPSS Statistics 20	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20880	780	890	P	9	A	2	Tıp Bilişimi Uygulamaları	Tıp Bilişimi	IBM SPSS Statistics 20	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20880	900	1010	P	9	B	2	Tıp Bilişimi Uygulamaları	Tıp Bilişimi	IBM SPSS Statistics 20	Doç. Dr. Kamber KAŞALİ	Bilgisayar Lab.
+L	20881	490	600	P	3	D	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Periferik yayma)	Prof. Dr. Mustafa GÜL	Fizyoloji Lab.
+L	20881	610	720	P	3	C	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Periferik yayma)	Prof. Dr. Mustafa GÜL	Fizyoloji Lab.
+L	20881	780	890	P	3	B	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Periferik yayma)	Prof. Dr. Mustafa GÜL	Fizyoloji Lab.
+L	20881	900	1010	P	3	A	2	Fizyoloji	Fizyoloji	Fizyoloji Pratik (Periferik yayma)	Prof. Dr. Mustafa GÜL	Fizyoloji Lab.
+L	20882	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20882	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20882	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20882	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20885	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20885	780	1010	H	10		4	Ramazan Bayramı (Arefe)	Ramazan Bayramı (Arefe)			
+L	20886	490	1010	H	10		8	Ramazan Bayramı	Ramazan Bayramı			
+L	20887	490	1010	H	10		8	Ramazan Bayramı	Ramazan Bayramı			
+L	20888	490	1010	H	10		8	Ramazan Bayramı	Ramazan Bayramı			
+L	20889	490	540	D	5		1	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20889	570	600	D	5		1	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20889	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20889	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20889	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20891	490	1010	H	9		8	Tıp Bayramı	Tıp Bayramı			
+L	20892	490	720	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20892	780	1010	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20893	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20893	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20899	490	540	D	10		1	Koordinatör	Koordinatör	Kurul sınavının tartışılması	Kurul eğiticileri	Amfi 1
+L	20899	550	600	D	10		1	Koordinatör	Koordinatör	Kurul-6 Amaç ve Hedefleri	Kurul eğiticileri	Amfi 1
+L	20899	610	660	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Mikrobiyolojiye giriş	Prof. Dr. Halil YAZGI	Amfi 1
+L	20899	670	720	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Enfeksiyon etkenlerinin sınıflandırılması	Prof. Dr. Halil YAZGI	Amfi 1
+L	20899	780	890	T	1		2	Tıbbi Biyokimya	Biyokimya	Reaksiyonlarda Enerji Değişimi	Doç. Dr. Esra LALOĞLU	Amfi 1
+L	20899	900	1010	D	5		2	Girişimcilik ve İnovasyon	Girişimcilik	Öğrencilerin gruplara ayrılması-proje konularının belirlenmesi (Proje Çalışması)	Doç. Dr. Kamber KAŞALİ	Amfi 1
+L	20900	490	600	T	0		2	Anatomi	Anatomi	Gluteal bölge anatomisi	Dr. Öğr. Üyesi Burhan YARAR	Amfi 1
+L	20900	610	660	T	1		1	Tıbbi Biyokimya	Biyokimya	Reaksiyonlarda Enerji Değişimi	Doç. Dr. Esra LALOĞLU	Amfi 1
+L	20900	670	720	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Bakteri metabolizması	Doç. Dr. Özgür ÇELEBİ	Amfi 1
+L	20900	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20901	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20901	550	660	T	1		2	Tıbbi Biyokimya	Biyokimya	Mitokondriyel Taşıma Sistemleri	Doç. Dr. Muhammet ÇELİK	Amfi 1
+L	20901	670	720	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Mikrobiyolojide epidemiyoloji	Prof. Dr. Muhammet Hamidullah UYANIK	Amfi 1
+L	20901	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20902	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20902	610	660	T	0		1	Anatomi	Anatomi	Plexus lumbosacralis	Dr. Öğr. Üyesi Burhan YARAR	Amfi 1
+L	20902	670	720	T	0		1	Anatomi	Anatomi	Uyluğun ön ve medial bölgeleri	Dr. Öğr. Üyesi Burhan YARAR	Amfi 1
+L	20902	780	890	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Bakteri hücre yapısı	Prof. Dr. Hakan USLU	Amfi 1
+L	20902	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20903	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20903	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20903	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20903	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20906	490	600	T	0		2	Anatomi	Anatomi	Uyluğun arka ve lateral bölgesi-fossa poplitea	Doç. Dr. Cengiz ÖZTÜRK	Amfi 1
+L	20906	610	720	T	1		2	Tıbbi Biyokimya	Biyokimya	Yükseltgenme İndirgenme Reaksiyonları	Doç. Dr. Zafer BAYRAKTUTAN	Amfi 1
+L	20906	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20907	490	600	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Bakteri genetiği	Dr. Öğr. Üyesi Sümeyra Ebru UMUDUM	Amfi 1
+L	20907	610	720	T	0		2	Anatomi	Anatomi	Bacağın ön, yan ve arka bölgesi	Uzm. Dr. Melike TAÇCİ	Amfi 1
+L	20907	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20908	490	540	D	5		1	Girişimcilik ve İnovasyon	Girişimcilik	Projelerin inovatif özelliklerinin değerlendirilmesi (Proje Çalışması)	Danışman Öğretim Üyesi	Amfi 1
+L	20908	550	660	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Sterilizasyon ve dezenfeksiyon yöntemleri	Prof. Dr. Muhammet Hamidullah UYANIK	Amfi 1
+L	20908	670	720	T	7		1	Aile Hekimliği	Aile Hekimliği	Klinik vaka sunumu (Yenidoğan Sarılığı)	Prof. Dr. Yasemin ÇAYIR	Amfi 1
+L	20908	780	890	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Bakteri üremesi ve besiyerleri	Prof. Dr. Halil YAZGI	Amfi 1
+L	20908	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20909	490	600	P	10	A	2	Acil Tıp	Acil Tıp	Solunum yolu açma teknikleri	Dr. Öğr. Üyesi Mehmet MERAL	Klinik Beceri Lab 1
+L	20909	490	540	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik (Gluteal bölge ve lumbosacral plexus)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20909	490	600	P	4	B	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Lab araç ve gereçleri, mikroskop çeşitleri, sterilizasyon ve dezenfeksiyon)	Dr. Öğr. Üyesi Sümeyra Ebru UMUDUM	Mikrobiyoloji Lab.
+L	20909	550	600	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik (uyluk kasları ve fossa poplitea)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20909	610	720	P	10	B	2	Acil Tıp	Acil Tıp	Solunum yolu açma teknikleri	Dr. Öğr. Üyesi Mehmet MERAL	Klinik Beceri Lab 1
+L	20909	610	660	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik (Gluteal bölge ve lumbosacral plexus)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20909	610	720	P	4	A	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Lab araç ve gereçleri, mikroskop çeşitleri, sterilizasyon ve dezenfeksiyon)	Dr. Öğr. Üyesi Sümeyra Ebru UMUDUM	Mikrobiyoloji Lab.
+L	20909	670	720	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik (uyluk kasları ve fossa poplitea)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20909	780	890	P	10	C	2	Acil Tıp	Acil Tıp	Solunum yolu açma teknikleri	Dr. Öğr. Üyesi Mehmet MERAL	Klinik Beceri Lab 1
+L	20909	780	830	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik (Gluteal bölge ve lumbosacral plexus)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20909	780	890	P	4	D	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Lab araç ve gereçleri, mikroskop çeşitleri, sterilizasyon ve dezenfeksiyon)	Dr. Öğr. Üyesi Sümeyra Ebru UMUDUM	Mikrobiyoloji Lab.
+L	20909	840	890	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik (uyluk kasları ve fossa poplitea)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20909	900	1010	P	10	D	2	Acil Tıp	Acil Tıp	Solunum yolu açma teknikleri	Dr. Öğr. Üyesi Mehmet MERAL	Klinik Beceri Lab 1
+L	20909	900	950	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik (Gluteal bölge ve lumbosacral plexus)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20909	900	1010	P	4	C	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Lab araç ve gereçleri, mikroskop çeşitleri, sterilizasyon ve dezenfeksiyon)	Dr. Öğr. Üyesi Sümeyra Ebru UMUDUM	Mikrobiyoloji Lab.
+L	20909	960	1010	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik (uyluk kasları ve fossa poplitea)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20910	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20910	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20910	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20910	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20913	490	600	T	0		2	Anatomi	Anatomi	Ayak kasları	Doç. Dr. Cengiz ÖZTÜRK	Amfi 1
+L	20913	610	720	D	5		2	Girişimcilik ve İnovasyon	Girişimcilik	Proje fizibilite analizinin yapılması ve bütçe değerlendirmesi (Proje Çalışması)	Danışman Öğretim Üyesi	Amfi 1
+L	20913	780	890	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Vücudun mikrobiyal florası (mikrobiyota)	Dr. Öğr. Üyesi Sümeyra Ebru UMUDUM	Amfi 1
+L	20913	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20914	490	600	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Konak-Parazit ilişkileri ve infeksiyon zinciri	Prof. Dr. Halil YAZGI	Amfi 1
+L	20914	610	720	T	1		2	Tıbbi Biyokimya	Biyokimya	Biyolojik Oksidasyon	Doç. Dr. Zafer BAYRAKTUTAN	Amfi 1
+L	20914	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20915	490	540	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik (Bacak kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20915	490	600	P	4	C	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Besiyeri, ekim yöntemleri ve bakteri kolonileri)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20915	490	600	P	7	D	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Radial Arterden Nabız Alma ve Kan Basıncı Ölçme Becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20915	550	600	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik (Ayak kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20915	610	660	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik (Bacak kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20915	610	720	P	4	D	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Besiyeri, ekim yöntemleri ve bakteri kolonileri)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20915	610	720	P	7	C	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Radial Arterden Nabız Alma ve Kan Basıncı Ölçme Becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20915	670	720	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik (Ayak kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20915	780	830	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik (Bacak kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20915	780	890	P	4	A	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Besiyeri, ekim yöntemleri ve bakteri kolonileri)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20915	780	890	P	7	B	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Radial Arterden Nabız Alma ve Kan Basıncı Ölçme Becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20915	840	890	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik (Ayak kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20915	900	950	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik (Bacak kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20915	900	1010	P	4	B	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Besiyeri, ekim yöntemleri ve bakteri kolonileri)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20915	900	1010	P	7	A	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Radial Arterden Nabız Alma ve Kan Basıncı Ölçme Becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20915	960	1010	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik (Ayak kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20916	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20916	610	720	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Tıbbi virolojiye giriş	Prof. Dr. Hakan USLU	Amfi 1
+L	20916	780	830	T	1		1	Tıbbi Biyokimya	Biyokimya	Biyolojik Oksidasyon	Doç. Dr. Zafer BAYRAKTUTAN	Amfi 1
+L	20916	840	890	T	1		1	Tıbbi Biyokimya	Biyokimya	ETZ ve Oksidatif fosforilasyon	Doç. Dr. Zafer BAYRAKTUTAN	Amfi 1
+L	20916	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20917	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20917	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20917	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20917	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20920	490	600	T	2		2	Histoloji ve Embriyoloji	Histoloji	Sinir Doku Histolojisi	Prof. Dr. Osman Nuri KELEŞ	Amfi 1
+L	20920	610	720	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Tıbbi mikolojiye giriş	Dr. Öğr. Üyesi Sümeyra Ebru UMUDUM	Amfi 1
+L	20920	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20921	490	540	T	9		1	Yapay Zeka	Yapay Zeka	Temel Makine Öğrenmesi Algoritmaları	Doç. Dr. Şaban Oğuz DEMİRDÖĞEN	Amfi 1
+L	20921	550	600	T	9		1	Yapay Zeka	Yapay Zeka	Derin Öğrenme, Büyük Dil Modelleri (LLM), Üretken Yapay Zekâ ve Tıpta Güncel Uygulamalar	Doç. Dr. Şaban Oğuz DEMİRDÖĞEN	Amfi 1
+L	20921	610	720	T	1		2	Tıbbi Biyokimya	Biyokimya	ETZ ve Oksidatif fosforilasyon	Doç. Dr. Zafer BAYRAKTUTAN	Amfi 1
+L	20921	780	890	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Tıbbi parazitolojiye giriş	Prof. Dr. Hakan USLU	Amfi 1
+L	20921	900	1010	D	5		2	Girişimcilik ve İnovasyon	Girişimcilik	Proje yönteminin ve iş zaman çizelgesinin değerlendirilmesi (Proje Çalışması)	Danışman Öğretim Üyesi	Amfi 1
+L	20922	490	600	P	4	C	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Preperat hazırlama, boyalı ve boyasız mikroskobik inceleme)	Dr. Mahmut UÇAR	Mikrobiyoloji Lab.
+L	20922	610	720	P	4	D	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Preperat hazırlama, boyalı ve boyasız mikroskobik inceleme)	Dr. Mahmut UÇAR	Mikrobiyoloji Lab.
+L	20922	780	890	P	4	A	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Preperat hazırlama, boyalı ve boyasız mikroskobik inceleme)	Dr. Mahmut UÇAR	Mikrobiyoloji Lab.
+L	20922	900	1010	P	4	B	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Preperat hazırlama, boyalı ve boyasız mikroskobik inceleme)	Dr. Mahmut UÇAR	Mikrobiyoloji Lab.
+L	20923	490	600	P	10	A	2	Acil Tıp	Acil Tıp	Kardiyak arrestte temel yaşam desteği	Doç. Dr. Erdal TEKİN	Klinik Beceri Lab 1
+L	20923	610	720	P	10	B	2	Acil Tıp	Acil Tıp	Kardiyak arrestte temel yaşam desteği	Doç. Dr. Erdal TEKİN	Klinik Beceri Lab 1
+L	20923	780	890	P	10	C	2	Acil Tıp	Acil Tıp	Kardiyak arrestte temel yaşam desteği	Doç. Dr. Erdal TEKİN	Klinik Beceri Lab 1
+L	20923	900	1010	P	10	D	2	Acil Tıp	Acil Tıp	Kardiyak arrestte temel yaşam desteği	Doç. Dr. Erdal TEKİN	Klinik Beceri Lab 1
+L	20924	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20924	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20924	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20924	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20927	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20927	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20928	490	600	P	1	A	2	Tıbbi Biyokimya	Biyokimya	Kan Gazı Analizleri-Rutin Laboratuvar	Doç. Dr. Muhammet ÇELİK	Biyokimya Lab.
+L	20928	610	720	P	1	B	2	Tıbbi Biyokimya	Biyokimya	Kan Gazı Analizleri-Rutin Laboratuvar	Doç. Dr. Muhammet ÇELİK	Biyokimya Lab.
+L	20928	780	890	P	1	C	2	Tıbbi Biyokimya	Biyokimya	Kan Gazı Analizleri-Rutin Laboratuvar	Doç. Dr. Muhammet ÇELİK	Biyokimya Lab.
+L	20928	900	1010	P	1	D	2	Tıbbi Biyokimya	Biyokimya	Kan Gazı Analizleri-Rutin Laboratuvar	Doç. Dr. Muhammet ÇELİK	Biyokimya Lab.
+L	20929	490	600	P	2	D	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Sinir Doku)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20929	610	720	P	2	C	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Sinir Doku)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20929	780	890	P	2	B	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Sinir Doku)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20929	900	1010	P	2	A	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Sinir Doku)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20930	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20930	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20931	490	1010	H	5		8	Ulusal Egemenlik ve Çocuk Bayramı	Ulusal Egemenlik ve Çocuk Bayramı			
+L	20934	490	720	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20934	780	1010	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20935	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20935	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20936	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20936	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20939	490	1010	H	7		8	Emek ve Dayanışma Günü	Emek ve Dayanışma Günü			
+L	20941	490	540	D	10		1	Koordinatör	Koordinatör	Kurul sınavının tartışılması	Kurul eğiticileri	Amfi 1
+L	20941	550	600	D	10		1	Koordinatör	Koordinatör	Kurul-7 Amaç ve Hedefleri	Kurul eğiticileri	Amfi 1
+L	20941	610	720	T	2		2	Histoloji ve Embriyoloji	Histoloji	Spermatogenez	Prof. Dr. Osman Nuri KELEŞ	Amfi 1
+L	20941	780	890	T	0		2	Anatomi	Anatomi	Yüz anatomisi	Prof. Dr. Samet KAPAKİN	Amfi 1
+L	20941	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20942	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20942	550	660	T	0		2	Anatomi	Anatomi	Çiğneme kasları	Uzm. Dr. Melike TAÇCİ	Amfi 1
+L	20942	670	720	T	6		1	Halk Sağlığı	Halk Sağlığı	Temel Hallk Sağlığı	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Amfi 1
+L	20942	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20943	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20943	610	720	T	0		2	Anatomi	Anatomi	Suboccipital bölge ve derin sırt kasları	Doç. Dr. Cengiz ÖZTÜRK	Amfi 1
+L	20943	780	890	T	2		2	Histoloji ve Embriyoloji	Histoloji	Oogenez ve Menstrual Siklus	Prof. Dr. Osman Nuri KELEŞ	Amfi 1
+L	20943	900	950	T	7		1	Aile Hekimliği	Aile Hekimliği	Klinik vaka sunumu (Hipertansiyon)	Dr. Öğr. Üyesi Mehmet Akif NAS	Amfi 1
+L	20943	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20944	490	540	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik (Yüz bölgesi ve çiğneme kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20944	490	600	P	2	B	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Spermatogenez-Oogenez)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20944	550	600	P	0	A	1	Anatomi	Anatomi	Anatomi Pratik (Suboccipital bölge ve derin sırt kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20944	610	660	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik (Yüz bölgesi ve çiğneme kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20944	610	720	P	2	A	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Spermatogenez-Oogenez)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20944	670	720	P	0	B	1	Anatomi	Anatomi	Anatomi Pratik (Suboccipital bölge ve derin sırt kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20944	780	830	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik (Yüz bölgesi ve çiğneme kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20944	780	890	P	2	D	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Spermatogenez-Oogenez)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20944	840	890	P	0	C	1	Anatomi	Anatomi	Anatomi Pratik (Suboccipital bölge ve derin sırt kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20944	900	950	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik (Yüz bölgesi ve çiğneme kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20944	900	1010	P	2	C	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Spermatogenez-Oogenez)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20944	960	1010	P	0	D	1	Anatomi	Anatomi	Anatomi Pratik (Suboccipital bölge ve derin sırt kasları)	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20945	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20945	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20945	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20945	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20948	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20948	610	720	T	2		2	Histoloji ve Embriyoloji	Histoloji	Gelişimin 1.ve 2. Haftaları	Prof. Dr. Tuba DEMİRCİ	Amfi 1
+L	20948	780	830	T	9		1	Biyoistatistik	Biyoistat.	Biyoistatistiğe giriş ve veri çeşitleri	Doç. Dr. Kamber KAŞALİ	Amfi 1
+L	20948	840	890	T	9		1	Biyoistatistik	Biyoistat.	Hipotez testleri ve kullanım yerleri	Doç. Dr. Kamber KAŞALİ	Amfi 1
+L	20948	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20949	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20949	610	720	T	2		2	Histoloji ve Embriyoloji	Histoloji	Gelişimin 3. Haftası	Prof. Dr. Tuba DEMİRCİ	Amfi 1
+L	20949	780	830	T	6		1	Halk Sağlığı	Halk Sağlığı	Toplumda Hastalık ve Sağlık Kavramı	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Amfi 1
+L	20949	840	890	T	6		1	Halk Sağlığı	Halk Sağlığı	Çevre ile Sağlık İlişkisi	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Amfi 1
+L	20949	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20950	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20950	550	660	T	0		2	Anatomi	Anatomi	Boyun ön ve yan bölgesi anatomisi	Dr. Öğr. Üyesi Burhan YARAR	Amfi 1
+L	20950	670	720	T	6		1	Halk Sağlığı	Halk Sağlığı	Kadın ve Sağlık	Dr. Öğr. Üyesi Aysun ARAS	Amfi 1
+L	20950	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20951	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20951	780	830	T	9		1	Biyoistatistik	Biyoistat.	Merkezi dağılım ölçüleri	Doç. Dr. Kamber KAŞALİ	Amfi 1
+L	20951	840	890	T	9		1	Biyoistatistik	Biyoistat.	Merkezi Yaygınlık ölçütleri	Doç. Dr. Kamber KAŞALİ	Amfi 1
+L	20951	900	950	T	6		1	Halk Sağlığı	Halk Sağlığı	Bulaşıcı Hastalıklar kontrolü	Dr. Öğr. Üyesi Sinan YILMAZ	Amfi 1
+L	20951	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20952	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20952	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20952	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20952	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20953	780	1010	H	5		4	Kurban Bayramı (Arefe)	Kurban Bayramı (Arefe)			
+L	20954	490	1010	H	5		8	Kurban Bayramı	Kurban Bayramı			
+L	20955	490	1010	H	5		8	Kurban Bayramı	Kurban Bayramı			
+L	20956	490	1010	H	5		8	Kurban Bayramı	Kurban Bayramı			
+L	20957	490	1010	H	5		8	Kurban Bayramı	Kurban Bayramı			
+L	20958	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20958	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20959	490	600	D	5		2	Yabancı Dil - I	Yabancı Dil - I		Rahmi KARADABAĞ	Amfi 1
+L	20959	610	720	D	10		2	Atatürk İlk.ve İnk.Tar.	Atatürk İlkeleri		İnk Tar. Öğr. Üyesi	Amfi 1
+L	20959	780	890	D	5		2	Türk Dili	Türk Dili		Türk Dili Öğr. Üyesi	Amfi 1
+L	20959	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20962	490	600	P	0	D	2	Anatomi	Anatomi	Anatomi Pratik (Boyun ön ve yan bölgesi )	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20962	610	720	P	0	C	2	Anatomi	Anatomi	Anatomi Pratik (Boyun ön ve yan bölgesi )	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20962	780	890	P	0	B	2	Anatomi	Anatomi	Anatomi Pratik (Boyun ön ve yan bölgesi )	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20962	900	1010	P	0	A	2	Anatomi	Anatomi	Anatomi Pratik (Boyun ön ve yan bölgesi )	Anatomi ABD Öğr.Üyeleri	Anatomi Lab.3
+L	20963	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20963	610	720	T	2		2	Histoloji ve Embriyoloji	Histoloji	Fetal Zarlar, Plasenta Gelişimi ve İkizler	Prof. Dr. Osman Nuri KELEŞ	Amfi 1
+L	20963	780	830	T	9		1	Biyoistatistik	Biyoistat.	Teorik dağılımlar (normal dağılım)	Doç. Dr. Kamber KAŞALİ	Amfi 1
+L	20963	840	890	T	9		1	Biyoistatistik	Biyoistat.	Teorik dağılımlar (diğer dağılım)	Doç. Dr. Kamber KAŞALİ	Amfi 1
+L	20963	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20964	490	540	T	9		1	Biyoistatistik	Biyoistat.	Örnekleme ve örnek dağılım	Doç. Dr. Kamber KAŞALİ	Amfi 1
+L	20964	550	600	T	9		1	Biyoistatistik	Biyoistat.	Veri dönüştürme ve Güven aralıkları	Doç. Dr. Kamber KAŞALİ	Amfi 1
+L	20964	610	660	T	6		1	Halk Sağlığı	Halk Sağlığı	Aşılama Hizmetleri	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Amfi 1
+L	20964	670	720	T	6		1	Halk Sağlığı	Halk Sağlığı	Çocuk ve Sağlık	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Amfi 1
+L	20964	780	890	T	2		2	Histoloji ve Embriyoloji	Histoloji	Gelişim Defektleri ve Teratoloji	Prof. Dr. Osman Nuri KELEŞ	Amfi 1
+L	20964	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20965	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20965	610	720	T	1		2	Tıbbi Biyokimya	Biyokimya	Serbest oksijen radikalleri ve lipit peroksidasyonu	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 1
+L	20965	780	830	T	9		1	Biyoistatistik	Biyoistat.	Araştırma tipleri 1	Doç. Dr. Kamber KAŞALİ	Amfi 1
+L	20965	840	890	T	9		1	Biyoistatistik	Biyoistat.	Araştırma tipleri 2	Doç. Dr. Kamber KAŞALİ	Amfi 1
+L	20965	900	950	T	6		1	Halk Sağlığı	Halk Sağlığı	Beslenme ve Sağlık	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Amfi 1
+L	20965	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20966	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20966	840	1010	F	11		3	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20969	490	600	P	7	B	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Ampül ve flakon şeklindeki ilacı hazırlama, Intramuskuler (Kas içine) Enjeksiyon Yapma Becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ	Klinik Beceri Lab 1
+L	20969	610	720	P	7	A	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Ampül ve flakon şeklindeki ilacı hazırlama, Intramuskuler (Kas içine) Enjeksiyon Yapma Becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ	Klinik Beceri Lab 1
+L	20969	780	890	P	7	D	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Ampül ve flakon şeklindeki ilacı hazırlama, Intramuskuler (Kas içine) Enjeksiyon Yapma Becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ	Klinik Beceri Lab 1
+L	20969	900	1010	P	7	C	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Ampül ve flakon şeklindeki ilacı hazırlama, Intramuskuler (Kas içine) Enjeksiyon Yapma Becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ	Klinik Beceri Lab 1
+L	20970	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20970	610	660	T	9		1	Biyoistatistik	Biyoistat.	Kohort araştırmaları	Doç. Dr. Kamber KAŞALİ	Amfi 1
+L	20970	670	720	T	6		1	Halk Sağlığı	Halk Sağlığı	Sigara ve Sağlık	Dr. Öğr. Üyesi Aysun ARAS	Amfi 1
+L	20970	780	890	T	2		2	Histoloji ve Embriyoloji	Histoloji	Gelişimin 4-8. Haftaları	Prof. Dr. Osman Nuri KELEŞ	Amfi 1
+L	20970	900	950	T	6		1	Halk Sağlığı	Halk Sağlığı	Kronik Hastalıklar Epidemiyolojisi	Dr. Öğr. Üyesi Sinan YILMAZ	Amfi 1
+L	20970	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20971	490	720	K	7		4	Tıp ve Sağlık Alanında Girişimcilik ve İnovasyon Öğrenci Kongresi-5	Kongre	Proje Sunumları ve Değerlendirilmesi	Doç. Dr. Kamber KAŞALİ	
+L	20971	780	1010	K	7		4	Tıp ve Sağlık Alanında Girişimcilik ve İnovasyon Öğrenci Kongresi-5	Kongre	Proje Sunumları ve Değerlendirilmesi	Doç. Dr. Kamber KAŞALİ	
+L	20972	490	600	P	2	C	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Plasenta)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20972	610	720	P	2	D	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Plasenta)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20972	780	890	P	2	A	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Plasenta)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20972	900	1010	P	2	B	2	Histoloji ve Embriyoloji	Histoloji	Histoloji Pratik (Plasenta)	Prof. Dr. Osman Nuri KELEŞ	Histoloji Lab.
+L	20973	490	600	T	2		2	Histoloji ve Embriyoloji	Histoloji	Yardımcı Üreme teknikleri	Prof. Dr. Tuba DEMİRCİ	Amfi 1
+L	20973	610	660	T	9		1	Biyoistatistik	Biyoistat.	Klinik araştırmalar	Doç. Dr. Kamber KAŞALİ	Amfi 1
+L	20973	670	720	T	9		1	Biyoistatistik	Biyoistat.	Vaka kontrol araştırması	Doç. Dr. Kamber KAŞALİ	Amfi 1
+L	20973	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20976	490	720	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20976	780	1010	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20977	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20977	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20978	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1
+L	20978	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Koordinatörler	Amfi 1

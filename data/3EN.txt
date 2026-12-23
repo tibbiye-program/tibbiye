@@ -1,0 +1,890 @@
+K	1	20717	20749	Biologic Basis of Diseases
+K	2	20752	20777	Circulation System Diseases
+K	3	20780	20805	Respiration System Diseases
+K	4	20808	20833	Hematopoetic System Diseases
+K	5	20850	20896	Gastrointestinal System Diseases
+K	6	20899	20938	Urogenital System Diseases
+K	7	20941	20980	Neuroendocrine and Leucomotor System Diseases
+W	20717	1
+W	20724	2
+W	20731	3
+W	20738	4
+W	20745	5
+W	20752	6
+W	20759	7
+W	20766	8
+W	20773	9
+W	20780	10
+W	20787	11
+W	20794	12
+W	20801	13
+W	20808	14
+W	20815	15
+W	20822	16
+W	20829	17
+W	20836	18
+W	20843	19
+W	20850	20
+W	20857	21
+W	20864	22
+W	20871	23
+W	20878	24
+W	20885	25
+W	20892	26
+W	20899	27
+W	20906	28
+W	20913	29
+W	20920	30
+W	20927	31
+W	20934	32
+W	20941	33
+W	20948	34
+W	20955	35
+W	20962	36
+W	20969	37
+W	20976	37
+X	20748	490	1010	1	Pratik	Laboratories	0	
+X	20749	810	1010	1	Teorik	Class 3	1	Ders programında yer Amfi 3 yazıyor.
+X	20776	490	1010	2	Pratik	Laboratories	0	
+X	20777	810	1010	2	Teorik	Class 3	1	Ders programında yer Amfi 3 yazıyor.
+X	20804	490	1010	3	Pratik	Laboratories	0	
+X	20805	810	1010	3	Teorik	Class 3	1	Ders programında yer Amfi 3 yazıyor.
+X	20832	490	1010	4	Pratik	Laboratories	0	
+X	20833	810	1010	4	Teorik	Class 3	1	Ders programında saat 13:00–15:50 yazıyor. Ders programında yer Amfi 3 yazıyor.
+X	20895	490	1010	5	Pratik	Laboratories	0	
+X	20896	810	1010	5	Teorik	Class 3	1	Ders programında saat 13:00–15:50 yazıyor. Ders programında yer Amfi 3 yazıyor.
+X	20937	490	1010	6	Pratik	Laboratories	0	
+X	20938	810	1010	6	Teorik	Class 3	1	Ders programında saat 13:00–15:50 yazıyor. Ders programında yer Amfi 3 yazıyor.
+X	20979	490	1010	7	Pratik	Laboratories	0	
+X	20980	810	1010	7	Teorik	Class 3	1	Ders programında saat 13:00–15:50 yazıyor. Ders programında yer Amfi 3 yazıyor.
+X	21000	490	1010	YS	Pratik	Laboratories	0	
+X	21001	810	1010	YS	Teorik	Amfi 3	0	
+X	21021	490	1010	BS	Pratik	Laboratories	0	
+X	21022	810	1010	BS	Teorik	Amfi 3	2	Ders programında saat 09:30–12:00 yazıyor. Fakülteden teyit et. Ders programında yer Amfi 1 yazıyor.
+L	20717	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20717	610	660	T	4		1	Medical Microbiology	Microbiology	General characteristics of anaerobic bacteria	Doç. Dr. Özgür ÇELEBİ	Class 3
+L	20717	670	720	T	6		1	Public Health	Public Health	Introduction to Public Health	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Class 3
+L	20717	780	830	T	5		1	Medical Pharmacology	Pharmacology	Introduction to chemotheraphy	Prof. Dr. Elif ÇADIRCI	Class 3
+L	20717	840	890	T	5		1	Medical Pharmacology	Pharmacology	ß lactamase antibiotics I (penicilines)	Prof. Dr. Elif ÇADIRCI	Class 3
+L	20717	900	1010	T	8		2	Medical Pathology	Pathology	Diseases of the Immune System, and Autoimmune disease	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20718	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20718	610	660	T	5		1	Medical Pharmacology	Pharmacology	Antimalarial drugs	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20718	670	720	T	5		1	Medical Pharmacology	Pharmacology	ß lactamase antibiotics II (cephalosporins and others)	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20718	780	890	T	2		2	Medical Genetics	Genetics	Congenital Abnormalities and Dysmorphic Syndromes	Dr. Öğr. Üyesi Büşra SARUHAN	Class 3
+L	20718	900	950	T	4		1	Medical Microbiology	Microbiology	Clostridia	Doç. Dr. Özgür ÇELEBİ	Class 3
+L	20718	960	1010	T	4		1	Medical Microbiology	Microbiology	Bacillus anthracis and other aerobic spore forming bacili	Doç. Dr. Özgür ÇELEBİ	Class 3
+L	20719	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20719	610	660	T	5		1	Medical Pharmacology	Pharmacology	Aminoglycosides and the other narrow spectrum antibiotics	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20719	670	720	T	5		1	Medical Pharmacology	Pharmacology	Sulfonamides, Trimethoprim cotrimoxazole	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20719	780	830	T	8		1	Medical Pathology	Pathology	Diseases of the Immune System, and Autoimmune disease	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20719	840	890	T	8		1	Medical Pathology	Pathology	Transplantation pathology	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20719	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20720	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20720	550	600	T	8		1	Medical Pathology	Pathology	Amyloidosis	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20720	610	660	T	8		1	Medical Pathology	Pathology	Pathology of the granulomatous inflammatory diseases	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20720	670	720	T	4		1	Infectious Diseases	Infectious Diseases	Introduction to infectious diseases	Prof. Dr. Ayşe ALBAYRAK	Class 3
+L	20720	780	830	T	5		1	Medical Pharmacology	Pharmacology	Tetracyclines, amphenicoles and fluoquinolones	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20720	840	890	T	5		1	Medical Pharmacology	Pharmacology	Introduction to autonomic nervous system drugs	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20720	900	1010	T	2		2	Medical Genetics	Genetics	Genetic Assesment and Counselling	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 3
+L	20721	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20721	550	600	T	7		1	Medical Education	Medical Education	Introduction of Peer Education Programme	Doç. Dr. Esra ÇINAR TANRIVERDİ	Class 3
+L	20721	610	660	T	7		1	Medical Education	Medical Education	Identification of Peer Educators	Doç. Dr. Esra ÇINAR TANRIVERDİ	Class 3
+L	20721	670	720	T	8		1	Medical Pathology	Pathology	Environmental pathology	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20721	780	890	T	4		2	Medical Microbiology	Microbiology	Borrelia, Leptospira, and Treponema	Prof. Dr. Muhammet Hamidullah UYANIK	Class 3
+L	20721	900	950	T	9		1	Nuclear Medicine	Nuclear Medicine	The definition of radiation and the principles of nuclear medicine methods	Doç. Dr. Adem MAMAN	Class 3
+L	20721	960	1010	T	4		1	Infectious Diseases	Infectious Diseases	Fever pathogenesis and fever of unknown origin	Doç. Dr. Fatma KESMEZ CAN	Class 3
+L	20724	490	600	P	4	E	2	Medical Microbiology	Microbiology	Practice (Anaerobic bacteria)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20724	610	660	T	6		1	Public Health	Public Health	School Health Services	Dr. Öğr. Üyesi Aysun ARAS	Class 3
+L	20724	670	720	T	9		1	Nuclear Medicine	Nuclear Medicine	Radiotion biological effects, radiation protection and radiopharmacy	Doç. Dr. Adem MAMAN	Class 3
+L	20724	780	830	T	4		1	Infectious Diseases	Infectious Diseases	Defense mechanisms against microorganisms and predisposing factors for infections	Prof. Dr. Zülal ÖZKURT	Class 3
+L	20724	840	890	T	4		1	Infectious Diseases	Infectious Diseases	Clinical picture in skin and soft tissue infections	Prof. Dr. Zülal ÖZKURT	Class 3
+L	20724	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20725	490	540	T	6		1	Public Health	Public Health	The definition and concept of epidemiology	Dr. Öğr. Üyesi Sinan YILMAZ	Class 3
+L	20725	550	600	T	6		1	Public Health	Public Health	The scientific method	Dr. Öğr. Üyesi Sinan YILMAZ	Class 3
+L	20725	610	660	T	4		1	Medical Microbiology	Microbiology	Non-spore forming Gram-positive anaerobic bacteria	Doç. Dr. Özgür ÇELEBİ	Class 3
+L	20725	670	720	T	4		1	Medical Microbiology	Microbiology	Anaerobic Gram-negative bacteria	Doç. Dr. Özgür ÇELEBİ	Class 3
+L	20725	780	830	T	5		1	Medical Pharmacology	Pharmacology	Macrolide and lincosamide antibiotics	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20725	840	890	T	5		1	Medical Pharmacology	Pharmacology	Antiseptics, disinfectants and ectoparasite drugs	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20725	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20726	490	600	T	2		2	Medical Genetics	Genetics	Clinical Cytogenetics	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 3
+L	20726	610	660	T	4		1	Medical Microbiology	Microbiology	Brucella and Listeria	Doç. Dr. Özgür ÇELEBİ	Class 3
+L	20726	670	720	T	4		1	Medical Microbiology	Microbiology	Actinobacillus, Capnocytophaga, Eikenella, Kingella	Doç. Dr. Özgür ÇELEBİ	Class 3
+L	20726	780	890	T	4		2	Infectious Diseases	Infectious Diseases	Causes and differential diagnosis of CNS infections	Doç. Dr. Fatma KESMEZ CAN	Class 3
+L	20726	900	1010	D	7		2	University Elective Course 3 (UEC-3)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20727	490	540	T	6		1	Public Health	Public Health	Primary Health Care	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Class 3
+L	20727	550	660	T	4		2	Infectious Diseases	Infectious Diseases	Causes and differential diagnosis of respiratory infections	Prof. Dr. Kemalettin ÖZDEN	Class 3
+L	20727	670	720	T	4		1	Medical Microbiology	Microbiology	Non-fermentative Gram-negative bacteria	Prof. Dr. Muhammet Hamidullah UYANIK	Class 3
+L	20727	780	830	T	6		1	Public Health	Public Health	Doctor and patient relationship	Dr. Öğr. Üyesi Aysun ARAS	Class 3
+L	20727	840	890	T	1		1	Pediatrics	Pediatrics	Neonatology, basic definitions	Prof. Dr. Kadir Şerafettin TEKGÜNDÜZ	Class 3
+L	20727	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20728	490	540	T	5		1	Medical Pharmacology	Pharmacology	Parasympathomimetic drugs	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20728	550	600	T	5		1	Medical Pharmacology	Pharmacology	Parasympatholytic drugs	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20728	610	660	T	4		1	Medical Microbiology	Microbiology	Neisseria and Moraxella	Doç. Dr. Özgür ÇELEBİ	Class 3
+L	20728	670	720	T	4		1	Medical Microbiology	Microbiology	Haemophilus and Bordetella	Prof. Dr. Muhammet Hamidullah UYANIK	Class 3
+L	20728	780	830	T	6		1	Public Health	Public Health	Demography and Health	Prof. Dr. Zahide KOŞAN	Class 3
+L	20728	840	890	T	6		1	Public Health	Public Health	Environmental health	Prof. Dr. Zahide KOŞAN	Class 3
+L	20728	900	1010	T	4		2	Medical Microbiology	Microbiology	Streptococcus	Prof. Dr. Hakan USLU	Class 3
+L	20731	490	600	P	4	E	2	Medical Microbiology	Microbiology	Practice (Streptococcus and Neisseria)	Dr. Mahmut UÇAR	Mikrobiyoloji Lab.
+L	20731	610	660	T	4		1	Infectious Diseases	Infectious Diseases	Causes and differential diagnosis of skin infections	Prof. Dr. Zülal ÖZKURT	Class 3
+L	20731	670	720	T	4		1	Infectious Diseases	Infectious Diseases	Causes and differential diagnosis of urinary tract infections	Prof. Dr. Zülal ÖZKURT	Class 3
+L	20731	780	890	T	6		2	Public Health	Public Health	Health status indicators	Prof. Dr. Serhat VANÇELİK	Class 3
+L	20731	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20732	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20732	550	600	T	5		1	Eye Diseases	Eye Diseases	Conjunctivits	Doç. Dr. Emine ÇİNİCİ	Class 3
+L	20732	610	720	T	4		2	Infectious Diseases	Infectious Diseases	Causes and differential diagnosis of viral hepatitis	Doç. Dr. Handan ALAY	Class 3
+L	20732	780	890	T	2		2	Medical Genetics	Genetics	Clinical Cytogenetics	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 3
+L	20732	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20733	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20733	610	720	T	4		2	Medical Microbiology	Microbiology	Pathogens in healthcare associated infections	Prof. Dr. Muhammet Hamidullah UYANIK	Class 3
+L	20733	780	890	P	4	E	2	Medical Microbiology	Microbiology	Practice (Staphylococci)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20733	900	1010	D	7		2	University Elective Course 3 (UEC-3)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20734	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20734	550	600	T	6		1	Public Health	Public Health	Health System of Turkey	Prof. Dr. Serhat VANÇELİK	Class 3
+L	20734	610	660	T	6		1	Public Health	Public Health	Health System of World	Prof. Dr. Serhat VANÇELİK	Class 3
+L	20734	670	720	T	5		1	Eye Diseases	Eye Diseases	Keratit and Üveitler	Dr. Öğr. Üyesi Büşra ÇALIŞKAN	Class 3
+L	20734	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20735	490	600	T	4		2	Medical Microbiology	Microbiology	Staphylococcus	Doç. Dr. Özgür ÇELEBİ	Class 3
+L	20735	610	660	T	4		1	Infectious Diseases	Infectious Diseases	Causes and differential diagnosis of GIS infections	Prof. Dr. Ayşe ALBAYRAK	Class 3
+L	20735	670	720	T	9		1	Nuclear Medicine	Nuclear Medicine	İnfection application of methods.	Prof. Dr. Ali ŞAHİN	Class 3
+L	20735	780	830	T	6		1	Public Health	Public Health	Growth monitoring	Prof. Dr. Serhat VANÇELİK	Class 3
+L	20735	840	890	T	6		1	Public Health	Public Health	Childhood health problems	Prof. Dr. Serhat VANÇELİK	Class 3
+L	20735	900	1010	T	4		2	Medical Microbiology	Microbiology	Herpesviruses	Prof. Dr. Hakan USLU	Class 3
+L	20738	490	600	T	8		2	Medical Pathology	Pathology	Environmental pathology	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20738	610	720	T	5		2	Medical Pharmacology	Pharmacology	Sympathicomimetic drugs	Doç. Dr. Ufuk OKKAY	Class 3
+L	20738	780	890	T	2		2	Medical Genetics	Genetics	Genetic Factors in Common Diseases	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 3
+L	20738	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20739	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20739	610	720	T	4		2	Medical Microbiology	Microbiology	Adenoviruses, Rotaviruses ve Coronaviruses	Prof. Dr. Muhammet Hamidullah UYANIK	Class 3
+L	20739	780	890	T	8		2	Medical Pathology	Pathology	Genetic Diseases and Diseases of Infancy and Childhood	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20739	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20740	490	540	T	8		1	Medical Pathology	Pathology	Genetic Diseases and Diseases of Infancy and Childhood	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20740	550	600	T	5		1	Medical Pharmacology	Pharmacology	Antifungal drugs	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20740	610	660	T	5		1	Medical Pharmacology	Pharmacology	Antiviral drugs	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20740	670	720	T	4		1	Medical Microbiology	Microbiology	Calicivirus, Norwalk virus and Astrovirus	Doç. Dr. Özgür ÇELEBİ	Class 3
+L	20740	780	890	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20740	900	1010	D	7		2	University Elective Course 3 (UEC-3)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20741	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20741	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20742	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20742	610	720	T	2		2	Medical Genetics	Genetics	Clinical Cytogenetics	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 3
+L	20742	780	830	T	4		1	Medical Microbiology	Microbiology	Oncogenic viruses	Doç. Dr. Özgür ÇELEBİ	Class 3
+L	20742	840	890	T	4		1	Medical Microbiology	Microbiology	Laboratory diagnosis in viral diseases	Doç. Dr. Özgür ÇELEBİ	Class 3
+L	20742	900	1010	P	8	E	2	Medical Pathology	Pathology	Medical Pathology Practice(Diseases of the Immune System, and Autoimmune disease,amyloidosis)	Doç. Dr. Betül GÜNDOĞDU	Patoloji Lab.
+L	20745	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20745	550	600	T	4		1	Medical Microbiology	Microbiology	Rhabdoviruses	Doç. Dr. Özgür ÇELEBİ	Class 3
+L	20745	610	660	T	4		1	Infectious Diseases	Infectious Diseases	Hospital infections	Prof. Dr. Kemalettin ÖZDEN	Class 3
+L	20745	670	720	T	4		1	Infectious Diseases	Infectious Diseases	Infections in the immune compromised patient	Prof. Dr. Kemalettin ÖZDEN	Class 3
+L	20745	780	830	T	5		1	Medical Pharmacology	Pharmacology	Sympatholytic drugs	Doç. Dr. Ufuk OKKAY	Class 3
+L	20745	840	890	T	5		1	Medical Pharmacology	Pharmacology	Ganglioplegic and neuromuscular blocker drugs	Doç. Dr. Ufuk OKKAY	Class 3
+L	20745	900	1010	T	4		2	Medical Microbiology	Microbiology	Arboviruses and Parvoviruses	Prof. Dr. Hakan USLU	Class 3
+L	20746	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20746	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20747	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20747	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20752	490	540	D	5		1	Coordinator	Coordinator	Evaluation of committee exam	Lecturer	Class 3
+L	20752	550	600	D	5		1	Coordinator	Coordinator	Committee 2 Aims and Objectives	Lecturer	Class 3
+L	20752	610	720	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20752	780	830	T	5		1	Medical Pharmacology	Pharmacology	Antihypertansive drugs I	Prof. Dr. Zekai HALICI	Class 3
+L	20752	840	890	T	5		1	Medical Pharmacology	Pharmacology	Antihypertansive drugs II	Prof. Dr. Zekai HALICI	Class 3
+L	20752	900	950	T	1		1	Pediatrics	Pediatrics	Anamnesis and physical examination	Dr. Öğr. Üyesi Turgay ARAS	Class 3
+L	20752	960	1010	T	5		1	Eye Diseases	Eye Diseases	Semiology in eye diseases	Dr. Öğr. Üyesi Mustafa YILDIRIM	Class 3
+L	20753	490	540	T	7		1	Family Medicine	Family Medicine	Basics of periodical health care	Doç. Dr. Mustafa BAYRAKTAR	Class 3
+L	20753	550	600	T	7		1	Family Medicine	Family Medicine	Guidelines for periodical health care	Doç. Dr. Mustafa BAYRAKTAR	Class 3
+L	20753	610	720	T	8		2	Medical Pathology	Pathology	Atherosclerosis	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 3
+L	20753	780	890	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20753	900	950	T	6		1	Public Health	Public Health	Epidemiological Approach and Causality	Doç. Dr. Sinan YILMAZ	Class 3
+L	20753	960	1010	T	6		1	Public Health	Public Health	Epidemiological Measurement-I	Doç. Dr. Sinan YILMAZ	Class 3
+L	20754	490	540	T	1		1	Pediatrics	Pediatrics	Growth and development monitoring	Prof. Dr. Zerrin ORBAK	Class 3
+L	20754	550	600	D	9		1	Conversation with the Dean of the Faculty	Dean talk		Dean of the Faculty of Medicine	Amfi 3
+L	20754	610	660	T	5		1	Medical Pharmacology	Pharmacology	Antiarrhythmic drugs	Prof. Dr. Elif ÇADIRCI	Class 3
+L	20754	670	720	T	8		1	Medical Pathology	Pathology	Aneurysms and hypertensive vessel diseases	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 3
+L	20754	780	1010	H	7		4	Day of Republic	Day of Republic			
+L	20755	490	1010	H	7		8	Day of Republic	Day of Republic			
+L	20756	490	540	T	6		1	Public Health	Public Health	Epidemiological Measurement-II	Doç. Dr. Sinan YILMAZ	Class 3
+L	20756	550	600	T	6		1	Public Health	Public Health	Descriptive Epidemiology	Doç. Dr. Sinan YILMAZ	Class 3
+L	20756	610	660	T	5		1	Medical Pharmacology	Pharmacology	Heart failure drugs	Prof. Dr. Zekai HALICI	Class 3
+L	20756	670	720	T	5		1	Medical Pharmacology	Pharmacology	Antianginal drugs	Prof. Dr. Zekai HALICI	Class 3
+L	20756	780	830	T	6		1	Public Health	Public Health	Drinking and domestic water	Prof. Dr. Zahide KOŞAN	Class 3
+L	20756	840	890	T	6		1	Public Health	Public Health	Air pollution	Prof. Dr. Zahide KOŞAN	Class 3
+L	20756	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20759	490	540	T	1		1	Pediatrics	Pediatrics	Shock	Prof. Dr. Naci CEVİZ	Class 3
+L	20759	550	600	T	0		1	Cardiology	Cardiology	Clinical electrocardiography (ECG), Normal ECG	Doç. Dr. Oktay GÜLCÜ	Class 3
+L	20759	610	660	T	6		1	Public Health	Public Health	Climate change and health effects	Prof. Dr. Zahide KOŞAN	Class 3
+L	20759	670	720	T	6		1	Public Health	Public Health	Wastes	Prof. Dr. Zahide KOŞAN	Class 3
+L	20759	780	830	T	5		1	Medical Pharmacology	Pharmacology	ß blocker drugs	Prof. Dr. Zekai HALICI	Class 3
+L	20759	840	950	T	7		2	Family Medicine	Family Medicine	Adolescent health	Prof. Dr. Yasemin ÇAYIR	Class 3
+L	20759	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20760	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20760	550	600	T	1		1	Pediatrics	Pediatrics	Fever, causes of fever and unknown fever	Prof. Dr. Zafer BIÇAKÇI	Class 3
+L	20760	610	660	T	0		1	Cardiology	Cardiology	Symptoms and signs in heart diseases	Prof. Dr. Hüseyin ŞENOCAK	Class 3
+L	20760	670	720	T	0		1	Cardiology	Cardiology	Cardiac examination, auscultation	Prof. Dr. Hüseyin ŞENOCAK	Class 3
+L	20760	780	890	T	6		2	Public Health	Public Health	Disaster health care	Prof. Dr. Zahide KOŞAN	Class 3
+L	20760	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20761	490	540	T	5		1	Eye Diseases	Eye Diseases	Eye tumors	Dr. Öğr. Üyesi Mustafa YILDIRIM	Class 3
+L	20761	550	600	T	5		1	Eye Diseases	Eye Diseases	Vasküler Diseases and Eye	Dr. Öğr. Üyesi Mustafa YILDIRIM	Class 3
+L	20761	610	660	T	6		1	Public Health	Public Health	Cross-Sectional Studies and Community Surveys	Doç. Dr. Sinan YILMAZ	Class 3
+L	20761	670	720	T	6		1	Public Health	Public Health	Case-Control Research	Doç. Dr. Sinan YILMAZ	Class 3
+L	20761	780	830	T	5		1	Medical Pharmacology	Pharmacology	Diuretic drugs	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20761	840	890	T	1		1	Pediatrics	Pediatrics	immunodeficiency and co-infections	Dr. Öğr. Üyesi Tuğba GÜLER	Class 3
+L	20761	900	1010	D	7		2	University Elective Course 3 (UEC-3)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20762	490	540	T	0		1	Cardiology	Cardiology	Cardiac dysrhythmias (Arrhythmias)-1	Doç. Dr. Gökhan CEYHUN	Class 3
+L	20762	550	600	T	0		1	Cardiology	Cardiology	Cardiac dysrhythmias (Arrhythmias)-2	Doç. Dr. Gökhan CEYHUN	Class 3
+L	20762	610	720	T	8		2	Medical Pathology	Pathology	Vasculitis	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 3
+L	20762	780	890	P	7	E	2	Medical Education	Medical Education	(MBL) Suturing Process and Suture Removal	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20762	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20763	490	540	T	7		1	Family Medicine	Family Medicine	Men Health	Prof. Dr. Yasemin ÇAYIR	Class 3
+L	20763	550	600	T	0		1	Cardiology	Cardiology	Acute rheumatic Fever	Doç. Dr. Gökhan CEYHUN	Class 3
+L	20763	610	660	T	0		1	Cardiology	Cardiology	Ischemic (Coronary) Heart Disease-1	Doç. Dr. Oğuzhan BİRDAL	Class 3
+L	20763	670	720	T	0		1	Cardiology	Cardiology	Ischemic (Coronary) Heart Disease-2	Doç. Dr. Oğuzhan BİRDAL	Class 3
+L	20763	780	830	T	8		1	Medical Pathology	Pathology	Tumors and malformation of vessels	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 3
+L	20763	840	890	T	8		1	Medical Pathology	Pathology	Infective Endocarditis	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 3
+L	20763	900	950	T	6		1	Public Health	Public Health	Cohort Research	Doç. Dr. Sinan YILMAZ	Class 3
+L	20763	960	1010	T	6		1	Public Health	Public Health	Experimental Research	Doç. Dr. Sinan YILMAZ	Class 3
+L	20766	490	540	T	6		1	Public Health	Public Health	Methodological Research	Doç. Dr. Sinan YILMAZ	Class 3
+L	20766	550	600	T	6		1	Public Health	Public Health	Epidemiology of Infectious Diseases	Doç. Dr. Sinan YILMAZ	Class 3
+L	20766	610	660	T	5		1	Medical Pharmacology	Pharmacology	Peripheral vasodilators	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20766	670	720	T	5		1	Medical Pharmacology	Pharmacology	Hypolipidemic drugs	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20766	780	890	T	1		2	Medical Biochemistry	Biochemistry	Clinical enzymology	Prof. Dr. Nurinnisa ÖZTÜRK	Class 3
+L	20766	900	1010	T	8		2	Medical Pathology	Pathology	Ischemic and hypertensive heart diseases	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 3
+L	20767	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20767	550	600	T	0		1	Cardiology	Cardiology	Arterial hypertension	Dr. Öğr. Üyesi Sidar Şiyar AYDIN	Class 3
+L	20767	610	660	T	8		1	Medical Pathology	Pathology	Valvular heart disease and cardiomyopates	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 3
+L	20767	670	720	T	8		1	Medical Pathology	Pathology	Pericardial disease and tumors of the heat	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 3
+L	20767	780	830	T	9		1	Nuclear Medicine	Nuclear Medicine	The nuclear medicine methods in heart diseases	Prof. Dr. Ali ŞAHİN	Class 3
+L	20767	840	890	T	0		1	Cardiology	Cardiology	Acute Heart Failure, Cardiogenic Shock	Prof. Dr. Serdar SEVİMLİ	Class 3
+L	20767	900	1010	P	8	E	2	Medical Pathology	Pathology	Medical Pathology Practice(Atherosclerosis,Vasculit,Tumors and malformation of vessels)	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Patoloji Lab.
+L	20768	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20768	610	660	T	0		1	Cardiology	Cardiology	Valvular heart diseases-1	Dr. Öğr. Üyesi İbrahim SARAÇ	Class 3
+L	20768	670	720	T	0		1	Cardiology	Cardiology	Valvular heart diseases-2	Dr. Öğr. Üyesi İbrahim SARAÇ	Class 3
+L	20768	780	890	T	1		2	Medical Biochemistry	Biochemistry	Disorders of lipid metabolism	Doç. Dr. Zafer BAYRAKTUTAN	Class 3
+L	20768	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20769	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20769	550	600	T	0		1	Cardiology	Cardiology	Chronic Heart Failure	Doç. Dr. Yavuzer KOZA	Class 3
+L	20769	610	660	T	9		1	Radiology	Radiology	Radiology of circulatory system I	Prof. Dr. Abdulmecit KANTARCI	Class 3
+L	20769	670	720	T	9		1	Radiology	Radiology	Radiology of circulatory system II	Prof. Dr. Abdulmecit KANTARCI	Class 3
+L	20769	780	830	T	1		1	Pediatrics	Pediatrics	Congenital heart diseases, symptoms	Prof. Dr. Naci CEVİZ	Class 3
+L	20769	840	890	T	1		1	Pediatrics	Pediatrics	Foetal and neonatal circulation	Prof. Dr. Naci CEVİZ	Class 3
+L	20769	900	950	T	0		1	Cardiology	Cardiology	Pericardial diseases, pericarditis	Prof. Dr. Muhammed Hakan TAŞ	Class 3
+L	20769	960	1010	T	0		1	Cardiology	Cardiology	Myocardial diseases, myocarditis	Prof. Dr. Muhammed Hakan TAŞ	Class 3
+L	20770	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20770	550	600	T	1		1	Medical Biochemistry	Biochemistry	Cardiac enzymes	Prof. Dr. Nurinnisa ÖZTÜRK	Class 3
+L	20770	610	720	T	1		2	Medical Biochemistry	Biochemistry	Acid-base equilibrium and oxygen transport	Prof. Dr. Nurinnisa ÖZTÜRK	Class 3
+L	20770	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20773	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20773	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20774	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20774	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20775	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20775	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20780	490	540	D	5		1	Coordinator	Coordinator	Evaluation of committee exam	Lecturer	Class 3
+L	20780	550	600	D	5		1	Coordinator	Coordinator	Committee 3 Aims and Objectives	Lecturer	Class 3
+L	20780	610	720	T	8		2	Medical Pathology	Pathology	Chronic diffuse interstitial (restrictive) diseases	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20780	780	890	T	7		2	Family Medicine	Family Medicine	Tobacco cessation counseling	Prof. Dr. Yasemin ÇAYIR	Class 3
+L	20780	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20781	490	600	T	8		2	Medical Pathology	Pathology	Pulmonary infections	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20781	610	660	T	4		1	Medical Microbiology	Microbiology	Corynebacterium	Prof. Dr. Muhammet Hamidullah UYANIK	Class 3
+L	20781	670	720	T	4		1	Medical Microbiology	Microbiology	Legionella, Francisella and Erysipelothrix	Prof. Dr. Muhammet Hamidullah UYANIK	Class 3
+L	20781	780	830	T	10		1	Ear Nose and Throat Diseases	ENT	Tracheotomy	Prof. Dr. Arzu TATAR	Class 3
+L	20781	840	890	T	10		1	Ear Nose and Throat Diseases	ENT	Rhinosinusitis	Prof. Dr. Arzu TATAR	Class 3
+L	20781	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20782	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20782	550	600	T	1		1	Pediatrics	Pediatrics	Ethiology of cough and hemoptisis	Prof. Dr. Hakan DÖNERAY	Class 3
+L	20782	610	720	T	4		2	Medical Microbiology	Microbiology	Mycobacteria and Nocardia	Prof. Dr. Hakan USLU	Class 3
+L	20782	780	890	T	8		2	Medical Pathology	Pathology	Neoplastic disease of the lung	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20782	900	1010	D	7		2	University Elective Course 3 (UEC-3)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20783	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20783	550	600	T	5		1	Chest Diseases	Chest Diseases	Approach to Respiratory System Symtoms	Doç. Dr. Alperen AKSAKAL	Class 3
+L	20783	610	660	T	5		1	Chest Diseases	Chest Diseases	Cigarette and tobacco control	Doç. Dr. Alperen AKSAKAL	Class 3
+L	20783	670	720	T	7		1	Family Medicine	Family Medicine	Domestic violence	Dr. Öğr. Üyesi Suat SİNCAN	Class 3
+L	20783	780	830	T	5		1	Medical Pharmacology	Pharmacology	Antituberculoid ve antileprosy drugs	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20783	840	890	T	5		1	Medical Pharmacology	Pharmacology	Antitussives and expectorants	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20783	900	950	T	9		1	Radiation Oncology	Radiation Oncology	Basic principles of radiotherapy	Dr. Öğr. Üyesi Burak ERDEMCİ	Class 3
+L	20783	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20784	490	540	T	10		1	Ear Nose and Throat Diseases	ENT	Tonsillopharyngitis	Prof. Dr. Arzu TATAR	Class 3
+L	20784	550	600	T	10		1	Ear Nose and Throat Diseases	ENT	Vertigo	Prof. Dr. Arzu TATAR	Class 3
+L	20784	610	720	T	8		2	Medical Pathology	Pathology	Pathology of the pleura	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20784	780	830	T	5		1	Chest Diseases	Chest Diseases	Asthma	Prof. Dr. Elif YILMAZEL UÇAR	Class 3
+L	20784	840	890	T	5		1	Chest Diseases	Chest Diseases	Pulmonary thromboemboli	Prof. Dr. Elif YILMAZEL UÇAR	Class 3
+L	20784	900	950	T	7		1	Communication Skills	Communication Skills	The importance of emotional and social intelligence in human relationships.	Prof. Dr. Osman SAMANCI	Class 3
+L	20784	960	1010	T	7		1	Communication Skills	Communication Skills	The main factors affecting emotional and social intelligence	Prof. Dr. Osman SAMANCI	Class 3
+L	20787	490	540	T	10		1	Ear Nose and Throat Diseases	ENT	The ethiology of hearing loss	Dr. Öğr. Üyesi Ozan KUDUBAN	Class 3
+L	20787	550	600	T	10		1	Ear Nose and Throat Diseases	ENT	Acute and chronic otitis media	Dr. Öğr. Üyesi Ozan KUDUBAN	Class 3
+L	20787	610	720	T	8		2	Medical Pathology	Pathology	Obstructive pulmonary diseases	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20787	780	890	P	9		2	Radiology	Radiology	(MBL) Reading PA chest X-rays	Prof. Dr. Ahmet YALÇIN	Class 3
+L	20787	900	950	T	9		1	Radiation Oncology	Radiation Oncology	Radiotherapy of lung cancers	Doç. Dr. Hilal KIZILTUNÇ ÖZMEN	Class 3
+L	20787	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20788	490	540	T	5		1	Eye Diseases	Eye Diseases	Metabolic and endocrine diseases and eye	Doç. Dr. Emine ÇİNİCİ	Class 3
+L	20788	550	600	T	7		1	Family Medicine	Family Medicine	(BSHS) Geriatric health	Prof. Dr. Yasemin ÇAYIR	Class 3
+L	20788	610	660	T	7		1	Family Medicine	Family Medicine	Traditional medicine	Prof. Dr. Yasemin ÇAYIR	Class 3
+L	20788	670	720	T	4		1	Medical Microbiology	Microbiology	Mycoplasma and Ureaplasma	Doç. Dr. Özgür ÇELEBİ	Class 3
+L	20788	780	830	T	6		1	Public Health	Public Health	(BSHS) Accidents and safe life	Prof. Dr. Zahide KOŞAN	Class 3
+L	20788	840	890	T	6		1	Public Health	Public Health	Monitoring and Surveillance of communicable diseases	Prof. Dr. Zahide KOŞAN	Class 3
+L	20788	900	950	T	9		1	Nuclear Medicine	Nuclear Medicine	The nuclear medicine methods in lung diseases	Doç. Dr. Adem MAMAN	Class 3
+L	20788	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20789	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20789	610	720	T	8		2	Medical Pathology	Pathology	Pathology of the nose, paranasal sinuses, larynx and nasopharynx	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20789	780	830	T	10		1	Ear Nose and Throat Diseases	ENT	Epistaxis	Dr. Öğr. Üyesi Ozan KUDUBAN	Class 3
+L	20789	840	890	T	10		1	Ear Nose and Throat Diseases	ENT	The causes of nasal obstruction	Dr. Öğr. Üyesi Ozan KUDUBAN	Class 3
+L	20789	900	1010	D	7		2	University Elective Course 3 (UEC-3)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20790	490	600	T	9		2	Radiology	Radiology	Radiology of respiratory system I-II	Prof. Dr. Fatih ALPER	Class 3
+L	20790	610	660	T	5		1	Chest Diseases	Chest Diseases	Diagnostic Methods in Chest Diseases	Prof. Dr. Ömer ARAZ	Class 3
+L	20790	670	720	T	5		1	Chest Diseases	Chest Diseases	COPD	Prof. Dr. Ömer ARAZ	Class 3
+L	20790	780	890	T	4		2	Medical Microbiology	Microbiology	Myxovirus and Togavirus	Prof. Dr. Hakan USLU	Class 3
+L	20790	900	950	T	5		1	Medical Pharmacology	Pharmacology	Bronchodilator drugs and therapeutic gases	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20790	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20791	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20791	610	660	P	0	E2	1	Cardiology	Cardiology	(MBL) Listening lung and heart sounds	Doç. Dr. Oktay GÜLCÜ, Dr. Öğr. Üyesi İbrahim SARAÇ, Dr. Öğr. Üyesi S.Şiyar AYDIN	Klinik Beceri Lab 1
+L	20791	610	660	P	5	E1	1	Chest Diseases	Chest Diseases	(MBL) Listening lung and heart sounds	Doç. Dr. Alperen AKSAKAL	Klinik Beceri Lab 1
+L	20791	670	720	P	0	E1	1	Cardiology	Cardiology	(MBL) Listening lung and heart sounds	Doç. Dr. Oktay GÜLCÜ, Dr. Öğr. Üyesi İbrahim SARAÇ, Dr. Öğr. Üyesi S.Şiyar AYDIN	Klinik Beceri Lab 1
+L	20791	670	720	P	5	E2	1	Chest Diseases	Chest Diseases	(MBL) Listening lung and heart sounds	Doç. Dr. Alperen AKSAKAL	Klinik Beceri Lab 1
+L	20791	780	890	T	8		2	Medical Pathology	Pathology	Pathology of the mediastinum	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20791	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20794	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20794	610	660	T	8		1	Medical Pathology	Pathology	Disordersof epidermal maturation and acute inflammatory dermatoses	Doç. Dr. Ebru ŞENER	Class 3
+L	20794	670	720	T	8		1	Medical Pathology	Pathology	Blistering (Bullous) disease	Doç. Dr. Ebru ŞENER	Class 3
+L	20794	780	830	T	6		1	Public Health	Public Health	Research Bias and Confounding Factors	Doç. Dr. Sinan YILMAZ	Class 3
+L	20794	840	890	T	6		1	Public Health	Public Health	Evidence-Based Medicine	Doç. Dr. Sinan YILMAZ	Class 3
+L	20794	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20795	490	600	T	8		2	Medical Pathology	Pathology	Chronic inflammatory dermatoses	Doç. Dr. Ebru ŞENER	Class 3
+L	20795	610	660	T	9		1	Radiation Oncology	Radiation Oncology	Radiotherapy of head-neck cancers	Dr. Öğr. Üyesi Orhan SEZEN	Class 3
+L	20795	670	720	T	4		1	Medical Microbiology	Microbiology	Microbiological examination of respiratory samples	Doç. Dr. Özgür ÇELEBİ	Class 3
+L	20795	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20796	490	540	T	6		1	Public Health	Public Health	Research Planning-I	Doç. Dr. Sinan YILMAZ	Class 3
+L	20796	550	600	T	6		1	Public Health	Public Health	Research Planning-II	Doç. Dr. Sinan YILMAZ	Class 3
+L	20796	610	660	T	7		1	Communication Skills	Communication Skills	The effect of emotional and social intelligence on career development	Prof. Dr. Osman SAMANCI	Class 3
+L	20796	670	720	T	7		1	Communication Skills	Communication Skills	To develop emotional and social skills	Prof. Dr. Osman SAMANCI	Class 3
+L	20796	780	830	T	5		1	Chest Diseases	Chest Diseases	Pneumonias	Prof. Dr. Elif YILMAZEL UÇAR	Class 3
+L	20796	840	890	T	5		1	Chest Diseases	Chest Diseases	Tuberculosis	Prof. Dr. Ömer ARAZ	Class 3
+L	20796	900	1010	D	7		2	University Elective Course 3 (UEC-3)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20797	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20797	550	600	T	1		1	Pediatrics	Pediatrics	Dyspnea, cyanosis	Prof. Dr. Naci CEVİZ	Class 3
+L	20797	610	660	T	1		1	Pediatrics	Pediatrics	Syncope	Prof. Dr. Naci CEVİZ	Class 3
+L	20797	670	720	T	4		1	Medical Microbiology	Microbiology	Microbiological examination of blood and other sterile body fluids	Prof. Dr. Hakan USLU	Class 3
+L	20797	780	890	T	8		2	Medical Pathology	Pathology	Skin Tumors	Doç. Dr. Ebru ŞENER	Class 3
+L	20797	900	950	T	6		1	Public Health	Public Health	Zoonotic diseases and protection	Dr. Öğr. Üyesi Aysun ARAS	Class 2
+L	20797	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20798	490	600	P	4	E	2	Medical Microbiology	Microbiology	Practice (Mycobacteria and Corynebacteria)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20798	610	720	P	8	E	2	Medical Pathology	Pathology	Medical Pathology Practice(Obstructive pulmonary diseases,Neoplastic disease of the lung,Pulmonary infections,skin tumors	Doç. Dr. Betül GÜNDOĞDU	Patoloji Lab.
+L	20798	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20801	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20801	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20802	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20802	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20803	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20803	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20808	490	540	D	5		1	Coordinator	Coordinator	Evaluation of committee exam	Lecturer	Class 3
+L	20808	550	600	D	5		1	Coordinator	Coordinator	Committee 4 Aims and Objectives	Lecturer	Class 3
+L	20808	610	660	T	6		1	Public Health	Public Health	(BSHS) Elderly Health	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Class 3
+L	20808	670	720	T	1		1	Pediatrics	Pediatrics	Classification of anemia	Prof. Dr. Zafer BIÇAKÇI	Class 3
+L	20808	780	830	T	9		1	Internal Medicine	Internal Medicine	Interpretation of Hematopoiesis and Complete Blood Count Tests	Prof. Dr. İlhami KİKİ	Class 3
+L	20808	840	890	T	6		1	Public Health	Public Health	Cansers	Prof. Dr. Serhat VANÇELİK	Class 3
+L	20808	900	1010	T	1		2	Medical Biochemistry	Biochemistry	Iron hemoglobin and porphirine metabolism	Doç. Dr. Esra LALOĞLU	Class 3
+L	20809	490	600	T	8		2	Medical Pathology	Pathology	Non-neoplastic disorders of white blood cells	Doç. Dr. Ebru ŞENER	Class 3
+L	20809	610	660	T	1		1	Medical Biochemistry	Biochemistry	Red blood cell metabolism disorders	Doç. Dr. Muhammet ÇELİK	Class 3
+L	20809	670	720	T	9		1	Internal Medicine	Internal Medicine	Approach to cancer patient	Dr. Öğr. Üyesi Aykut TURHAN	Class 3
+L	20809	780	890	T	8		2	Child and Adolescent Psychiatry	Child Psychiatry	Autism Spectrum Disorder	Doç. Dr. Esen YILDIRIM DEMİRDÖĞEN	Class 3
+L	20809	900	950	T	8		1	Psychiatry	Psychiatry	Definitions and concepts in Psychiatry	Dr. Öğr. Üyesi Esat Fahri AYDIN	Class 3
+L	20809	960	1010	T	8		1	Psychiatry	Psychiatry	Psychiatric examination	Dr. Öğr. Üyesi Esat Fahri AYDIN	Class 3
+L	20810	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20810	550	660	T	7		2	Medical Education	Medical Education	Breaking Bad News (Flipped Classroom) (This lesson is part of the Breaking Bad News module, and attendance is compulsory.)	Doç. Dr. Esra ÇINAR TANRIVERDİ	Class 3
+L	20810	670	720	T	5		1	Eye Diseases	Eye Diseases	Strabismus	Doç. Dr. Emine ÇİNİCİ	Class 3
+L	20810	780	890	T	8		2	Medical Pathology	Pathology	Neoplastic disorders of white blood cells-Hodgkin disease	Doç. Dr. Ebru ŞENER	Class 3
+L	20810	900	1010	D	7		2	University Elective Course 3 (UEC-3)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20811	490	600	T	6		2	Public Health	Public Health	Hypertansion and diabetes	Prof. Dr. Serhat VANÇELİK	Class 3
+L	20811	610	660	T	9		1	Internal Medicine	Internal Medicine	Early Detection and Screening of Cancer	Dr. Öğr. Üyesi Aykut TURHAN	Class 3
+L	20811	670	720	T	9		1	Internal Medicine	Internal Medicine	Cancer pain management	Dr. Öğr. Üyesi Aykut TURHAN	Class 3
+L	20811	780	890	P	7	E	2	Medical Education	Medical Education	Breaking Bad News (Simule Patient Interview)	Doç. Dr. Esra ÇINAR TANRIVERDİ	Simülasyon Lab.
+L	20811	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20812	490	600	T	8		2	Medical Pathology	Pathology	Neoplastic disorders of white blood cells-Non-hodgkin's lymphomas	Doç. Dr. Ebru ŞENER	Class 3
+L	20812	610	720	T	8		2	Child and Adolescent Psychiatry	Child Psychiatry	Intellectual Disability	Doç. Dr. Mehmet Akif AKINCI	Class 3
+L	20812	780	890	T	7		2	Family Medicine	Family Medicine	Healthy child follow-up in family practice	Prof. Dr. Yasemin ÇAYIR	Class 3
+L	20812	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20815	490	600	T	8		2	Child and Adolescent Psychiatry	Child Psychiatry	Attention Deficit Hyperactivity Disorder	Doç. Dr. Abdullah BOZKURT	Class 3
+L	20815	610	660	T	1		1	Pediatrics	Pediatrics	Reasons of lymphadenopathy	Prof. Dr. Zafer BIÇAKÇI	Class 3
+L	20815	670	720	T	1		1	Pediatrics	Pediatrics	Blood transfusion and its complications	Prof. Dr. Zafer BIÇAKÇI	Class 3
+L	20815	780	890	T	8		2	Medical Pathology	Pathology	Myeloid Neoplasms	Doç. Dr. Ebru ŞENER	Class 3
+L	20815	900	1010	T	8		2	Psychiatry	Psychiatry	Anxiety and Mood Disorders	Dr. Öğr. Üyesi Esat Fahri AYDIN	Class 3
+L	20816	490	540	T	9		1	Internal Medicine	Internal Medicine	Blood and blood products transfusion	Doç. Dr. Gülden SİNCAN	Class 3
+L	20816	550	600	T	9		1	Internal Medicine	Internal Medicine	General approach to anemia	Doç. Dr. Gülden SİNCAN	Class 3
+L	20816	610	720	T	6		2	Public Health	Public Health	Occupational health and safety, occupational medicine	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Class 3
+L	20816	780	890	T	1		2	Medical Biochemistry	Biochemistry	Plasma proteins	Prof. Dr. Ahmet KIZILTUNÇ	Class 3
+L	20816	900	950	T	5		1	Medical Pharmacology	Pharmacology	Antianemic drugs	Prof. Dr. Elif ÇADIRCI	Class 3
+L	20816	960	1010	T	5		1	Medical Pharmacology	Pharmacology	Drugs increasing plasma volume and drugs used in liquid-electrolit water equilibrium drugs	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20817	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20817	610	660	T	6		1	Public Health	Public Health	(BSHS) Outbreaks investigations	Prof. Dr. Zahide KOŞAN	Class 3
+L	20817	670	720	T	5		1	Eye Diseases	Eye Diseases	Pupilla reactions and nerve diseases	Dr. Öğr. Üyesi Büşra ÇALIŞKAN	Class 3
+L	20817	780	890	T	6		2	Public Health	Public Health	Vector transmitted diseases and protection	Dr. Öğr. Üyesi Aysun ARAS	Class 3
+L	20817	900	1010	D	7		2	University Elective Course 3 (UEC-3)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20818	490	600	T	8		2	Psychiatry	Psychiatry	Psychotic Disorders	Dr. Öğr. Üyesi Esat Fahri AYDIN	Class 3
+L	20818	610	720	T	8		2	Medical Pathology	Pathology	Myeloid Neoplasms	Doç. Dr. Ebru ŞENER	Class 3
+L	20818	780	890	T	1		2	Medical Biochemistry	Biochemistry	Biochemical changes in liver disease	Prof. Dr. Ahmet KIZILTUNÇ	Class 3
+L	20818	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20819	490	1010	H	10		8	New Year's Day	New Year's Day			
+L	20822	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20822	550	600	T	8		1	Medical Pathology	Pathology	Plasma cell dyscrasias	Doç. Dr. Ebru ŞENER	Class 3
+L	20822	610	660	T	6		1	Public Health	Public Health	Immunization-vaccine preventable diseases	Prof. Dr. Serhat VANÇELİK	Class 3
+L	20822	670	720	T	6		1	Public Health	Public Health	Vaccine Reject and Hesitancy	Prof. Dr. Serhat VANÇELİK	Class 3
+L	20822	780	890	T	9		2	Nuclear Medicine	Nuclear Medicine	Nuclear oncology and radionuclide therapy	Doç. Dr. Adem MAMAN	Class 3
+L	20822	900	950	T	9		1	Radiation Oncology	Radiation Oncology	Radiotherapy of Hodkgin an Non Hodkgin Lymphomas	Dr. Öğr. Üyesi Orhan SEZEN	Class 3
+L	20822	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20823	490	600	T	8		2	Child and Adolescent Psychiatry	Child Psychiatry	(BSHS) Child Abuse	Doç. Dr. Mehmet Akif AKINCI	Class 3
+L	20823	610	720	P	7	E	2	Medical Education	Medical Education	Breaking Bad News (Debrifing)	Doç. Dr. Esra ÇINAR TANRIVERDİ	PDO-5
+L	20823	780	890	T	6		2	Public Health	Public Health	(BSHS) Occupational diseases	Prof. Dr. Serhat VANÇELİK	Class 3
+L	20823	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20824	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20824	550	600	T	9		1	Internal Medicine	Internal Medicine	Skin cancer	Dr. Öğr. Üyesi Aykut TURHAN	Class 3
+L	20824	610	720	T	6		2	Public Health	Public Health	Zoonotic diseases and protection	Dr. Öğr. Üyesi Aysun ARAS	Class 3
+L	20824	780	890	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20824	900	1010	D	7		2	University Elective Course 3 (UEC-3)	Elective		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20825	490	540	T	5		1	Medical Pharmacology	Pharmacology	Antithrombotic and anticoagulant drugs	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20825	550	600	T	5		1	Medical Pharmacology	Pharmacology	Hemostatic drugs	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20825	610	660	T	8		1	Medical Pathology	Pathology	Histiocytosis	Doç. Dr. Ebru ŞENER	Class 3
+L	20825	670	720	T	8		1	Medical Pathology	Pathology	Diseases of spleen and thymus	Doç. Dr. Ebru ŞENER	Class 3
+L	20825	780	830	T	6		1	Public Health	Public Health	Control of water and foodborn diseaster	Prof. Dr. Zahide KOŞAN	Class 3
+L	20825	840	890	T	6		1	Public Health	Public Health	New and re-emerging infections diseases	Prof. Dr. Zahide KOŞAN	Class 3
+L	20825	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20826	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20826	610	720	P	8	E	2	Medical Pathology	Pathology	Medical Pathology Practice(Neoplastic disorders of white blood,plasma cell dyscrasias)	Doç. Dr. Ebru ŞENER	Patoloji Lab.
+L	20826	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20829	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20829	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20830	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20830	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20831	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20831	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20834	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20835	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20836	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20837	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20838	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20839	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20840	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20841	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20842	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20843	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20844	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20845	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20846	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20847	490	1010	H	9		8	Semester Holiday	Semester Holiday			
+L	20850	490	540	D	5		1	Coordinator	Coordinator	Committee 5 Aims and Objectives	Lecturer	Class 3
+L	20850	550	600	T	1		1	Pediatrics	Pediatrics	Vomiting and gastroesophageal reflux	Dr. Öğr. Üyesi Ayşe TAKIM	Class 3
+L	20850	610	660	T	4		1	Infectious Diseases	Infectious Diseases	Approach to the patient with diarrhea	Prof. Dr. Ayşe ALBAYRAK	Class 3
+L	20850	670	720	T	9		1	Internal Medicine	Internal Medicine	Approach to the icteric patient (ÖnT)	Prof. Dr. Ömer YILMAZ	Class 3
+L	20850	780	830	T	5		1	Medical Pharmacology	Pharmacology	Peptic ulcer drugs	Prof. Dr. Elif ÇADIRCI	Class 3
+L	20850	840	890	T	5		1	Medical Pharmacology	Pharmacology	Emetic and anti-emetic drugs	Prof. Dr. Elif ÇADIRCI	Class 3
+L	20850	900	1010	T	10		2	General Surgery	General Surgery	Anamnesis, physical examination and diagnostic paths	Doç. Dr. Nurhak AKSUNGUR	Class 3
+L	20851	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20851	550	600	T	1		1	Pediatrics	Pediatrics	Gastrointestinal bleeding	Dr. Öğr. Üyesi Şeyda KORKMAZ	Class 3
+L	20851	610	660	T	4		1	Medical Microbiology	Microbiology	Enterobacteriales: General properties	Prof. Dr. Muhammet Hamidullah UYANIK	Class 3
+L	20851	670	720	T	1		1	Pediatrics	Pediatrics	Abdominal pain and peptic ulcer	Dr. Öğr. Üyesi Ragıp Afşin ALAY	Class 3
+L	20851	780	890	T	8		2	Medical Pathology	Pathology	Pathology of the mouth, oropharynx and salivary glands	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20851	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20852	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20852	780	890	T	8		2	Medical Pathology	Pathology	Disease of the esophagus	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20852	900	950	T	4		1	Infectious Diseases	Infectious Diseases	Acute viral hepatitis	Doç. Dr. Handan ALAY	Class 3
+L	20852	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20853	490	540	T	5		1	Medical Pharmacology	Pharmacology	Antidiaretics, laxatives, purgatives	Prof. Dr. Elif ÇADIRCI	Class 3
+L	20853	550	600	T	5		1	Medical Pharmacology	Pharmacology	Vitamins	Prof. Dr. Elif ÇADIRCI	Class 3
+L	20853	610	720	T	9		2	Internal Medicine	Internal Medicine	GIS Symptamatology	Doç. Dr. Bülent ALBAYRAK	Class 3
+L	20853	780	890	T	1		2	Medical Biochemistry	Biochemistry	GIS hormones and enzymes	Prof. Dr. Ahmet KIZILTUNÇ	Class 3
+L	20853	900	1010	T	8		2	Medical Pathology	Pathology	Disease of the stomach	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20854	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20854	610	720	T	7		2	Family Medicine	Family Medicine	Pregnancy follow-up in primary care	Prof. Dr. Yasemin ÇAYIR	Class 3
+L	20854	780	890	T	8		2	Medical Pathology	Pathology	Gastric polyps and tumors	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20854	900	950	T	4		1	Infectious Diseases	Infectious Diseases	Approach to the patient with jaundice and the bilurubin metabolism	Prof. Dr. Ayşe ALBAYRAK	Class 3
+L	20854	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20857	490	600	T	4		2	Medical Microbiology	Microbiology	Genera of Escherichia, Shigella and Salmonella	Prof. Dr. Muhammet Hamidullah UYANIK	Class 3
+L	20857	610	720	T	8		2	Medical Pathology	Pathology	Non-tumoral lesions of small-large intestines	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20857	780	830	T	5		1	Medical Pharmacology	Pharmacology	Antiamibic drugs ve other antiprotozoal drugs	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20857	840	890	T	5		1	Medical Pharmacology	Pharmacology	Antihelmintic drugs	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20857	900	1010	T	7		2	Medical Education	Medical Education	Dealing with the difficult patient (Flipped Classroom) (This lesson is part of the Dealing with the difficult patient module, and attendance is compulsory.)	Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Class 3
+L	20858	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20858	550	600	T	1		1	Pediatrics	Pediatrics	Acute diarrhea	Dr. Öğr. Üyesi Ragıp Afşin ALAY	Class 3
+L	20858	610	720	T	8		2	Medical Pathology	Pathology	Non-tumoral lesions of small-large intestines	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20858	780	890	T	4		2	Medical Microbiology	Microbiology	Other medically important Enterobacteriales members	Prof. Dr. Muhammet Hamidullah UYANIK	Class 3
+L	20858	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20859	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20859	550	600	T	9		1	Radiology	Radiology	Radiology of GIS I	Dr. Öğr. Üyesi Fahri AYDIN	Class 3
+L	20859	610	720	T	10		2	General Surgery	General Surgery	Acute abdomen and peritonitis	Dr. Öğr. Üyesi Enes AĞIRMAN	Class 3
+L	20859	780	890	T	8		2	Medical Pathology	Pathology	Tumors of the small and large intestine	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20859	900	950	T	7		1	Family Medicine	Family Medicine	Medical literature database	Prof. Dr. Yasemin ÇAYIR	Class 3
+L	20859	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20860	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20860	610	660	P	8	E	1	Medical Pathology	Pathology	Medical Pathology Practice(Disease of the esophagus,Disease of the stomach)	Doç. Dr. Betül GÜNDOĞDU	Patoloji Lab.
+L	20860	670	720	P	8	E	1	Medical Pathology	Pathology	Medical Pathology Practice(Tumors of the small and large intestine)	Doç. Dr. Betül GÜNDOĞDU	Patoloji Lab.
+L	20860	780	890	P	7	E	2	Medical Education	Medical Education	Dealing with the difficult patient. (Simule Patient Interview)	Doç. Dr. Esra ÇINAR TANRIVERDİ	Simülasyon Lab.
+L	20860	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20861	490	540	T	4		1	Medical Microbiology	Microbiology	Genera of Vibrio, Aeromonas and Plesiomonas	Prof. Dr. Muhammet Hamidullah UYANIK	Class 3
+L	20861	550	600	T	4		1	Medical Microbiology	Microbiology	Genera of Campylobacter and Helicobacter	Prof. Dr. Muhammet Hamidullah UYANIK	Class 3
+L	20861	610	720	T	8		2	Medical Pathology	Pathology	General Features of Liver Disease	Prof. Dr. Elif DEMİRCİ	Class 3
+L	20861	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20864	490	600	T	8		2	Medical Pathology	Pathology	Hepatitis	Prof. Dr. Elif DEMİRCİ	Class 3
+L	20864	610	660	T	1		1	Pediatrics	Pediatrics	Ethiology of ascites and edema	Dr. Öğr. Üyesi Turgay ARAS	Class 3
+L	20864	670	720	T	10		1	General Surgery	General Surgery	Intestinal obstructions	Doç. Dr. Nurhak AKSUNGUR	Class 3
+L	20864	780	890	T	4		2	Medical Microbiology	Microbiology	Picornaviruses	Prof. Dr. Muhammet Hamidullah UYANIK	Class 3
+L	20864	900	1010	D	5		2	Medical Professionalism and Ethics	Ethics		Doç. Dr. Esra ÇINAR TANRIVERDİ	Class 3
+L	20865	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20865	610	720	T	4		2	Medical Microbiology	Microbiology	Hepatitis viruses	Prof. Dr. Hakan USLU	Class 3
+L	20865	780	830	T	8		1	Medical Pathology	Pathology	Disorders of the gallbladder and extrahepatic bile ducts	Prof. Dr. Elif DEMİRCİ	Class 3
+L	20865	840	890	T	8		1	Medical Pathology	Pathology	Disorders of the exocrine pancreas	Prof. Dr. Elif DEMİRCİ	Class 3
+L	20865	900	950	T	5		1	Medical Pharmacology	Pharmacology	Antineoplastics	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20865	960	1010	T	5		1	Medical Pharmacology	Pharmacology	Calciotropic drugs (Calcium,parathyroid hormone, vitamin D)	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20866	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20866	610	660	T	10		1	General Surgery	General Surgery	Hernias	Dr. Öğr. Üyesi Metin YILDIZ	Class 3
+L	20866	670	720	T	1		1	Pediatrics	Pediatrics	Obesity	Prof. Dr. Zerrin ORBAK	Class 3
+L	20866	780	890	T	4		2	Medical Microbiology	Microbiology	Retroviruses	Prof. Dr. Hakan USLU	Class 3
+L	20866	900	950	T	9		1	Nuclear Medicine	Nuclear Medicine	The methods of gastrointestinal system scintigraphy.	Doç. Dr. Adem MAMAN	Class 3
+L	20866	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20867	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20867	610	720	T	10		2	General Surgery	General Surgery	Gastric carcinom	Prof. Dr. Yavuz ALBAYRAK	Class 3
+L	20867	780	890	T	8		2	Medical Pathology	Pathology	Nodules and Tumors of Liver	Prof. Dr. Elif DEMİRCİ	Class 3
+L	20867	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20868	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20868	610	660	T	10		1	General Surgery	General Surgery	Surgical diseases of the pancreas	Prof. Dr. Erdem KARADENİZ	Class 3
+L	20868	670	720	T	5		1	Medical Pharmacology	Pharmacology	Immunomodulators	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20868	780	890	T	1		2	Medical Biochemistry	Biochemistry	Adipokines and AMPK	Doç. Dr. Zafer BAYRAKTUTAN	Class 3
+L	20868	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20871	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20871	610	660	T	9		1	Radiation Oncology	Radiation Oncology	Radiotherapy of gastrointestinal system cancers	Dr. Öğr. Üyesi Orhan SEZEN	Class 3
+L	20871	670	720	T	10		1	General Surgery	General Surgery	Acute appendicitis	Prof. Dr. M. İlhan YILDIRGAN	Class 3
+L	20871	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20872	490	600	T	10		2	General Surgery	General Surgery	Surgical diseases of the spleen	Doç. Dr. Murat KARTAL	Class 3
+L	20872	610	720	T	1		2	Medical Biochemistry	Biochemistry	Purine metabolism disorders	Prof. Dr. Ahmet KIZILTUNÇ	Class 3
+L	20872	780	830	T	8		1	Medical Pathology	Pathology	Disorders of intrahepatic bile ducts	Prof. Dr. Elif DEMİRCİ	Class 3
+L	20872	840	890	T	8		1	Medical Pathology	Pathology	Tumors of the pancreas	Prof. Dr. Elif DEMİRCİ	Class 3
+L	20872	900	950	T	9		1	Internal Medicine	Internal Medicine	Evaluation of liver function tests	Prof. Dr. Fatih ALBAYRAK	Class 3
+L	20872	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20873	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20873	610	720	T	10		2	General Surgery	General Surgery	Surgical diseases of the liver	Dr. Öğr. Üyesi Tarık Recep KANTARCI	Class 3
+L	20873	780	830	T	7		1	Family Medicine	Family Medicine	Critical article reading	Prof. Dr. Yasemin ÇAYIR	Class 3
+L	20873	840	890	T	7		1	Family Medicine	Family Medicine	Premarital counselling and preconceptional care	Prof. Dr. Yasemin ÇAYIR	Class 3
+L	20873	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20874	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20874	550	600	T	9		1	Radiology	Radiology	Radiology of GIS II	Dr. Öğr. Üyesi Fahri AYDIN	Class 3
+L	20874	610	660	T	1		1	Medical Biochemistry	Biochemistry	Pirimidine metabolism disorders	Prof. Dr. Ahmet KIZILTUNÇ	Class 3
+L	20874	670	720	T	4		1	Medical Microbiology	Microbiology	Microbiological examination of digestive system samples	Prof. Dr. Halil YAZGI	Class 3
+L	20874	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20875	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20875	610	720	P	4	E	2	Medical Microbiology	Microbiology	Practice (Enteric bacteria 1)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20875	780	830	P	8	E	1	Medical Pathology	Pathology	Medical Pathology Practice(Hepatitis)	Prof. Dr. Elif DEMİRCİ	Patoloji Lab.
+L	20875	840	890	P	8	E	1	Medical Pathology	Pathology	Medical Pathology Practice(Nodules and Tumors of Liver)	Prof. Dr. Elif DEMİRCİ	Patoloji Lab.
+L	20875	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20878	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20878	610	720	T	10		2	General Surgery	General Surgery	Surgical diseases of the gallbladder and bile	Doç. Dr. Nurhak AKSUNGUR	Class 3
+L	20878	780	830	T	5		1	Medical Pharmacology	Pharmacology	Human Trials: Methodological Approach to Clinical Trials	Prof. Dr. Elif ÇADIRCI	Class 3
+L	20878	840	890	T	5		1	Medical Pharmacology	Pharmacology	Clinical Trial Design Optimization and Problem Solving	Prof. Dr. Elif ÇADIRCI	Class 3
+L	20878	900	950	T	9		1	Internal Medicine	Internal Medicine	Approach to the patient with dysphagia and non-cardiac chest pain (ÖnT)	Prof. Dr. Hakan DURSUN	Class 3
+L	20878	960	1010	T	9		1	Internal Medicine	Internal Medicine	Portal hypertension (ÖnT)	Prof. Dr. Hakan DURSUN	Class 3
+L	20879	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20879	610	660	T	1		1	Pediatrics	Pediatrics	Constipation and fecal incontinance	Prof. Dr. Hakan DÖNERAY	Class 3
+L	20879	670	720	T	1		1	Pediatrics	Pediatrics	Wilson's disease	Prof. Dr. Hakan DÖNERAY	Class 3
+L	20879	780	890	T	10		2	General Surgery	General Surgery	Surgical diseases of the large intestine	Dr. Öğr. Üyesi Ahmet KÜÇÜK	Class 3
+L	20879	900	1010	P	7	E	2	Medical Education	Medical Education	Dealing with the difficult patient (Debrifing)	Doç. Dr. Esra ÇINAR TANRIVERDİ	PDO-5
+L	20880	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20880	610	660	T	5		1	Medical Pharmacology	Pharmacology	Medical Device Regulations and Processes	Prof. Dr. Elif ÇADIRCI	Class 3
+L	20880	670	720	T	10		1	General Surgery	General Surgery	Anorectal disorders	Prof. Dr. Yavuz ALBAYRAK	Class 3
+L	20880	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20881	490	540	T	10		1	General Surgery	General Surgery	Inflammatory bowel disease	Doç. Dr. Murat KARTAL	Class 3
+L	20881	550	600	T	9		1	Radiology	Radiology	Radiology of GIS III	Dr. Öğr. Üyesi Fahri AYDIN	Class 3
+L	20881	610	720	P	4	E	2	Medical Microbiology	Microbiology	Practice (Enteric bacteria 2)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20881	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20882	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20882	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20885	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20885	780	1010	H	5		4	Feast of Ramadan (Arefe)	Feast of Ramadan (Arefe)			
+L	20886	490	1010	H	5		8	Feast of Ramadan	Feast of Ramadan			
+L	20887	490	1010	H	5		8	Feast of Ramadan	Feast of Ramadan			
+L	20888	490	1010	H	5		8	Feast of Ramadan	Feast of Ramadan			
+L	20889	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20889	810	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20891	490	1010	H	9		8	Feast of Medicine	Feast of Medicine			
+L	20892	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20892	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20893	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20893	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20894	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20894	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20899	490	540	D	5		1	Coordinator	Coordinator	Evaluation of committee exam	Lecturer	Class 3
+L	20899	550	600	D	5		1	Coordinator	Coordinator	Committee 6 Aims and Objectives	Lecturer	Class 3
+L	20899	610	660	T	6		1	Public Health	Public Health	Health Education	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Class 3
+L	20899	670	720	T	6		1	Public Health	Public Health	Health Promotion	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Class 3
+L	20899	780	830	T	6		1	Urology	Urology	Symptomatology and examination in urological diseases	Doç. Dr. Şaban Oğuz DEMİRDÖĞEN	Class 3
+L	20899	840	890	T	6		1	Urology	Urology	Urological emergency	Doç. Dr. Şaban Oğuz DEMİRDÖĞEN	Class 3
+L	20899	900	950	T	8		1	Medical Pathology	Pathology	Body of uterus and endometrium non-neoplastic diseases	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 3
+L	20899	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20900	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20900	610	660	T	10		1	General Surgery	General Surgery	Anamnesis, physical examination and diagnostic paths for breast	Prof. Dr. Müfide Nuran AKÇAY	Class 3
+L	20900	670	720	T	10		1	General Surgery	General Surgery	Surgical diseases of the breast	Prof. Dr. Müfide Nuran AKÇAY	Class 3
+L	20900	780	830	T	2		1	Gynecology and Obstetrics	OB-GYN	The Diagnosis Of Pregnancy	Doç. Dr. Emsal Pınar TOPDAĞI YILMAZ	Class 3
+L	20900	840	890	T	2		1	Gynecology and Obstetrics	OB-GYN	Fertilisation, Implantation	Doç. Dr. Emsal Pınar TOPDAĞI YILMAZ	Class 3
+L	20900	900	950	T	6		1	Urology	Urology	(BSHS) Reproductive Health Ethics	Doç. Dr. Şaban Oğuz DEMİRDÖĞEN	Class 3
+L	20900	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20901	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20901	780	890	T	8		2	Medical Pathology	Pathology	Neoplasms of the Breast	Doç. Dr. Remzi ARSLAN	Class 3
+L	20901	900	950	T	9		1	Nuclear Medicine	Nuclear Medicine	The methods of Urogenital System Diseases Scintigraphy.	Doç. Dr. Adem MAMAN	Class 3
+L	20901	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20902	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20902	780	830	T	6		1	Public Health	Public Health	Mathernal health problems	Dr. Öğr. Üyesi Aysun ARAS	Class 3
+L	20902	840	890	T	6		1	Public Health	Public Health	The nutrition of baby and child	Dr. Öğr. Üyesi Aysun ARAS	Class 3
+L	20902	900	950	T	1		1	Medical Biochemistry	Biochemistry	Biochemical chances in pregnancy	Prof. Dr. Nurinnisa ÖZTÜRK	Class 3
+L	20902	960	1010	T	1		1	Medical Biochemistry	Biochemistry	Laboratory in Prenatal diagnostics	Prof. Dr. Nurinnisa ÖZTÜRK	Class 3
+L	20903	490	600	T	2		2	Gynecology and Obstetrics	OB-GYN	Sexually transmitted Diseases	Prof. Dr. Metin İNGEÇ	Class 3
+L	20903	610	720	T	8		2	Medical Pathology	Pathology	Vulva, vagina and cervix diseases	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 3
+L	20903	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20906	490	540	T	6		1	Public Health	Public Health	Reproductive health	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Class 3
+L	20906	550	600	T	9		1	Radiology	Radiology	Radiology of urinary system I	Dr. Öğr. Üyesi Mustafa YEŞİLYURT	Class 3
+L	20906	610	660	T	9		1	Internal Medicine	Internal Medicine	Fluid and electrolyte (sodium, potassium, calcium, magnesium, phosphorus) balance disorders (T-A-K)	Doç. Dr. Can SEVİNÇ	Class 3
+L	20906	670	720	T	5		1	Medical Pharmacology	Pharmacology	Introduction to endocrine pharmacology	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20906	780	830	T	1		1	Medical Biochemistry	Biochemistry	Laboratory in Gonadal dysfunction	Prof. Dr. Nurinnisa ÖZTÜRK	Class 3
+L	20906	840	890	T	1		1	Medical Biochemistry	Biochemistry	Laboratory in Adrenal gland dysfunction	Prof. Dr. Nurinnisa ÖZTÜRK	Class 3
+L	20906	900	950	T	2		1	Gynecology and Obstetrics	OB-GYN	(BSHS) Reproductive Health Ethics	Doç. Dr. Gamze Nur CİMİLLİ ŞENOCAK	Class 3
+L	20906	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20907	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20907	550	600	T	2		1	Gynecology and Obstetrics	OB-GYN	Mensual Cycle	Doç. Dr. Emsal Pınar TOPDAĞI YILMAZ	Class 3
+L	20907	610	720	T	8		2	Medical Pathology	Pathology	Body of uterus and endometrium neoplastic diseases	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 3
+L	20907	780	830	T	6		1	Urology	Urology	Male infertility	Doç. Dr. Fatih ÖZKAYA	Class 3
+L	20907	840	890	T	6		1	Urology	Urology	Benign prostatic hyperplasia	Doç. Dr. Fatih ÖZKAYA	Class 3
+L	20907	900	950	T	2		1	Gynecology and Obstetrics	OB-GYN	Endocrinology Of Pregnancy	Prof. Dr. Metin İNGEÇ	Class 3
+L	20907	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20908	490	540	T	6		1	Public Health	Public Health	The nutrition of Pregnancy	Dr. Öğr. Üyesi Aysun ARAS	Class 3
+L	20908	550	600	T	6		1	Public Health	Public Health	Community nutrition	Dr. Öğr. Üyesi Aysun ARAS	Class 3
+L	20908	610	720	P	6	E	2	Urology	Urology	(MBL) Applying and Removing Foley Catheter for man	Doç. Dr. Şaban Oğuz DEMİRDÖĞEN	Klinik Beceri Lab 1
+L	20908	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20909	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20909	550	660	T	2		2	Gynecology and Obstetrics	OB-GYN	Contraception and family planning	Prof. Dr. Metin İNGEÇ	Class 3
+L	20909	670	720	T	9		1	Radiation Oncology	Radiation Oncology	Radiotherapy of breast cancer	Dr. Öğr. Üyesi Burak ERDEMCİ	Class 3
+L	20909	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20910	490	540	T	5		1	Medical Pharmacology	Pharmacology	Oxytocin and other oxytocics	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20910	550	600	T	5		1	Medical Pharmacology	Pharmacology	Androgens, anabolic steroids and antiandrogens	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20910	610	660	T	8		1	Medical Pathology	Pathology	Disorders of development and inflammatory of the breast	Doç. Dr. Remzi ARSLAN	Class 3
+L	20910	670	720	T	8		1	Medical Pathology	Pathology	Benign epithelial lesions of breast	Doç. Dr. Remzi ARSLAN	Class 3
+L	20910	780	890	D	5		2	Medical Professionalism and Ethics	Ethics		Doç. Dr. Esra ÇINAR TANRIVERDİ	Class 3
+L	20910	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20913	490	600	T	2		2	Gynecology and Obstetrics	OB-GYN	Genital anatomy ve embriology	Prof. Dr. Bünyamin BÖREKÇİ	Class 3
+L	20913	610	720	T	6		2	Public Health	Public Health	Sustainable Development Goals	Dr. Öğr. Üyesi Aysun ARAS	Class 3
+L	20913	780	950	T	1		3	Medical Biochemistry	Biochemistry	Oxygen deficiency and oxygen toxicity	Doç. Dr. Zafer BAYRAKTUTAN	Class 3
+L	20913	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20914	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20914	550	600	T	9		1	Internal Medicine	Internal Medicine	Evaluation of breast mass	Prof. Dr. Mehmet BİLİCİ	Class 3
+L	20914	610	660	T	2		1	Gynecology and Obstetrics	OB-GYN	Physiology Of Ovulation	Doç. Dr. Emsal Pınar TOPDAĞI YILMAZ	Class 3
+L	20914	670	720	T	6		1	Urology	Urology	Urolithiasis	Prof. Dr. Şenol ADANUR	Class 3
+L	20914	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20915	490	600	T	8		2	Medical Pathology	Pathology	Fallopian tubes and ovaries diseases	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 3
+L	20915	610	660	T	2		1	Gynecology and Obstetrics	OB-GYN	Introduction to Gynecologic Cancer and Epidemiology	Doç. Dr. Gamze Nur CİMİLLİ ŞENOCAK	Class 3
+L	20915	670	720	T	2		1	Gynecology and Obstetrics	OB-GYN	Maternal fetal-Placental Unit	Doç. Dr. Gamze Nur CİMİLLİ ŞENOCAK	Class 3
+L	20915	780	890	T	3		2	Physical Medicine and Rehabilation	Physical Medicine	(BSHS) Nutrition, physical and mental activity, and exercise	Dr. Öğr. Üyesi Bilgehan ÖZTOP	Class 3
+L	20915	900	950	T	2		1	Gynecology and Obstetrics	OB-GYN	Puerperium	Prof. Dr. Bünyamin BÖREKÇİ	Class 3
+L	20915	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20916	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20916	610	720	T	8		2	Medical Pathology	Pathology	Gestational and placental disorders	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 3
+L	20916	780	830	T	9		1	Radiation Oncology	Radiation Oncology	Radiotherapy of genitourinary system cancers	Doç. Dr. Hilal KIZILTUNÇ ÖZMEN	Class 3
+L	20916	840	950	T	2		2	Gynecology and Obstetrics	OB-GYN	Normal Labor	Prof. Dr. Ragıp Atakan AL	Class 3
+L	20916	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20917	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20917	610	660	P	8	E	1	Medical Pathology	Pathology	Medical Pathology Practice(Neoplasms of the Breast,Fallopian tubes and ovaries diseases)	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Patoloji Lab.
+L	20917	670	720	P	8	E	1	Medical Pathology	Pathology	Medical Pathology Practice(Body of uterus and endometrium neoplastic diseases,Gestational and placental disorders)	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Patoloji Lab.
+L	20917	780	830	T	9		1	Internal Medicine	Internal Medicine	Acute glomerulonephritis (T-A)	Prof. Dr. Abdullah UYANIK	Class 3
+L	20917	840	890	T	9		1	Internal Medicine	Internal Medicine	Chronic glomerulonephritis (ÖnT)	Prof. Dr. Abdullah UYANIK	Class 3
+L	20917	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20920	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20920	780	830	T	6		1	Urology	Urology	Sexual Dysfunctions in men and women	Doç. Dr. Şaban Oğuz DEMİRDÖĞEN	Class 3
+L	20920	840	890	T	6		1	Urology	Urology	Congenital anomalies of the urogenital system	Doç. Dr. Şaban Oğuz DEMİRDÖĞEN	Class 3
+L	20920	900	1010	P	7	E	2	Medical Education	Medical Education	(MBL) Gynecologic examination and smear skills	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20921	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20921	550	600	T	9		1	Radiology	Radiology	Radiology of urinary system II	Dr. Öğr. Üyesi Mustafa YEŞİLYURT	Class 3
+L	20921	610	660	T	9		1	Radiology	Radiology	Radiology of urinary system III	Dr. Öğr. Üyesi Mustafa YEŞİLYURT	Class 3
+L	20921	670	720	T	4		1	Medical Microbiology	Microbiology	Microbiological examination of genitourinary system samples	Doç. Dr. Özgür ÇELEBİ	Class 3
+L	20921	780	890	P	7	E	2	Medical Education	Medical Education	(MBL) Applying and Removing Foley Catheter for women	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20921	900	1010	P	4	E	2	Medical Microbiology	Microbiology	Practice (Microbiological examination of clinical samples)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20922	490	540	T	6		1	Public Health	Public Health	Following pregnant	Dr. Öğr. Üyesi Aysun ARAS	Class 3
+L	20922	550	600	T	6		1	Public Health	Public Health	Adolescent Health	Dr. Öğr. Üyesi Aysun ARAS	Class 3
+L	20922	610	660	T	8		1	Medical Pathology	Pathology	Glomerular diseases III	Prof. Dr. Elif DEMİRCİ	Class 3
+L	20922	670	720	T	8		1	Medical Pathology	Pathology	Tubular and interstitial diseases	Prof. Dr. Elif DEMİRCİ	Class 3
+L	20922	780	830	T	2		1	Gynecology and Obstetrics	OB-GYN	Gynecological History and Examination	Doç. Dr. Gamze Nur CİMİLLİ ŞENOCAK	Class 3
+L	20922	840	890	T	2		1	Gynecology and Obstetrics	OB-GYN	Therapeutical Gynecological Procedures	Doç. Dr. Gamze Nur CİMİLLİ ŞENOCAK	Class 3
+L	20922	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20923	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20923	610	720	T	2		2	Medical Genetics	Genetics	Sexual Differantation Disorders	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 3
+L	20923	780	830	T	6		1	Public Health	Public Health	Family planning	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Class 3
+L	20923	840	890	T	6		1	Public Health	Public Health	One Health	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Class 3
+L	20923	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20924	490	540	T	2		1	Gynecology and Obstetrics	OB-GYN	Abortions	Doç. Dr. Gamze Nur CİMİLLİ ŞENOCAK	Class 3
+L	20924	550	600	T	2		1	Gynecology and Obstetrics	OB-GYN	Obstetric History and Examination	Doç. Dr. Gamze Nur CİMİLLİ ŞENOCAK	Class 3
+L	20924	610	720	T	8		2	Medical Pathology	Pathology	Diseases of Urinary Bladder	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 3
+L	20924	780	890	T	2		2	Medical Genetics	Genetics	Prenatal Testing and Reproductive Genetics	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 3
+L	20924	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20927	490	540	T	5		1	Medical Pharmacology	Pharmacology	Oestrogene and anti-oestrogene drugs	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20927	550	600	T	5		1	Medical Pharmacology	Pharmacology	Progesterone ve antiprogesterone and oral contraceptives	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20927	610	660	T	9		1	Internal Medicine	Internal Medicine	Chronic Kidney Disease (T-A-K-İ)	Doç. Dr. Can SEVİNÇ	Class 3
+L	20927	670	720	T	9		1	Internal Medicine	Internal Medicine	Cystic diseases of kidney (ÖnT)	Doç. Dr. Can SEVİNÇ	Class 3
+L	20927	780	890	T	8		2	Medical Pathology	Pathology	Tumors of the kidney	Prof. Dr. Elif DEMİRCİ	Class 3
+L	20927	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20928	490	720	K	9		4	Symposium on Medical Professionalism and Ethics-II	Symposium	Project Presentations and Evaluation	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	
+L	20928	780	1010	K	9		4	Symposium on Medical Professionalism and Ethics-II	Symposium	Project Presentations and Evaluation	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	
+L	20929	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20929	610	720	T	8		2	Medical Pathology	Pathology	Diseases of Testis and Epididymis	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 3
+L	20929	780	890	T	1		2	Medical Biochemistry	Biochemistry	Metabolism of kidney disorders	Prof. Dr. Ahmet KIZILTUNÇ	Class 3
+L	20929	900	950	T	8		1	Medical Pathology	Pathology	Vascular diseases of the kidney	Prof. Dr. Elif DEMİRCİ	Class 3
+L	20929	960	1010	T	8		1	Medical Pathology	Pathology	Cystic diseases of the kidney	Prof. Dr. Elif DEMİRCİ	Class 3
+L	20930	490	600	T	6		2	Urology	Urology	Tumors of urogenital tract	Prof. Dr. Şenol ADANUR	Class 3
+L	20930	610	660	P	8	E	1	Medical Pathology	Pathology	Medical Pathology Practice(Glomerular diseases )	Prof. Dr. Elif DEMİRCİ	Patoloji Lab.
+L	20930	670	720	P	8	E	1	Medical Pathology	Pathology	Medical Pathology Practice(Tumors of the kidney)	Prof. Dr. Elif DEMİRCİ	Patoloji Lab.
+L	20930	780	890	T	2		2	Gynecology and Obstetrics	OB-GYN	Pregnancy and Maternal Physiology	Prof. Dr. Ragıp Atakan AL	Class 3
+L	20930	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20931	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20931	610	660	T	8		1	Medical Pathology	Pathology	Glomerular diseases I	Prof. Dr. Elif DEMİRCİ	Class 3
+L	20931	670	720	T	8		1	Medical Pathology	Pathology	Glomerular diseases II	Prof. Dr. Elif DEMİRCİ	Class 3
+L	20931	780	830	T	4		1	Infectious Diseases	Infectious Diseases	(BSHS) Sexually transmitted infections	Prof. Dr. Kemalettin ÖZDEN	Class 3
+L	20931	840	890	T	8		1	Medical Pathology	Pathology	Prostate diseases	Dr. Öğr. Üyesi Rabia DEMİRTAŞ	Class 3
+L	20931	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20932	490	1010	H	7		8	National Sovereignty and Children's Day	National Sovereignty and Children's Day			
+L	20934	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20934	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20935	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20935	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20936	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20936	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20939	490	1010	H	7		8	Labor and Solidarity Day	Labor and Solidarity Day			
+L	20941	490	540	D	5		1	Coordinator	Coordinator	Evaluation of committee exam	Lecturer	Class 3
+L	20941	550	600	D	5		1	Coordinator	Coordinator	Committee 7 Aims and Objectives	Lecturer	Class 3
+L	20941	610	720	T	8		2	Medical Pathology	Pathology	Introduction to endocrine system diseases-Diseases of Pituitary Disease and Pineal Gland	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20941	780	830	T	1		1	Pediatrics	Pediatrics	The growth and development process and related mechanisms	Prof. Dr. Hakan DÖNERAY	Class 3
+L	20941	840	890	T	1		1	Medical Biochemistry	Biochemistry	Environmental pollution and heavy metal poisons	Prof. Dr. Ahmet KIZILTUNÇ	Class 3
+L	20941	900	950	T	3		1	Orthopedics and Traumatology	Orthopedics	Orthopaedic terminology; evaluation of the trauma patient and shock	Doç. Dr. Ahmet Emre PAKSOY	Class 3
+L	20941	960	1010	T	5		1	Medical Pharmacology	Pharmacology	Pituitary and hypothalamic hormones	Doç. Dr. Ufuk OKKAY	Class 3
+L	20942	490	600	T	4		2	Neurology	Neurology	Neurological examination	Dr. Öğr. Üyesi Filiz DEMİRDÖĞEN	Class 3
+L	20942	610	660	T	1		1	Pediatrics	Pediatrics	Sexual development problems	Prof. Dr. Zerrin ORBAK	Class 3
+L	20942	670	720	T	1		1	Pediatrics	Pediatrics	Management of the patient with goitre	Prof. Dr. Atilla ÇAYIR	Class 3
+L	20942	780	830	T	5		1	Medical Pharmacology	Pharmacology	Introduction to central nervous system drugs	Prof. Dr Mohammed SHOAIB	Class 3
+L	20942	840	890	T	5		1	Medical Pharmacology	Pharmacology	General Anesthetics	Doç. Dr. Ufuk OKKAY	Class 3
+L	20942	900	950	T	8		1	Medical Pathology	Pathology	Adrenal gland disease	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20942	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20943	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20943	610	720	T	1		2	Medical Biochemistry	Biochemistry	Diabetes mellitus and energy metabolism	Doç. Dr. Esra LALOĞLU	Class 3
+L	20943	780	890	T	8		2	Medical Pathology	Pathology	Adrenal gland diseases	Doç. Dr. Betül GÜNDOĞDU	Class 3
+L	20943	900	950	T	9		1	Internal Medicine	Internal Medicine	Chronic diseases and their treatment in the elderly	Dr. Öğr. Üyesi Büşra AKPINAR	Class 3
+L	20943	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20944	490	540	T	9		1	Internal Medicine	Internal Medicine	Adrenocortical insufficiency (T-A)	Prof. Dr. Habib BİLEN	Class 3
+L	20944	550	600	T	9		1	Internal Medicine	Internal Medicine	Cushing's disease (PreT)	Prof. Dr. Habib BİLEN	Class 3
+L	20944	610	660	T	5		1	Medical Pharmacology	Pharmacology	Antiparkinson drugs	Prof. Dr Mohammed SHOAIB	Class 3
+L	20944	670	720	T	5		1	Medical Pharmacology	Pharmacology	Antiepileptic drugs	Prof. Dr Mohammed SHOAIB	Class 3
+L	20944	780	890	T	8		2	Medical Pathology	Pathology	Neoplasms of the thyroid and parathyroid gland	Doç. Dr. Ebru ŞENER	Class 3
+L	20944	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20945	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20945	610	660	T	5		1	Medical Pharmacology	Pharmacology	Myorelaxant drugs	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20945	670	720	T	5		1	Medical Pharmacology	Pharmacology	Hypnosedetive drugs	Prof. Dr Mohammed SHOAIB	Class 3
+L	20945	780	830	T	9		1	Radiology	Radiology	Radiology of bone metabolism diseases due to vitamin deficiency, endocrine disorders and hematologic diseases	Dr. Öğr. Üyesi Berrin DEMİR	Class 3
+L	20945	840	890	T	8		1	Medical Pathology	Pathology	Thyroid gland diseases	Doç. Dr. Ebru ŞENER	Class 3
+L	20945	900	950	T	3		1	Orthopedics and Traumatology	Orthopedics	Aseptic osteonecrosis fractures in children, physeal injuries	Doç. Dr. Mehmet Cenk TURGUT	Class 3
+L	20945	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20948	490	540	T	9		1	Internal Medicine	Internal Medicine	Goiters and Thyroidits (TT-K-İ)	Prof. Dr. Habib BİLEN	Class 3
+L	20948	550	600	T	9		1	Internal Medicine	Internal Medicine	Pituitary Disorders (PreT)	Prof. Dr. Habib BİLEN	Class 3
+L	20948	610	720	T	8		2	Medical Pathology	Pathology	Endocrine pancreas diseases-Multipl endocrine neoplasia syndromses	Prof. Dr. Elif DEMİRCİ	Class 3
+L	20948	780	890	T	2		2	Medical Genetics	Genetics	Single Gene Disorders-I	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 3
+L	20948	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20949	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20949	610	720	T	1		2	Medical Biochemistry	Biochemistry	Laboratory in Water & electrolyte inbalances	Prof. Dr. Ahmet KIZILTUNÇ	Class 3
+L	20949	780	830	T	8		1	Medical Pathology	Pathology	introduction to pathology of central nervous system	Doç. Dr. Onur CEYLAN	Class 3
+L	20949	840	890	T	8		1	Medical Pathology	Pathology	Cellular Pathology of the Central Nervous System	Doç. Dr. Onur CEYLAN	Class 3
+L	20949	900	950	T	9		1	Nuclear Medicine	Nuclear Medicine	The applications of skeletal scintigraphy	Doç. Dr. Adem MAMAN	Class 3
+L	20949	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20950	490	540	T	1		1	Pediatrics	Pediatrics	Thyroid function disorders, hypothyroidism	Prof. Dr. Atilla ÇAYIR	Class 3
+L	20950	550	600	T	1		1	Pediatrics	Pediatrics	Hypocalcemia, hypoglycemia	Prof. Dr. Zerrin ORBAK	Class 3
+L	20950	610	660	T	3		1	Physical Medicine and Rehabilation	Physical Medicine	Approach to patient with arthritis	Prof. Dr. Akın ERDAL	Class 3
+L	20950	670	720	T	3		1	Physical Medicine and Rehabilation	Physical Medicine	Upper Extremity Diseases and Symptoms	Prof. Dr. Akın ERDAL	Class 3
+L	20950	780	890	T	8		2	Medical Pathology	Pathology	Nervous system infections and trauma	Doç. Dr. Onur CEYLAN	Class 3
+L	20950	900	1010	P	8	E	2	Medical Pathology	Pathology	Medical Pathology Practice(Endocrin diseases, neoplasm)	Prof. Dr. Elif DEMİRCİ	Patoloji Lab.
+L	20951	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20951	550	600	T	5		1	Medical Pharmacology	Pharmacology	Analgesic anti-pyretic drugs	Prof. Dr Mohammed SHOAIB	Class 3
+L	20951	610	660	T	3		1	Orthopedics and Traumatology	Orthopedics	Developmental dysplasia of hip	Doç. Dr. Muhammed Çağatay ENGİN	Class 3
+L	20951	670	720	T	1		1	Pediatrics	Pediatrics	Bone health in children	Prof. Dr. Zerrin ORBAK	Class 3
+L	20951	780	890	T	4		2	Neurology	Neurology	Balance and movement disorders	Doç. Dr. Mustafa CEYLAN	Class 3
+L	20951	900	950	T	1		1	Medical Biochemistry	Biochemistry	Laboratory in Thyroide gland disorders	Prof. Dr. Nurinnisa ÖZTÜRK	Class 3
+L	20951	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20952	490	540	T	3		1	Physical Medicine and Rehabilation	Physical Medicine	Lower Extremity Diseases and Symptoms	Prof. Dr. Akın ERDAL	Class 3
+L	20952	550	600	T	3		1	Physical Medicine and Rehabilation	Physical Medicine	Familial Mediterranean Fever	Prof. Dr. Akın ERDAL	Class 3
+L	20952	610	660	T	9		1	Internal Medicine	Internal Medicine	Hypoglycemia (PreT)	Prof. Dr. Habib BİLEN	Class 3
+L	20952	670	720	T	9		1	Internal Medicine	Internal Medicine	Osteoporosis (Pre-T)	Prof. Dr. Habib BİLEN	Class 3
+L	20952	780	890	T	4		2	Neurology	Neurology	Stroke	Doç. Dr. Mehmet Nuri KOÇAK	Class 3
+L	20952	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20953	780	1010	H	7		4	Feast of Sacrifice (Arefe)	Feast of Sacrifice (Arefe)			
+L	20954	490	1010	H	7		8	Feast of Sacrifice	Feast of Sacrifice			
+L	20955	490	1010	H	7		8	Feast of Sacrifice	Feast of Sacrifice			
+L	20956	490	1010	H	7		8	Feast of Sacrifice	Feast of Sacrifice			
+L	20957	490	1010	H	7		8	Feast of Sacrifice	Feast of Sacrifice			
+L	20958	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20958	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20959	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20959	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20962	490	540	T	5		1	Medical Pharmacology	Pharmacology	Pharmacology of narcotic analgesics	Prof. Dr Mohammed SHOAIB	Class 3
+L	20962	550	600	T	5		1	Medical Pharmacology	Pharmacology	CNS stimulants	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20962	610	720	T	8		2	Medical Pathology	Pathology	Tumors of the central nervous system	Doç. Dr. Onur CEYLAN	Class 3
+L	20962	780	830	T	1		1	Pediatrics	Pediatrics	Muscle diseases	Dr. Öğr. Üyesi Elif YILDIRIM	Class 3
+L	20962	840	890	T	1		1	Pediatrics	Pediatrics	Neuropsychomotor development	Dr. Öğr. Üyesi Elif YILDIRIM	Class 3
+L	20962	900	950	T	3		1	Orthopedics and Traumatology	Orthopedics	Bone tumors	Dr. Öğr. Üyesi Eyüp ŞENOCAK	Class 3
+L	20962	960	1010	T	9		1	Internal Medicine	Internal Medicine	Diabetes Mellitus	Prof. Dr. Habib BİLEN	Class 3
+L	20963	490	600	T	4		2	Neurology	Neurology	Epilepsia	Doç. Dr. Mustafa CEYLAN	Class 3
+L	20963	610	660	T	5		1	Medical Pharmacology	Pharmacology	Drug abuse, drug addiction and Ethyl alcohol	Prof. Dr Mohammed SHOAIB	Class 3
+L	20963	670	720	T	9		1	Nuclear Medicine	Nuclear Medicine	The applications of nuclear medicine in the diagnosis and treatment of endocrine system diseases.	Doç. Dr. Adem MAMAN	Class 3
+L	20963	780	830	T	5		1	Medical Pharmacology	Pharmacology	Medications treat acid base imbalance	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20963	840	890	T	8		1	Medical Pathology	Pathology	Bone diseases and tumors	Doç. Dr. Ebru ŞENER	Class 3
+L	20963	900	1010	T	8		2	Medical Pathology	Pathology	Diseases of joints	Doç. Dr. Ebru ŞENER	Class 3
+L	20964	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20964	550	600	T	1		1	Medical Biochemistry	Biochemistry	Laboratory in Hypothalamus/pituitary dysfuntion	Doç. Dr. Esra LALOĞLU	Class 3
+L	20964	610	660	T	5		1	Medical Pharmacology	Pharmacology	ACTH, glucocorticoids and mineralocorticoids	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20964	670	720	T	5		1	Medical Pharmacology	Pharmacology	Thyroid hormones and antithyroid agents	Prof. Dr. Mostafa Abdelaty HASSIBELNABY	Class 3
+L	20964	780	890	T	8		2	Medical Pathology	Pathology	Peripheral nervous system diseases	Doç. Dr. Onur CEYLAN	Class 3
+L	20964	900	950	T	1		1	Pediatrics	Pediatrics	Neurological examination of the newborn	Prof. Dr. Kadir Şerafettin TEKGÜNDÜZ	Class 3
+L	20964	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20965	490	600	T	8		2	Medical Pathology	Pathology	Bone diseases and tumors	Doç. Dr. Ebru ŞENER	Class 3
+L	20965	610	660	T	5		1	Medical Pharmacology	Pharmacology	Antidepressant and antimanic drugs	Prof. Dr Mohammed SHOAIB	Class 3
+L	20965	670	720	T	5		1	Medical Pharmacology	Pharmacology	Local anesthetics	Doç. Dr. Ufuk OKKAY	Class 3
+L	20965	780	830	T	3		1	Orthopedics and Traumatology	Orthopedics	Osteoarthritis	Doç. Dr. Mehmet Cenk TURGUT	Class 3
+L	20965	840	890	T	3		1	Orthopedics and Traumatology	Orthopedics	Metabolic bone diseases	Doç. Dr. Muhammed Çağatay ENGİN	Class 3
+L	20965	900	950	T	9		1	Radiology	Radiology	Radiology of bone tumors I	Prof. Dr. Ümmügülsüm BAYRAKTUTAN	Class 3
+L	20965	960	1010	T	9		1	Radiology	Radiology	Radiology of bone tumors II	Prof. Dr. Ümmügülsüm BAYRAKTUTAN	Class 3
+L	20966	490	540	T	3		1	Orthopedics and Traumatology	Orthopedics	Osteomyelitis and septic arthritis	Dr. Öğr. Üyesi Eyüp ŞENOCAK	Class 3
+L	20966	550	600	T	3		1	Orthopedics and Traumatology	Orthopedics	Fractures	Doç. Dr. Muhammed Çağatay ENGİN	Class 3
+L	20966	610	720	T	8		2	Medical Pathology	Pathology	Demyelinating and degenerative diseases	Doç. Dr. Onur CEYLAN	Class 3
+L	20966	780	890	T	5		2	Medical Pharmacology	Pharmacology	Insulin and oral antidiabetic drugs	Prof. Dr. Elif ÇADIRCI	Class 3
+L	20966	900	1010	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20969	490	540	T	1		1	Pediatrics	Pediatrics	Hypotonic infant	Dr. Öğr. Üyesi Elif YILDIRIM	Class 3
+L	20969	550	600	T	1		1	Pediatrics	Pediatrics	Approach to mental motor retardation	Dr. Öğr. Üyesi Elif YILDIRIM	Class 3
+L	20969	610	720	T	8		2	Medical Pathology	Pathology	Diseases of the skeletal muscle	Doç. Dr. Ebru ŞENER	Class 3
+L	20969	780	830	T	5		1	Medical Pharmacology	Pharmacology	Rational drug use	Doç. Dr. Ufuk OKKAY	Class 3
+L	20969	840	890	T	5		1	Medical Pharmacology	Pharmacology	Prescribing rules	Doç. Dr. Ufuk OKKAY	Class 3
+L	20969	900	950	T	3		1	Physical Medicine and Rehabilation	Physical Medicine	Laboratory in Rheumatic Diseases	Prof. Dr. Akın ERDAL	Class 3
+L	20969	960	1010	T	5		1	Medical Pharmacology	Pharmacology	Neuroleptics	Prof. Dr. Ahmet HACIMÜFTÜOĞLU	Class 3
+L	20970	490	600	T	4		2	Neurology	Neurology	Headaches	Doç. Dr. Mehmet Nuri KOÇAK	Class 3
+L	20970	610	660	T	9		1	Internal Medicine	Internal Medicine	Characteristics of geriatric patient and geriatric syndromes	Prof. Dr. Pınar TOSUN TAŞAR	Class 3
+L	20970	670	720	T	9		1	Internal Medicine	Internal Medicine	Physiological changes in the elderly	Prof. Dr. Pınar TOSUN TAŞAR	Class 3
+L	20970	780	830	T	8		1	Medical Pathology	Pathology	Soft-tissue tumors	Doç. Dr. Onur CEYLAN	Class 3
+L	20970	840	890	T	8		1	Medical Pathology	Pathology	Soft tissue tumors	Doç. Dr. Onur CEYLAN	Class 3
+L	20970	900	950	T	10		1	General Surgery	General Surgery	Anamnesis, physical examination and diagnostic paths for thyroid	Prof. Dr. Müfide Nuran AKÇAY	Class 3
+L	20970	960	1010	T	10		1	General Surgery	General Surgery	Surgical diseases of thyroid	Prof. Dr. Müfide Nuran AKÇAY	Class 3
+L	20971	490	540	T	8		1	Medical Pathology	Pathology	Soft tissue tumors	Doç. Dr. Onur CEYLAN	Class 3
+L	20971	550	600	T	9		1	Radiology	Radiology	Radiology of bone tumors III	Prof. Dr. Ümmügülsüm BAYRAKTUTAN	Class 3
+L	20971	610	660	T	9		1	Radiology	Radiology	Developmental Hip Dyoplosia	Prof. Dr. Ümmügülsüm BAYRAKTUTAN	Class 3
+L	20971	670	720	T	4		1	Infectious Diseases	Infectious Diseases	CNS infections	Prof. Dr. Ayşe ALBAYRAK	Class 3
+L	20971	780	830	T	9		1	Radiation Oncology	Radiation Oncology	Radiotherapy of CNS tumors	Dr. Öğr. Üyesi Burak ERDEMCİ	Class 3
+L	20971	840	890	T	4		1	Neurology	Neurology	Dementia	Dr. Öğr. Üyesi Yunus Emre AKTAŞ	Class 3
+L	20971	900	950	P	8	E	1	Medical Pathology	Pathology	Medical Pathology Practice(Bone diseases and tumors,Soft-tissue tumors)	Doç. Dr. Ebru ŞENER	Patoloji Lab.
+L	20971	960	1010	P	8	E	1	Medical Pathology	Pathology	Medical Pathology Practice(Diseases of SSS)	Doç. Dr. Ebru ŞENER	Patoloji Lab.
+L	20972	490	600	T	2		2	Medical Genetics	Genetics	Single Gene Disorders-II	Doç. Dr. Çiğdem YÜCE KAHRAMAN	Class 3
+L	20972	610	660	T	9		1	Nuclear Medicine	Nuclear Medicine	The applications of nuclear medicine in the diagnosis of neuropsychiatric disease.	Doç. Dr. Adem MAMAN	Class 3
+L	20972	670	720	T	3		1	Orthopedics and Traumatology	Orthopedics	Dislocations and ligament injuries	Doç. Dr. Ahmet Emre PAKSOY	Class 3
+L	20972	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20973	490	540	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20973	550	600	T	1		1	Pediatrics	Pediatrics	Arthritis- Arthralgia	Dr. Öğr. Üyesi Ayşe TAKIM	Class 3
+L	20973	610	660	T	9		1	Internal Medicine	Internal Medicine	Definition of palliative care and hospice	Prof. Dr. Pınar TOSUN TAŞAR	Class 3
+L	20973	670	720	T	9		1	Internal Medicine	Internal Medicine	Age discrimination	Prof. Dr. Pınar TOSUN TAŞAR	Class 3
+L	20973	780	830	T	9		1	Radiation Oncology	Radiation Oncology	Radiotherapy of bone and soft tissue cancers	Doç. Dr. Hilal KIZILTUNÇ ÖZMEN	Class 3
+L	20973	840	890	T	4		1	Neurology	Neurology	Myastania Gravis	Doç. Dr. Recep YEVGİ	Class 3
+L	20973	900	950	T	3		1	Orthopedics and Traumatology	Orthopedics	Vertebral injuries	Doç. Dr. Sinan YILAR	Class 3
+L	20973	960	1010	F	11		1	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20976	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20976	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20977	490	720	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20977	780	1010	D	7		4	Medical Education	Medical Education	Good Medicine Practices Skill Development Hour	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20978	490	720	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
+L	20978	780	1010	F	11		4	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3

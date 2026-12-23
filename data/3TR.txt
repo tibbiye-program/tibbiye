@@ -1,0 +1,929 @@
+K	1	20717	20749	Hastalıkların Biyolojik Temelleri
+K	2	20752	20777	Dolaşım Sistemi Hastalıkları
+K	3	20780	20805	Solunum Sistemi Hastalıkları
+K	4	20808	20833	Hematopoetik Sistem Hastalıkları
+K	5	20850	20896	Gastrointestinal Sistem Hastalıkları
+K	6	20899	20938	Genitoüriner Sistem Hastalıkları
+K	7	20941	20980	Nöroendokrin ve Lokomotor Sistem Hastalıkları
+W	20717	1
+W	20724	2
+W	20731	3
+W	20738	4
+W	20745	5
+W	20752	6
+W	20759	7
+W	20766	8
+W	20773	9
+W	20780	10
+W	20787	11
+W	20794	12
+W	20801	13
+W	20808	14
+W	20815	15
+W	20822	16
+W	20829	17
+W	20836	18
+W	20843	19
+W	20850	20
+W	20857	21
+W	20864	22
+W	20871	23
+W	20878	24
+W	20885	25
+W	20892	26
+W	20899	27
+W	20906	28
+W	20913	29
+W	20920	30
+W	20927	31
+W	20934	32
+W	20941	33
+W	20948	34
+W	20955	35
+W	20962	36
+W	20969	37
+W	20976	37
+X	20748	490	1010	1	Pratik	Laboratuvarlar	0	
+X	20749	810	1010	1	Teorik	Amfi 1-2-3	1	Ders programında saat 13:00–16:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.
+X	20776	490	1010	2	Pratik	Laboratuvarlar	0	
+X	20777	810	1010	2	Teorik	Amfi 1-2-3	1	Ders programında saat 13:00–15:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.
+X	20791	900	950		Yabancı Dil - III (I. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
+X	20804	490	1010	3	Pratik	Laboratuvarlar	0	
+X	20805	810	1010	3	Teorik	Amfi 1-2-3	1	Ders programında saat 13:00–15:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.
+X	20832	490	1010	4	Pratik	Laboratuvarlar	0	
+X	20833	810	1010	4	Teorik	Amfi 1-2-3	1	Ders programında saat 13:00–15:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.
+X	20875	900	950		Yabancı Dil - III (II. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 2-3 yazıyor.
+X	20895	490	1010	5	Pratik	Laboratuvarlar	0	
+X	20896	810	1010	5	Teorik	Amfi 1-2-3	1	Ders programında saat 13:00–15:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.
+X	20937	490	1010	6	Pratik	Laboratuvarlar	0	
+X	20938	810	1010	6	Teorik	Amfi 1-2-3	1	Ders programında saat 13:00–16:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.
+X	20966	900	950		Yabancı Dil - III (Yıl Sonu Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-3 yazıyor.
+X	20979	490	1010	7	Pratik	Laboratuvarlar	0	
+X	20980	810	1010	7	Teorik	Amfi 1-2-3	1	Ders programında saat 13:00–15:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.
+X	21000	490	1010	YS	Pratik	Laboratuvarlar	0	
+X	21001	810	1010	YS	Teorik	Amfi 1-2-3	1	Ders programında saat 13:00–16:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.
+X	21021	490	1010	BS	Pratik	Laboratuvarlar	0	
+X	21022	810	1010	BS	Teorik	Amfi 1-2-3	2	Ders programında saat 09:10–12:00 yazıyor. Fakülteden teyit et. Ders programında yer Amfi 1 yazıyor.
+L	20717	490	600	T	8		2	Tıbbi Patoloji	Patoloji	immun sistem hastalıkları- otoummin hastalıklar	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20717	610	660	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Kemoterapiye giriş	Prof. Dr. Erol AKPINAR	Amfi 3
+L	20717	670	720	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Beta laktam antibiyotikler I (penisilinler)	Prof. Dr. Erol AKPINAR	Amfi 3
+L	20717	780	890	T	2		2	Tıbbi Genetik	Genetik	Konjenital anomaliler ve dismorfik sendromlar	Dr. Öğr. Üyesi Büşra SARUHAN	Amfi 3
+L	20717	900	950	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Clostridiumlar	Doç. Dr. Özgür ÇELEBİ	Amfi 3
+L	20717	960	1010	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Anaerob bakterilerin genel özellikleri	Doç. Dr. Özgür ÇELEBİ	Amfi 3
+L	20718	490	540	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Sporsuz gram pozitif anaerob bakteriler	Doç. Dr. Özgür ÇELEBİ	Amfi 3
+L	20718	550	600	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Anaerob gram negatif bakteriler	Doç. Dr. Özgür ÇELEBİ	Amfi 3
+L	20718	610	660	T	8		1	Tıbbi Patoloji	Patoloji	immun sistem hastalıkları- otoummin hastalıklar	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20718	670	720	T	8		1	Tıbbi Patoloji	Patoloji	Transplantasyon patolojisi	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20718	780	890	T	2		2	Tıbbi Genetik	Genetik	Klinik sitogenetik	Prof. Dr. Abdulgani TATAR	Amfi 3
+L	20718	900	1010	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Borrelia ve Leptospiralar,Treponemalar	Prof. Dr. Muhammet Hamidullah UYANIK	Amfi 3
+L	20719	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20719	550	600	T	6		1	Halk Sağlığı	Halk Sağlığı	Halk Sağlığına Giriş	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Amfi 3
+L	20719	610	660	T	8		1	Tıbbi Patoloji	Patoloji	Amiloidoz	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20719	670	720	T	8		1	Tıbbi Patoloji	Patoloji	Çevresel hastalıklar	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20719	780	830	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Brucella ve Listeria	Doç. Dr. Özgür ÇELEBİ	Amfi 3
+L	20719	840	890	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Actinobacillus, Capnacytophaga, Eikenella, Kingella	Doç. Dr. Özgür ÇELEBİ	Amfi 3
+L	20719	900	950	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Bacillus anthrachis ve diğer aerob sporlu basiller	Doç. Dr. Özgür ÇELEBİ	Amfi 3
+L	20719	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20720	490	600	P	4	A	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Anaerop bakteriler)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20720	610	720	P	4	B	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Anaerop bakteriler)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20720	780	890	P	4	C	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Anaerop bakteriler)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20720	900	1010	P	4	D	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Anaerop bakteriler)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20721	490	540	T	6		1	Halk Sağlığı	Halk Sağlığı	Demografi ve Sağlık	Prof. Dr. Zahide KOŞAN	Amfi 3
+L	20721	550	660	T	8		2	Tıbbi Patoloji	Patoloji	Çevresel hastalıklar	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20721	670	720	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Nonfermentatif gram negatif mikroorganizmalar	Prof. Dr. Muhammet Hamidullah UYANIK	Amfi 3
+L	20721	780	890	D	5		2	Yabancı Dil-III	Yabancı Dil-III		Rahmi KARADABAĞ	Amfi 3
+L	20721	900	950	T	7		1	Tıp Eğitimi	Tıp Eğitimi	Akran Eğitimi Programının Tanıtımı	Doç. Dr. Esra ÇINAR TANRIVERDİ	Amfi 3
+L	20721	960	1010	T	7		1	Tıp Eğitimi	Tıp Eğitimi	Akran Eğiticilerinin Belirlenmesi	Doç. Dr. Esra ÇINAR TANRIVERDİ	Amfi 3
+L	20724	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20724	550	600	T	6		1	Halk Sağlığı	Halk Sağlığı	Hasta hekim ilişkisi	Dr. Öğr. Üyesi Aysun ARAS	Amfi 3
+L	20724	610	660	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Neisseria ve Moraksella	Doç. Dr. Özgür ÇELEBİ	Amfi 3
+L	20724	670	720	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Hemofilus ve Bordetella	Prof. Dr. Muhammet Hamidullah UYANIK	Amfi 3
+L	20724	780	830	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Sülfonamidler ,Trimetoprim koimoksazol	Doç. Dr. Irmak FERAH OKKAY	Amfi 3
+L	20724	840	890	T	4		1	Enfeksiyon Hastalıkları	Enfeksiyon	Ateş Patogenezi ve nedeni bilinmeyen ateş	Doç. Dr. Fatma KESMEZ CAN	Amfi 3
+L	20724	900	1010	T	8		2	Tıbbi Patoloji	Patoloji	Genetik hastalıklar-çocukluk çağı hastalıkları	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20725	490	540	T	4		1	Enfeksiyon Hastalıkları	Enfeksiyon	Mikroorganizamalara karşı savunma mekanizması ve enfeksiyonlar için predispozan faktörler	Prof. Dr. Zülal ÖZKURT	Amfi 3
+L	20725	550	600	T	4		1	Enfeksiyon Hastalıkları	Enfeksiyon	Deri enfeksiyonu etkenleri ve ayrıcı tanısı	Prof. Dr. Zülal ÖZKURT	Amfi 3
+L	20725	610	720	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Sağlık hizmeti ile ilişkili enfeksiyonlarda patojenler	Prof. Dr. Muhammet Hamidullah UYANIK	Amfi 3
+L	20725	780	830	T	6		1	Halk Sağlığı	Halk Sağlığı	Epidemiyoloji tanım ve kapsamı	Dr. Öğr. Üyesi Sinan YILMAZ	Amfi 3
+L	20725	840	950	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Stafilokoklar	Doç. Dr. Özgür ÇELEBİ	Amfi 3
+L	20725	960	1010	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Beta laktam antibiyotikler II (sefalosporinler ve diğerleri)	Prof. Dr. Erol AKPINAR	Amfi 3
+L	20726	490	540	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Otonom sinir sistemi farmakolojisine giriş	Prof. Dr. Abdulmecit ALBAYRAK	Amfi 3
+L	20726	550	600	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Parasempatomimetik ilaçlar	Prof. Dr. Abdulmecit ALBAYRAK	Amfi 3
+L	20726	610	720	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Streptokoklar	Dr. Mahmut UÇAR	Amfi 3
+L	20726	780	830	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Tetrasiklinler, amfenikoller ve florokinolonlar	Prof. Dr. Erol AKPINAR	Amfi 3
+L	20726	840	890	T	4		1	Enfeksiyon Hastalıkları	Enfeksiyon	Enfeksiyon Hastalıklarına Giriş	Prof. Dr. Ayşe ALBAYRAK	Amfi 3
+L	20726	900	1010	D	7		2	Üniversite Seçmeli Ders-3 (ÜSD-3)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20727	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20727	550	600	T	6		1	Halk Sağlığı	Halk Sağlığı	Temel Sağlık Hizmetleri	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Amfi 3
+L	20727	610	660	T	8		1	Tıbbi Patoloji	Patoloji	Genetik hastalıklar-çocukluk çağı hastalıkları	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20727	670	720	T	8		1	Tıbbi Patoloji	Patoloji	Granülomatöz hastalıklar	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20727	780	830	T	6		1	Halk Sağlığı	Halk Sağlığı	Bilimsel Yöntem	Dr. Öğr. Üyesi Sinan YILMAZ	Amfi 3
+L	20727	840	890	T	9		1	Nükleer Tıp	Nükleer Tıp	Nükleer Tıp’ın temel prensipleri, biyolojik temelleri ve aygıt bilgisi	Prof. Dr. Ali ŞAHİN	Amfi 3
+L	20727	900	950	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Neonatolojiye giriş, temel tanımlar	Prof. Dr. Kadir Şerafettin TEKGÜNDÜZ	Amfi 3
+L	20727	960	1010	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Aminoglikozidler ve diğer dar spekumlu antibiyotikler	Doç. Dr. Irmak FERAH OKKAY	Amfi 3
+L	20728	490	600	P	4	C	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Streptokok, Neisseria)	Dr. Mahmut UÇAR	Mikrobiyoloji Lab.
+L	20728	490	600	P	8	D	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik (immün sistem hastalıkları,amiloidoz,çocukluk çağı hast.)	Prof. Dr. Sare ŞİPAL	Patoloji Lab.
+L	20728	610	720	P	4	D	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Streptokok, Neisseria)	Dr. Mahmut UÇAR	Mikrobiyoloji Lab.
+L	20728	610	720	P	8	C	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik (immün sistem hastalıkları,amiloidoz,çocukluk çağı hast.)	Prof. Dr. Sare ŞİPAL	Patoloji Lab.
+L	20728	780	890	P	4	A	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Streptokok, Neisseria)	Dr. Mahmut UÇAR	Mikrobiyoloji Lab.
+L	20728	780	890	P	8	B	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik (immün sistem hastalıkları,amiloidoz,çocukluk çağı hast.)	Prof. Dr. Sare ŞİPAL	Patoloji Lab.
+L	20728	900	1010	P	4	B	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Streptokok, Neisseria)	Dr. Mahmut UÇAR	Mikrobiyoloji Lab.
+L	20728	900	1010	P	8	A	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik (immün sistem hastalıkları,amiloidoz,çocukluk çağı hast.)	Prof. Dr. Sare ŞİPAL	Patoloji Lab.
+L	20731	490	600	T	4		2	Enfeksiyon Hastalıkları	Enfeksiyon	SSS enfeksiyonu etkenleri ve ayrıcı tanısı	Doç. Dr. Fatma KESMEZ CAN	Amfi 3
+L	20731	610	660	T	6		1	Halk Sağlığı	Halk Sağlığı	Okul Sağlığı Hizmetleri	Dr. Öğr. Üyesi Aysun ARAS	Amfi 3
+L	20731	670	720	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Antiviral ilaçlar	Dr. Öğr. Üyesi Ayşenur BUDAK SAVAŞ	Amfi 3
+L	20731	780	890	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Herpes virüsler	Prof. Dr. Hakan USLU	Amfi 3
+L	20731	900	1010	T	2		2	Tıbbi Genetik	Genetik	Genetik değerlendirme ve danışma	Prof. Dr. Abdulgani TATAR	Amfi 3
+L	20732	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20732	610	660	T	5		1	Göz Hastalıkları	Göz	Konjoktivitler	Doç. Dr. Emine ÇİNİCİ	Amfi 3
+L	20732	670	720	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Calisivirus, Norwalk ve Astrovirüs	Doç. Dr. Özgür ÇELEBİ	Amfi 3
+L	20732	780	890	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Adenovirüs, Rotavirüs ve Coronavirüs	Prof. Dr. Muhammet Hamidullah UYANIK	Amfi 3
+L	20732	900	950	T	6		1	Halk Sağlığı	Halk Sağlığı	Dünyadaki Sağlık Sistemi	Prof. Dr. Serhat VANÇELİK	Amfi 3
+L	20732	960	1010	T	6		1	Halk Sağlığı	Halk Sağlığı	Türkiye Sağlık Sistemi	Prof. Dr. Serhat VANÇELİK	Amfi 3
+L	20733	490	600	T	4		2	Enfeksiyon Hastalıkları	Enfeksiyon	Solunum enfeksiyonu etkenleri ve ayrıcı tanısı	Prof. Dr. Kemalettin ÖZDEN	Amfi 3
+L	20733	610	720	T	2		2	Tıbbi Genetik	Genetik	Klinik sitogenetik	Prof. Dr. Abdulgani TATAR	Amfi 3
+L	20733	780	830	T	6		1	Halk Sağlığı	Halk Sağlığı	Büyüme ve Gelişmenin İzlenmesi	Prof. Dr. Serhat VANÇELİK	Amfi 3
+L	20733	840	890	T	6		1	Halk Sağlığı	Halk Sağlığı	Çoçuk sağlığı sorunları	Prof. Dr. Serhat VANÇELİK	Amfi 3
+L	20733	900	1010	D	7		2	Üniversite Seçmeli Ders-3 (ÜSD-3)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20734	490	600	P	4	A	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Stafilokoklar)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20734	610	720	P	4	B	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Stafilokoklar)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20734	780	890	P	4	C	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Stafilokoklar)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20734	900	1010	P	4	D	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Stafilokoklar)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20735	490	540	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Antifungal ilaçlar	Doç. Dr. Irmak FERAH OKKAY	Amfi 3
+L	20735	550	600	T	4		1	Enfeksiyon Hastalıkları	Enfeksiyon	İdrar yolu enfeksiyonu etkenleri ve ayrıcı tanısı	Prof. Dr. Ayşe ALBAYRAK	Amfi 3
+L	20735	610	660	T	5		1	Göz Hastalıkları	Göz	Keratit ve Üveitler	Dr. Öğr. Üyesi Büşra ÇALIŞKAN	Amfi 3
+L	20735	670	720	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Rhabdovirüsler	Doç. Dr. Özgür ÇELEBİ	Amfi 3
+L	20735	780	890	D	5		2	Yabancı Dil-III	Yabancı Dil-III		Rahmi KARADABAĞ	Amfi 3
+L	20735	900	950	T	4		1	Enfeksiyon Hastalıkları	Enfeksiyon	Deri ve yumuşak doku enfeksiyonlarının kliniği	Prof. Dr. Zülal ÖZKURT	Amfi 3
+L	20735	960	1010	T	4		1	Enfeksiyon Hastalıkları	Enfeksiyon	GIS enfeksiyonu etkenleri ve ayrıcı tanısı	Prof. Dr. Zülal ÖZKURT	Amfi 3
+L	20738	490	600	T	2		2	Tıbbi Genetik	Genetik	Yaygın hastalıklarda genetik faktörler	Prof. Dr. Abdulgani TATAR	Amfi 3
+L	20738	610	720	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Arbo ve Parvo virüsler	Prof. Dr. Hakan USLU	Amfi 3
+L	20738	780	830	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Ganglioplejik ve nöromusküler blokör ilaçlar	Prof. Dr. Abdulmecit ALBAYRAK	Amfi 3
+L	20738	840	890	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Parasempatolitik ilaçlar	Prof. Dr. Abdulmecit ALBAYRAK	Amfi 3
+L	20738	900	950	T	6		1	Halk Sağlığı	Halk Sağlığı	Çevre Sağlığı	Prof. Dr. Zahide KOŞAN	Amfi 3
+L	20738	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20739	490	540	T	4		1	Enfeksiyon Hastalıkları	Enfeksiyon	İmmun yetmezlikli hastada enfeksiyon	Prof. Dr. Kemalettin ÖZDEN	Amfi 3
+L	20739	550	600	T	9		1	Nükleer Tıp	Nükleer Tıp	Radyasyonun biyolojik etkileri ve radyasyondan korunma ve Radyofarmasi	Prof. Dr. Ali ŞAHİN	Amfi 3
+L	20739	610	660	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Sempatolitik ilaçlar	Prof. Dr. Abdulmecit ALBAYRAK	Amfi 3
+L	20739	670	720	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Makrolid ve linkozamid antibiyotikler	Prof. Dr. Erol AKPINAR	Amfi 3
+L	20739	780	890	T	6		2	Halk Sağlığı	Halk Sağlığı	Sağlık düzeyi göstergeleri	Prof. Dr. Serhat VANÇELİK	Amfi 3
+L	20739	900	950	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Viral Hastalıklarda lab. Tanısı	Doç. Dr. Özgür ÇELEBİ	Amfi 3
+L	20739	960	1010	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Onkojenik Viruslar	Doç. Dr. Özgür ÇELEBİ	Amfi 3
+L	20740	490	540	T	4		1	Enfeksiyon Hastalıkları	Enfeksiyon	Hastane enfeksiyonları	Prof. Dr. Zülal ÖZKURT	Amfi 3
+L	20740	550	600	T	9		1	Nükleer Tıp	Nükleer Tıp	Enfeksiyon görüntüleme yöntemleri	Prof. Dr. Ali ŞAHİN	Amfi 3
+L	20740	610	660	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Antimalaryal ilaçlar	Dr. Öğr. Üyesi Selçuk ŞENYAYLA	Amfi 3
+L	20740	670	720	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Antiseptik dezenfektanlar ve ektoparazitlere etkili ilaçlar	Dr. Öğr. Üyesi Selçuk ŞENYAYLA	Amfi 3
+L	20740	780	890	T	2		2	Tıbbi Genetik	Genetik	Klinik sitogenetik	Prof. Dr. Abdulgani TATAR	Amfi 3
+L	20740	900	1010	D	7		2	Üniversite Seçmeli Ders-3 (ÜSD-3)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20741	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20741	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20742	490	600	T	4		2	Enfeksiyon Hastalıkları	Enfeksiyon	Viral Hepatit etkenleri ve ayrıcı tanısı	Doç. Dr. Handan ALAY	Amfi 3
+L	20742	610	720	T	5		2	Tıbbi Farmakoloji	Farmakoloji	Sempatomimetik ilaçlar	Prof. Dr. Abdulmecit ALBAYRAK	Amfi 3
+L	20742	780	890	D	5		2	Yabancı Dil-III	Yabancı Dil-III		Rahmi KARADABAĞ	Amfi 3
+L	20742	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20745	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20745	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20746	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20746	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20747	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20747	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20752	490	540	D	10		1	Koordinatör	Koordinatör	Kurul sınavının tartışılması	Kurul eğiticileri	Amfi 3
+L	20752	550	600	D	10		1	Koordinatör	Koordinatör	Kurul-2 Amaç ve Hedefleri	Kurul eğiticileri	Amfi 3
+L	20752	610	720	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20752	780	830	T	0		1	Kardiyoloji	Kardiyoloji	Kardiyak muayene, Oskültasyon	Prof. Dr. Hüseyin ŞENOCAK	Amfi 3
+L	20752	840	890	T	0		1	Kardiyoloji	Kardiyoloji	Klinik elektrokardiyografiye giriş(EKG),normal EKG	Prof. Dr. Serdar SEVİMLİ	Amfi 3
+L	20752	900	950	T	6		1	Halk Sağlığı	Halk Sağlığı	Epidemiyolojik Yaklaşım ve Nedensellik	Doç. Dr. Sinan YILMAZ	Amfi 3
+L	20752	960	1010	T	6		1	Halk Sağlığı	Halk Sağlığı	Epidemiyolojik Ölçüm-1	Doç. Dr. Sinan YILMAZ	Amfi 3
+L	20753	490	600	T	8		2	Tıbbi Patoloji	Patoloji	Aterosklerozis	Prof. Dr. Elif DEMİRCİ	Amfi 3
+L	20753	610	660	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Anamnez ve fizik muayene	Prof. Dr. Zerrin ORBAK	Amfi 3
+L	20753	670	720	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Büyüme gelişme değerlendirme ve ölçümü (mikro-makrosefali)	Prof. Dr. Zerrin ORBAK	Amfi 3
+L	20753	780	830	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Antihipertansif ilaçlar I	Prof. Dr. Zekai HALICI	Amfi 3
+L	20753	840	890	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Antihipertansif ilaçlar II	Prof. Dr. Zekai HALICI	Amfi 3
+L	20753	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20754	490	540	T	9		1	Nükleer Tıp	Nükleer Tıp	Nükleer kardiyoloji	Prof. Dr. Ali ŞAHİN	Amfi 3
+L	20754	550	600	D	5		1	Fakültemiz Dekanı ile Söyleşi	Dekan söyleşisi		Tıp Fakültesi Dekanı	Amfi 3
+L	20754	610	660	T	7		1	Aile Hekimliği	Aile Hekimliği	Periyodik sağlık hizmeti nedir?	Dr. Öğr. Üyesi Mehmet Akif NAS	Amfi 3
+L	20754	670	720	T	7		1	Aile Hekimliği	Aile Hekimliği	Periyodik sağlık hizmeti rehberleri	Dr. Öğr. Üyesi Mehmet Akif NAS	Amfi 3
+L	20754	780	1010	H	5		4	Cumhuriyet Bayramı	Cumhuriyet Bayramı			
+L	20755	490	1010	H	5		8	Cumhuriyet Bayramı	Cumhuriyet Bayramı			
+L	20756	490	540	T	0		1	Kardiyoloji	Kardiyoloji	Kalp ritm bozuklukları (aritmiler)-1	Doç. Dr. Oktay GÜLCÜ	Amfi 3
+L	20756	550	600	T	0		1	Kardiyoloji	Kardiyoloji	Kalp ritm bozuklukları (aritmiler)-2	Doç. Dr. Oktay GÜLCÜ	Amfi 3
+L	20756	610	660	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Ateş, nedeni ve bilinmeyen ateş	Doç. Dr. Ayşe ÖZDEN	Amfi 3
+L	20756	670	720	T	5		1	Göz Hastalıkları	Göz	Göz Hastalıklarında semiyoloji	Dr. Öğr. Üyesi Mustafa YILDIRIM	Amfi 3
+L	20756	780	890	D	5		2	Yabancı Dil-III	Yabancı Dil-III		Rahmi KARADABAĞ	Amfi 3
+L	20756	900	1010	T	8		2	Tıbbi Patoloji	Patoloji	Vaskülitler	Prof. Dr. Elif DEMİRCİ	Amfi 3
+L	20759	490	540	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	İmmün yetmezlik ve eşlik eden enfeksiyonlar	Dr. Öğr. Üyesi Tuğba GÜLER	Amfi 3
+L	20759	550	600	T	0		1	Kardiyoloji	Kardiyoloji	İskemik (koroner) kalp hastalıkları-1	Prof. Dr. Şule KARAKELLEOĞLU	Amfi 3
+L	20759	610	660	T	0		1	Kardiyoloji	Kardiyoloji	İskemik (koroner) kalp hastalıkları-2	Prof. Dr. Şule KARAKELLEOĞLU	Amfi 3
+L	20759	670	720	T	8		1	Tıbbi Patoloji	Patoloji	Hipertansif damar hastalıkları ve anevrizmalar	Prof. Dr. Elif DEMİRCİ	Amfi 3
+L	20759	780	830	T	6		1	Halk Sağlığı	Halk Sağlığı	İçme ve kullanma suları	Prof. Dr. Zahide KOŞAN	Amfi 3
+L	20759	840	890	T	6		1	Halk Sağlığı	Halk Sağlığı	Hava kirliliği	Prof. Dr. Zahide KOŞAN	Amfi 3
+L	20759	900	950	T	1		1	Tıbbi Biyokimya	Biyokimya	Kardiyak enzimler	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 3
+L	20759	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20760	490	540	T	9		1	Radyoloji	Radyoloji	Dolaşım sistem radyolojisi I	Doç. Dr. Fadime GÜVEN	Amfi 3
+L	20760	550	600	T	9		1	Radyoloji	Radyoloji	Dolaşım sistem radyolojisi II	Doç. Dr. Fadime GÜVEN	Amfi 3
+L	20760	610	660	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Kalp yetmezliği ilaçları	Dr. Öğr. Üyesi Ayşenur BUDAK SAVAŞ	Amfi 3
+L	20760	670	720	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Fetal ve neonatal dolaşım	Prof. Dr. Naci CEVİZ	Amfi 3
+L	20760	780	830	T	8		1	Tıbbi Patoloji	Patoloji	Damar tümörleri	Prof. Dr. Elif DEMİRCİ	Amfi 3
+L	20760	840	890	T	8		1	Tıbbi Patoloji	Patoloji	Enfektif endokardit	Prof. Dr. Elif DEMİRCİ	Amfi 3
+L	20760	900	1010	T	1		2	Tıbbi Biyokimya	Biyokimya	Klinik enzimoloji	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 3
+L	20761	490	540	T	0		1	Kardiyoloji	Kardiyoloji	Kalp kapak hastalıkları-1	Doç. Dr. Yavuzer KOZA	Amfi 3
+L	20761	550	600	T	0		1	Kardiyoloji	Kardiyoloji	Kalp kapak hastalıkları-2	Doç. Dr. Yavuzer KOZA	Amfi 3
+L	20761	610	660	T	6		1	Halk Sağlığı	Halk Sağlığı	İklim Değişikliği ve Sağlık Etkileri	Prof. Dr. Zahide KOŞAN	Amfi 3
+L	20761	670	720	T	6		1	Halk Sağlığı	Halk Sağlığı	Atıklar	Prof. Dr. Zahide KOŞAN	Amfi 3
+L	20761	780	830	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Antiaritmik ilaçlar	Dr. Öğr. Üyesi Ayşenur BUDAK SAVAŞ	Amfi 3
+L	20761	840	890	T	7		1	Aile Hekimliği	Aile Hekimliği	Erkek Sağlığı	Prof. Dr. Yasemin ÇAYIR	Amfi 3
+L	20761	900	1010	D	7		2	Üniversite Seçmeli Ders-3 (ÜSD-3)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20762	490	540	T	0		1	Kardiyoloji	Kardiyoloji	Arteriyal hipertansiyon ve hipertansif kalp hastalığı	Dr. Öğr. Üyesi Sidar Şiyar AYDIN	Amfi 3
+L	20762	550	600	T	0		1	Kardiyoloji	Kardiyoloji	Akut kalp yetersizliği, kardiyojenik şok	Dr. Öğr. Üyesi Sidar Şiyar AYDIN	Amfi 3
+L	20762	610	660	T	5		1	Göz Hastalıkları	Göz	Göz tümörleri	Dr. Öğr. Üyesi Mustafa YILDIRIM	Amfi 3
+L	20762	670	720	T	5		1	Göz Hastalıkları	Göz	Vasküler Hastalıklar ve Göz	Dr. Öğr. Üyesi Mustafa YILDIRIM	Amfi 3
+L	20762	780	830	T	6		1	Halk Sağlığı	Halk Sağlığı	Epidemiyolojik Ölçüm-2	Doç. Dr. Sinan YILMAZ	Amfi 3
+L	20762	840	890	T	6		1	Halk Sağlığı	Halk Sağlığı	Tanımlayıcı Epidemiyoloji	Doç. Dr. Sinan YILMAZ	Amfi 3
+L	20762	900	1010	T	8		2	Tıbbi Patoloji	Patoloji	iskemik kalp hastalıkları	Prof. Dr. Elif DEMİRCİ	Amfi 3
+L	20763	490	600	T	1		2	Tıbbi Biyokimya	Biyokimya	Lipit metabolizması bozuklukları	Doç. Dr. Zafer BAYRAKTUTAN	Amfi 3
+L	20763	610	720	T	6		2	Halk Sağlığı	Halk Sağlığı	Olağanüstü durumlarda sağlık hizmetleri	Prof. Dr. Zahide KOŞAN	Amfi 3
+L	20763	780	890	D	5		2	Yabancı Dil-III	Yabancı Dil-III		Rahmi KARADABAĞ	Amfi 3
+L	20763	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20766	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20766	610	660	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Konjenital kalp hastalıkları, semptomlar	Doç. Dr. Fuat LALOĞLU	Amfi 3
+L	20766	670	720	T	0		1	Kardiyoloji	Kardiyoloji	Kronik kalp yetersizliği	Prof. Dr. Şule KARAKELLEOĞLU	Amfi 3
+L	20766	780	830	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Antianjinal ilaçlar	Dr. Öğr. Üyesi Ayşenur BUDAK SAVAŞ	Amfi 3
+L	20766	840	890	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Beta blokör ilaçlar	Prof. Dr. Erol AKPINAR	Amfi 3
+L	20766	900	1010	T	1		2	Tıbbi Biyokimya	Biyokimya	Asit baz dengesi ve oksijen transferi	Prof. Dr. Ahmet KIZILTUNÇ	Amfi 3
+L	20767	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20767	610	660	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Şok	Doç. Dr. Halil KESKİN	Amfi 3
+L	20767	670	720	T	0		1	Kardiyoloji	Kardiyoloji	Perikardiyal hastalıklar, perikardit	Dr. Öğr. Üyesi İbrahim SARAÇ	Amfi 3
+L	20767	780	830	T	6		1	Halk Sağlığı	Halk Sağlığı	Kesitsel Araştırmalar ve Toplum Taramaları	Doç. Dr. Sinan YILMAZ	Amfi 3
+L	20767	840	890	T	6		1	Halk Sağlığı	Halk Sağlığı	Vaka - Kontrol Araştırmaları	Doç. Dr. Sinan YILMAZ	Amfi 3
+L	20767	900	950	T	8		1	Tıbbi Patoloji	Patoloji	Valvuler kalp hastalıklarımyocardial hastalıklar	Prof. Dr. Elif DEMİRCİ	Amfi 3
+L	20767	960	1010	T	8		1	Tıbbi Patoloji	Patoloji	Perikardiyal hastalıklar ve kardiyak tümörler	Prof. Dr. Elif DEMİRCİ	Amfi 3
+L	20768	490	600	P	8	B	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik (ateroskleroz,damar tümörleri,vaskülitler)	Doç. Dr. Onur CEYLAN	Patoloji Lab.
+L	20768	490	600	P	7	A	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Sütur atma ve alma becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20768	610	720	P	8	A	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik (ateroskleroz,damar tümörleri,vaskülitler)	Doç. Dr. Onur CEYLAN	Patoloji Lab.
+L	20768	610	720	P	7	B	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Sütur atma ve alma becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20768	780	890	P	8	D	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik (ateroskleroz,damar tümörleri,vaskülitler)	Doç. Dr. Onur CEYLAN	Patoloji Lab.
+L	20768	780	890	P	7	C	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Sütur atma ve alma becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20768	900	1010	P	8	C	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik (ateroskleroz,damar tümörleri,vaskülitler)	Doç. Dr. Onur CEYLAN	Patoloji Lab.
+L	20768	900	1010	P	7	D	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Sütur atma ve alma becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20769	490	540	T	6		1	Halk Sağlığı	Halk Sağlığı	Kohort Araştırmaları	Doç. Dr. Sinan YILMAZ	Amfi 3
+L	20769	550	600	T	6		1	Halk Sağlığı	Halk Sağlığı	Deneysel Araştırmalar	Doç. Dr. Sinan YILMAZ	Amfi 3
+L	20769	610	660	T	0		1	Kardiyoloji	Kardiyoloji	Miyokardiyal hastalıklar ve miyokardit	Prof. Dr. Muhammed Hakan TAŞ	Amfi 3
+L	20769	670	720	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Periferik vazodilatörler	Doç. Dr. Irmak FERAH OKKAY	Amfi 3
+L	20769	780	890	T	7		2	Aile Hekimliği	Aile Hekimliği	Adölesan Sağlığı	Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL	Amfi 3
+L	20769	900	950	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Hipolipidemik ilaçlar	Dr. Öğr. Üyesi Ayşenur BUDAK SAVAŞ	Amfi 3
+L	20769	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20770	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20770	550	600	T	0		1	Kardiyoloji	Kardiyoloji	Akut romatizmal ateş	Doç. Dr. Oğuzhan BİRDAL	Amfi 3
+L	20770	610	660	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Diüretik ilaçlar	Prof. Dr. Elif ÇADIRCI	Amfi 3
+L	20770	670	720	T	0		1	Kardiyoloji	Kardiyoloji	Kalp hastalıklarında semptom ve bulgular	Prof. Dr. Serdar SEVİMLİ	Amfi 3
+L	20770	780	890	D	5		2	Yabancı Dil-III	Yabancı Dil-III		Rahmi KARADABAĞ	Amfi 3
+L	20770	900	950	T	6		1	Halk Sağlığı	Halk Sağlığı	Metodolojik Araştırmalar	Doç. Dr. Sinan YILMAZ	Amfi 3
+L	20770	960	1010	T	6		1	Halk Sağlığı	Halk Sağlığı	Bulaşıcı Hastalıklar Epidemiyolojisi	Doç. Dr. Sinan YILMAZ	Amfi 3
+L	20773	490	720	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20773	780	1010	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20774	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20774	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20775	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20775	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20780	490	540	D	10		1	Koordinatör	Koordinatör	Kurul sınavının tartışılması	Kurul eğiticileri	Amfi 3
+L	20780	550	600	D	10		1	Koordinatör	Koordinatör	Kurul-3 Amaç ve Hedefleri	Kurul eğiticileri	Amfi 3
+L	20780	610	720	T	8		2	Tıbbi Patoloji	Patoloji	Restriktif Akciğer Hastalıkları	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20780	780	830	T	5		1	Göğüs Hastalıkları	Göğüs	Solunum Sistemi Semptomlarına Yaklaşım	Doç. Dr. Alperen AKSAKAL	Amfi 3
+L	20780	840	890	T	5		1	Göğüs Hastalıkları	Göğüs	Sigara ve tütün kontrolü	Doç. Dr. Alperen AKSAKAL	Amfi 3
+L	20780	900	950	T	6		1	Halk Sağlığı	Halk Sağlığı	(DSBB) Kazalar ve Güvenli Yaşam	Prof. Dr. Zahide KOŞAN	Amfi 3
+L	20780	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20781	490	540	T	5		1	Kulak Burun Boğaz Hastalıkları	KBB	Trakeotomi	Prof. Dr. Vahit MUTLU	Amfi 3
+L	20781	550	600	T	5		1	Kulak Burun Boğaz Hastalıkları	KBB	Rinosinüzitler	Prof. Dr. Vahit MUTLU	Amfi 3
+L	20781	610	720	T	8		2	Tıbbi Patoloji	Patoloji	Pulmoner Enfeksiyonlar	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20781	780	830	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Korinebakteriler	Prof. Dr. Muhammet Hamidullah UYANIK	Amfi 3
+L	20781	840	890	T	6		1	Halk Sağlığı	Halk Sağlığı	(DSBB) Kazalar ve Güvenli Yaşam	Prof. Dr. Zahide KOŞAN	Amfi 3
+L	20781	900	950	T	6		1	Halk Sağlığı	Halk Sağlığı	Bulaşıcı hastalıkların sürveyans ve izlenmesi	Prof. Dr. Zahide KOŞAN	Amfi 3
+L	20781	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20782	490	600	T	8		2	Tıbbi Patoloji	Patoloji	Akciğer Tümörleri	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20782	610	660	T	5		1	Göğüs Hastalıkları	Göğüs	Tüberküloz	Prof. Dr. Ömer ARAZ	Amfi 3
+L	20782	670	720	T	5		1	Göğüs Hastalıkları	Göğüs	Pnömoniler	Prof. Dr. Elif YILMAZEL UÇAR	Amfi 3
+L	20782	780	830	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Öksürük ve hemoptizi nedenleri	Dr. Öğr. Üyesi Şeyda KORKMAZ	Amfi 3
+L	20782	840	890	T	5		1	Göz Hastalıkları	Göz	Metabolik ve Endokrin Hastalıklar ve Göz	Doç. Dr. Emine ÇİNİCİ	Amfi 3
+L	20782	900	1010	D	7		2	Üniversite Seçmeli Ders-3 (ÜSD-3)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20783	490	540	T	5		1	Göğüs Hastalıkları	Göğüs	Pulmoner Tromboemboli	Prof. Dr. Elif YILMAZEL UÇAR	Amfi 3
+L	20783	550	600	T	5		1	Göğüs Hastalıkları	Göğüs	Astım	Prof. Dr. Elif YILMAZEL UÇAR	Amfi 3
+L	20783	610	720	T	8		2	Tıbbi Patoloji	Patoloji	Plevra Lezyonları-Plevra Tümörleri	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20783	780	830	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Legionella, Francisella, Erysipelothrix	Doç. Dr. Özgür ÇELEBİ	Amfi 3
+L	20783	840	890	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Dispne, siyanoz	Prof. Dr. Naci CEVİZ	Amfi 3
+L	20783	900	1010	T	7		2	Aile Hekimliği	Aile Hekimliği	Sigara Bıraktırma Danışmanlığı	Prof. Dr. Yasemin ÇAYIR	Amfi 3
+L	20784	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20784	610	720	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Mikobakteriler ve nokardiya	Prof. Dr. Hakan USLU	Amfi 3
+L	20784	780	830	T	9		1	Radyoloji	Radyoloji	Solunum sistem radyolojisi I	Prof. Dr. Fatih ALPER	Amfi 3
+L	20784	840	890	T	9		1	Radyoloji	Radyoloji	Solunum sistem radyolojisi II	Prof. Dr. Fatih ALPER	Amfi 3
+L	20784	900	1010	T	8		2	Tıbbi Patoloji	Patoloji	Larynks-nazofarenks Tümörleri	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20787	490	600	T	8		2	Tıbbi Patoloji	Patoloji	Mediasten Lezyonları	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20787	610	660	T	5		1	Göğüs Hastalıkları	Göğüs	Göğüs hastalıklarında tanı yöntemleri	Prof. Dr. Ömer ARAZ	Amfi 3
+L	20787	670	720	T	5		1	Göğüs Hastalıkları	Göğüs	KOAH	Prof. Dr. Ömer ARAZ	Amfi 3
+L	20787	780	830	T	7		1	Aile Hekimliği	Aile Hekimliği	Geleneksel ve tamamlayıcı tedaviler	Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL	Amfi 3
+L	20787	840	890	T	7		1	Aile Hekimliği	Aile Hekimliği	(DSBB) Yaşlı Sağlığı	Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL	Amfi 3
+L	20787	900	950	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Senkop	Doç. Dr. Fuat LALOĞLU	Amfi 3
+L	20787	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20788	490	540	T	6		1	Halk Sağlığı	Halk Sağlığı	Araştırmalarda Yanlılık ve Karıştırıcı Faktörler	Doç. Dr. Sinan YILMAZ	Amfi 3
+L	20788	550	600	T	6		1	Halk Sağlığı	Halk Sağlığı	Kanıt temelli Tıp	Doç. Dr. Sinan YILMAZ	Amfi 3
+L	20788	610	660	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Mikoplazma ve üreaplazma	Doç. Dr. Özgür ÇELEBİ	Amfi 3
+L	20788	670	720	T	10		1	Radyasyon Onkolojisi	Radyasyon Onkolojisi	Radyoterapinin temel ilkeleri	Dr. Öğr. Üyesi Burak ERDEMCİ	Amfi 3
+L	20788	780	830	T	8		1	Tıbbi Patoloji	Patoloji	Akut İnflamatuar Dermatozlar	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20788	840	890	T	8		1	Tıbbi Patoloji	Patoloji	Bülloz Hastalıklar	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20788	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20789	490	540	T	5		1	Kulak Burun Boğaz Hastalıkları	KBB	İşitme Kayıplarının Etyolojisi	Prof. Dr. Vahit MUTLU	Amfi 3
+L	20789	550	600	T	5		1	Kulak Burun Boğaz Hastalıkları	KBB	Vertigo	Prof. Dr. Vahit MUTLU	Amfi 3
+L	20789	610	720	T	8		2	Tıbbi Patoloji	Patoloji	Obsüktif Akciğer Hastalıkları	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20789	780	830	T	6		1	Halk Sağlığı	Halk Sağlığı	Araştırma Planlama-1	Doç. Dr. Sinan YILMAZ	Amfi 3
+L	20789	840	890	T	6		1	Halk Sağlığı	Halk Sağlığı	Araştırma Planlama-2	Doç. Dr. Sinan YILMAZ	Amfi 3
+L	20789	900	1010	D	7		2	Üniversite Seçmeli Ders-3 (ÜSD-3)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20790	490	540	P	5	A1	1	Göğüs Hastalıkları	Göğüs	(MBL) Kalp ve Solunum Sesleri Dinleme	Doç. Dr. Alperen AKSAKAL	Klinik Beceri Lab 1
+L	20790	490	540	P	0	A2	1	Kardiyoloji	Kardiyoloji	(MBL) Kalp ve Solunum Sesleri Dinleme	Doç. Dr. Oktay GÜLCÜ, Dr. Öğr. Üyesi İbrahim SARAÇ, Dr. Öğr. Üyesi S.Şiyar AYDIN	Klinik Beceri Lab 2
+L	20790	550	600	P	5	A2	1	Göğüs Hastalıkları	Göğüs	(MBL) Kalp ve Solunum Sesleri Dinleme	Doç. Dr. Alperen AKSAKAL	Klinik Beceri Lab 1
+L	20790	550	600	P	0	A1	1	Kardiyoloji	Kardiyoloji	(MBL) Kalp ve Solunum Sesleri Dinleme	Doç. Dr. Oktay GÜLCÜ, Dr. Öğr. Üyesi İbrahim SARAÇ, Dr. Öğr. Üyesi S.Şiyar AYDIN	Klinik Beceri Lab 2
+L	20790	610	660	P	5	B1	1	Göğüs Hastalıkları	Göğüs	(MBL) Kalp ve Solunum Sesleri Dinleme	Doç. Dr. Alperen AKSAKAL	Klinik Beceri Lab 1
+L	20790	610	660	P	0	B2	1	Kardiyoloji	Kardiyoloji	(MBL) Kalp ve Solunum Sesleri Dinleme	Doç. Dr. Oktay GÜLCÜ, Dr. Öğr. Üyesi İbrahim SARAÇ, Dr. Öğr. Üyesi S.Şiyar AYDIN	Klinik Beceri Lab 2
+L	20790	670	720	P	5	B2	1	Göğüs Hastalıkları	Göğüs	(MBL) Kalp ve Solunum Sesleri Dinleme	Doç. Dr. Alperen AKSAKAL	Klinik Beceri Lab 1
+L	20790	670	720	P	0	B1	1	Kardiyoloji	Kardiyoloji	(MBL) Kalp ve Solunum Sesleri Dinleme	Doç. Dr. Oktay GÜLCÜ, Dr. Öğr. Üyesi İbrahim SARAÇ, Dr. Öğr. Üyesi S.Şiyar AYDIN	Klinik Beceri Lab 2
+L	20790	780	830	P	5	C1	1	Göğüs Hastalıkları	Göğüs	(MBL) Kalp ve Solunum Sesleri Dinleme	Doç. Dr. Alperen AKSAKAL	Klinik Beceri Lab 1
+L	20790	780	830	P	0	C2	1	Kardiyoloji	Kardiyoloji	(MBL) Kalp ve Solunum Sesleri Dinleme	Doç. Dr. Oktay GÜLCÜ, Dr. Öğr. Üyesi İbrahim SARAÇ, Dr. Öğr. Üyesi S.Şiyar AYDIN	Klinik Beceri Lab 2
+L	20790	840	890	P	5	C2	1	Göğüs Hastalıkları	Göğüs	(MBL) Kalp ve Solunum Sesleri Dinleme	Doç. Dr. Alperen AKSAKAL	Klinik Beceri Lab 1
+L	20790	840	890	P	0	C1	1	Kardiyoloji	Kardiyoloji	(MBL) Kalp ve Solunum Sesleri Dinleme	Doç. Dr. Oktay GÜLCÜ, Dr. Öğr. Üyesi İbrahim SARAÇ, Dr. Öğr. Üyesi S.Şiyar AYDIN	Klinik Beceri Lab 2
+L	20790	900	950	P	5	D1	1	Göğüs Hastalıkları	Göğüs	(MBL) Kalp ve Solunum Sesleri Dinleme	Doç. Dr. Alperen AKSAKAL	Klinik Beceri Lab 1
+L	20790	900	950	P	0	D2	1	Kardiyoloji	Kardiyoloji	(MBL) Kalp ve Solunum Sesleri Dinleme	Doç. Dr. Oktay GÜLCÜ, Dr. Öğr. Üyesi İbrahim SARAÇ, Dr. Öğr. Üyesi S.Şiyar AYDIN	Klinik Beceri Lab 2
+L	20790	960	1010	P	5	D2	1	Göğüs Hastalıkları	Göğüs	(MBL) Kalp ve Solunum Sesleri Dinleme	Doç. Dr. Alperen AKSAKAL	Klinik Beceri Lab 1
+L	20790	960	1010	P	0	D1	1	Kardiyoloji	Kardiyoloji	(MBL) Kalp ve Solunum Sesleri Dinleme	Doç. Dr. Oktay GÜLCÜ, Dr. Öğr. Üyesi İbrahim SARAÇ, Dr. Öğr. Üyesi S.Şiyar AYDIN	Klinik Beceri Lab 2
+L	20791	490	540	T	5		1	Kulak Burun Boğaz Hastalıkları	KBB	Tonsillofarenjitler	Prof. Dr. Zülküf KAYA	Amfi 3
+L	20791	550	600	T	5		1	Kulak Burun Boğaz Hastalıkları	KBB	Epistaksis	Prof. Dr. Zülküf KAYA	Amfi 3
+L	20791	610	720	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Mikzovirus ve togavirüsler	Dr. Öğr. Üyesi Sümeyra Ebru UMUDUM	Amfi 3
+L	20791	780	890	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20791	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20794	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20794	550	600	T	10		1	Radyasyon Onkolojisi	Radyasyon Onkolojisi	Akciğer kanserlerinde radyoterapi	Doç. Dr. Hilal KIZILTUNÇ ÖZMEN	Amfi 3
+L	20794	610	720	T	8		2	Tıbbi Patoloji	Patoloji	Kronik İnflamatuar Dermatozlar	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20794	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20795	490	600	T	7		2	İletişim Becerileri	İletişim Becerileri	İnsan İlişkilerinde Duygusal ve Sosyal Zekânın Önemi	Prof. Dr. Osman SAMANCI	Amfi 3
+L	20795	610	660	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Antitüberküloz ve antilepra ilaçlar	Prof. Dr. Erol AKPINAR	Amfi 3
+L	20795	670	720	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Kan ve diğer steril örneklerin mikrobiyolojik olarak incelenmesi	Dr. Öğr. Üyesi Sümeyra Ebru UMUDUM	Amfi 3
+L	20795	780	890	T	8		2	Tıbbi Patoloji	Patoloji	Deri Tümörleri	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20795	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20796	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20796	610	660	T	5		1	Kulak Burun Boğaz Hastalıkları	KBB	Akut ve Kronik Otitis Media	Prof. Dr. Zülküf KAYA	Amfi 3
+L	20796	670	720	T	5		1	Kulak Burun Boğaz Hastalıkları	KBB	Burun Tıkanıklığı Yapan Sebepler	Prof. Dr. Zülküf KAYA	Amfi 3
+L	20796	780	830	T	7		1	Aile Hekimliği	Aile Hekimliği	Aile içi şiddet	Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL	Amfi 3
+L	20796	840	890	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Solunum sistemi örneklerinin mikrobiyolojik incelenmesi	Doç. Dr. Özgür ÇELEBİ	Amfi 3
+L	20796	900	1010	D	7		2	Üniversite Seçmeli Ders-3 (ÜSD-3)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20797	490	600	P	9	B	2	Radyoloji	Radyoloji	(MBL) PA Akciğer okuma becerisi	Prof. Dr. Adem KARAMAN	Amfi 3
+L	20797	490	600	P	4	D	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Mikobakteriler ve Korinebakteriler)	Dr. Öğr. Üyesi Sümeyra Ebru UMUDUM	Mikrobiyoloji Lab.
+L	20797	490	600	P	8	C	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(amfizem,atelektazi,akciğer tümörleri,plevra tümörleri)	Doç. Dr. Sevilay ÖZMEN	Patoloji Lab.
+L	20797	610	720	P	9	A	2	Radyoloji	Radyoloji	(MBL) PA Akciğer okuma becerisi	Prof. Dr. Adem KARAMAN	Amfi 3
+L	20797	610	720	P	4	C	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Mikobakteriler ve Korinebakteriler)	Dr. Öğr. Üyesi Sümeyra Ebru UMUDUM	Mikrobiyoloji Lab.
+L	20797	610	720	P	8	D	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(amfizem,atelektazi,akciğer tümörleri,plevra tümörleri)	Doç. Dr. Sevilay ÖZMEN	Patoloji Lab.
+L	20797	780	890	P	9	D	2	Radyoloji	Radyoloji	(MBL) PA Akciğer okuma becerisi	Prof. Dr. Adem KARAMAN	Amfi 3
+L	20797	780	890	P	4	A	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Mikobakteriler ve Korinebakteriler)	Dr. Öğr. Üyesi Sümeyra Ebru UMUDUM	Mikrobiyoloji Lab.
+L	20797	780	890	P	8	B	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(amfizem,atelektazi,akciğer tümörleri,plevra tümörleri)	Doç. Dr. Sevilay ÖZMEN	Patoloji Lab.
+L	20797	900	1010	P	9	C	2	Radyoloji	Radyoloji	(MBL) PA Akciğer okuma becerisi	Prof. Dr. Adem KARAMAN	Amfi 3
+L	20797	900	1010	P	4	B	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Mikobakteriler ve Korinebakteriler)	Dr. Öğr. Üyesi Sümeyra Ebru UMUDUM	Mikrobiyoloji Lab.
+L	20797	900	1010	P	8	A	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(amfizem,atelektazi,akciğer tümörleri,plevra tümörleri)	Doç. Dr. Sevilay ÖZMEN	Patoloji Lab.
+L	20798	490	540	T	10		1	Radyasyon Onkolojisi	Radyasyon Onkolojisi	Baş-boyun kanserlerinde radyoterapi	Dr. Öğr. Üyesi Orhan SEZEN	Amfi 3
+L	20798	550	600	T	9		1	Nükleer Tıp	Nükleer Tıp	Solunum sistemi hastalıklarında nükleer tıp uygulamaları	Prof. Dr. Ali ŞAHİN	Amfi 3
+L	20798	610	660	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Antitussif ve ekspektoran ilaçlar	Prof. Dr. Abdulmecit ALBAYRAK	Amfi 3
+L	20798	670	720	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Bronkodilatör ilaçlar ve tedavi edici gazlar	Prof. Dr. Abdulmecit ALBAYRAK	Amfi 3
+L	20798	780	890	T	7		2	İletişim Becerileri	İletişim Becerileri	Yetişkin Eğitimi ve İletişimi	Prof. Dr. Osman SAMANCI	Amfi 3
+L	20798	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20801	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20801	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20802	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20802	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20803	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20803	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20808	490	540	D	10		1	Koordinatör	Koordinatör	Kurul sınavının tartışılması	Kurul eğiticileri	Amfi 3
+L	20808	550	600	D	10		1	Koordinatör	Koordinatör	Kurul-4 Amaç ve Hedefleri	Kurul eğiticileri	Amfi 3
+L	20808	610	660	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Anemilerin sınıflandırılması	Doç. Dr. Ayşe ÖZDEN	Amfi 3
+L	20808	670	720	T	6		1	Halk Sağlığı	Halk Sağlığı	(DBSS) Yaşlı Sağlığı	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Amfi 3
+L	20808	780	890	T	7		2	Tıp Eğitimi	Tıp Eğitimi	Kötü Haber Verme (Ters Yüz Sınıf Uygulaması)	Doç. Dr. Esra ÇINAR TANRIVERDİ	Amfi 3
+L	20808	900	950	T	6		1	Halk Sağlığı	Halk Sağlığı	Kronik hastalıklara giriş	Prof. Dr. Serhat VANÇELİK	Amfi 3
+L	20808	960	1010	T	1		1	Tıbbi Biyokimya	Biyokimya	Eritrosit metabolizma bozuklukları	Doç. Dr. Muhammet ÇELİK	Amfi 3
+L	20809	490	600	P	7	A	2	Tıp Eğitimi	Tıp Eğitimi	Kötü Haber Verme (Simüle Hasta Görüşmesi)	Doç. Dr. Esra ÇINAR TANRIVERDİ	Simülasyon Lab.
+L	20809	610	720	P	7	B	2	Tıp Eğitimi	Tıp Eğitimi	Kötü Haber Verme (Simüle Hasta Görüşmesi)	Doç. Dr. Esra ÇINAR TANRIVERDİ	Simülasyon Lab.
+L	20809	780	890	P	7	C	2	Tıp Eğitimi	Tıp Eğitimi	Kötü Haber Verme (Simüle Hasta Görüşmesi)	Doç. Dr. Esra ÇINAR TANRIVERDİ	Simülasyon Lab.
+L	20809	900	1010	P	7	D	2	Tıp Eğitimi	Tıp Eğitimi	Kötü Haber Verme (Simüle Hasta Görüşmesi)	Doç. Dr. Esra ÇINAR TANRIVERDİ	Simülasyon Lab.
+L	20810	490	540	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Antiombotik antikoagulan ilaçlar	Prof. Dr. Abdulmecit ALBAYRAK	Amfi 3
+L	20810	550	600	T	9		1	İç Hastalıkları	İç Hastalıkları	Kanserli Hastaya Yaklaşım	Prof. Dr. Mehmet BİLİCİ	Amfi 3
+L	20810	610	660	T	6		1	Halk Sağlığı	Halk Sağlığı	Hipertansiyon - Diabet	Prof. Dr. Serhat VANÇELİK	Amfi 3
+L	20810	670	720	T	6		1	Halk Sağlığı	Halk Sağlığı	Kanserler	Prof. Dr. Serhat VANÇELİK	Amfi 3
+L	20810	780	890	T	8		2	Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları	Çocuk Psikiyatri	Otizm Spektrum Bozukluğu	Doç. Dr. Esen YILDIRIM DEMİRDÖĞEN	Amfi 3
+L	20810	900	1010	D	7		2	Üniversite Seçmeli Ders-3 (ÜSD-3)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20811	490	600	T	1		2	Tıbbi Biyokimya	Biyokimya	Demir, hemoglobin ve porfirin metabolizması	Doç. Dr. Zafer BAYRAKTUTAN	Amfi 3
+L	20811	610	660	T	8		1	Psikiyatri	Psikiyatri	Psikiyatrik tanım ve kavramlar	Doç. Dr. Hacer Akgül CEYHUN	Amfi 3
+L	20811	670	720	T	8		1	Psikiyatri	Psikiyatri	Psikiyatrik Muayene	Doç. Dr. Hacer Akgül CEYHUN	Amfi 3
+L	20811	780	890	T	8		2	Tıbbi Patoloji	Patoloji	Beyaz kan hücrelerinin neoplastik olmayan hastalıkları	Prof. Dr. Sare ŞİPAL	Amfi 3
+L	20811	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20812	490	600	T	6		2	Halk Sağlığı	Halk Sağlığı	Vektörlerle bulaşan hastalıklar ve korunma	Dr. Öğr. Üyesi Aysun ARAS	Amfi 3
+L	20812	610	660	T	5		1	Göz Hastalıkları	Göz	Şaşılıklar	Doç. Dr. Emine ÇİNİCİ	Amfi 3
+L	20812	670	720	T	9		1	İç Hastalıkları	İç Hastalıkları	Anemilere genel yaklaşım	Prof. Dr. İlhami KİKİ	Amfi 3
+L	20812	780	890	D	5		2	Yabancı Dil-III	Yabancı Dil-III		Rahmi KARADABAĞ	Amfi 3
+L	20812	900	1010	T	8		2	Tıbbi Patoloji	Patoloji	Beyaz kan hücrelerinin neoplastik proliferasyonları-hodgkin lenfomalar	Prof. Dr. Sare ŞİPAL	Amfi 3
+L	20815	490	540	T	5		1	Göz Hastalıkları	Göz	Pupilla Reaksiyonları ve Optik Sinir Hastalıkları	Dr. Öğr. Üyesi Büşra ÇALIŞKAN	Amfi 3
+L	20815	550	600	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	LAP nedenleri	Prof. Dr. Zafer BIÇAKÇI	Amfi 3
+L	20815	610	660	T	9		1	İç Hastalıkları	İç Hastalıkları	Hematopoez ve Tam Kan Sayımı Tetkiklerinin yorumlanması	Prof. Dr. Fuat ERDEM	Amfi 3
+L	20815	670	720	T	9		1	İç Hastalıkları	İç Hastalıkları	Kan ve kan ürünleri transfüzyonu	Prof. Dr. Fuat ERDEM	Amfi 3
+L	20815	780	890	T	6		2	Halk Sağlığı	Halk Sağlığı	(DSBB) Meslek hastalıkları	Prof. Dr. Serhat VANÇELİK	Amfi 3
+L	20815	900	950	T	8		1	Tıbbi Patoloji	Patoloji	Beyaz kan hücrelerinin neoplastik proliferasyonları- non hodgkin lenfomalar	Prof. Dr. Sare ŞİPAL	Amfi 3
+L	20815	960	1010	T	8		1	Tıbbi Patoloji	Patoloji	Beyaz kan hücrelerinin neoplastik proliferasyonları- non hodgkin lenfoma	Prof. Dr. Sare ŞİPAL	Amfi 3
+L	20816	490	600	T	1		2	Tıbbi Biyokimya	Biyokimya	Karaciğer hastalıklarında biyokimyasal değişiklikler	Doç. Dr. Esra LALOĞLU	Amfi 3
+L	20816	610	660	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Antianemik İlaçlar	Dr. Öğr Üyesi Selçuk ŞENYAYLA	Amfi 3
+L	20816	670	720	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Plazma hacmini artıran ilaçlar	Dr. Öğr Üyesi Selçuk ŞENYAYLA	Amfi 3
+L	20816	780	890	T	8		2	Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları	Çocuk Psikiyatri	Entellektüel Yeti Yitimi	Doç. Dr. Mehmet Akif AKINCI	Amfi 3
+L	20816	900	1010	T	6		2	Halk Sağlığı	Halk Sağlığı	Zoonotik Hastalıklar ve Korunma	Dr. Öğr. Üyesi Aysun ARAS	Amfi 3
+L	20817	490	600	T	8		2	Psikiyatri	Psikiyatri	Anksiyete ve Duygudurum Bozuklukları	Doç. Dr. Hacer Akgül CEYHUN	Amfi 3
+L	20817	610	660	T	6		1	Halk Sağlığı	Halk Sağlığı	Bağışıklama -aşı ile önlenen Hastalıklar	Prof. Dr. Serhat VANÇELİK	Amfi 3
+L	20817	670	720	T	6		1	Halk Sağlığı	Halk Sağlığı	Aşı Kararsızlığı ve Reddi	Prof. Dr. Serhat VANÇELİK	Amfi 3
+L	20817	780	890	T	7		2	Aile Hekimliği	Aile Hekimliği	Birinci basamakta sağlam çocuk takibi	Dr. Öğr. Üyesi Mehmet Akif NAS	Amfi 3
+L	20817	900	1010	D	7		2	Üniversite Seçmeli Ders-3 (ÜSD-3)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20818	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20818	610	660	T	9		1	İç Hastalıkları	İç Hastalıkları	Kanserde erken tanı ve tarama	Prof. Dr. Mehmet BİLİCİ	Amfi 3
+L	20818	670	720	T	9		1	İç Hastalıkları	İç Hastalıkları	Kanserde Ağrı Tedavisi	Prof. Dr. Mehmet BİLİCİ	Amfi 3
+L	20818	780	890	T	8		2	Tıbbi Patoloji	Patoloji	Lösemiler ve myeloproliferatif hastalıklar	Prof. Dr. Sare ŞİPAL	Amfi 3
+L	20818	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20819	490	1010	H	5		8	Yılbaşı Tatili	Yılbaşı Tatili			
+L	20822	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20822	610	660	T	10		1	Radyasyon Onkolojisi	Radyasyon Onkolojisi	Hodgkin ve non-Hodgkin lenfomalarda radyoterapi	Dr. Öğr. Üyesi Orhan SEZEN	Amfi 3
+L	20822	670	720	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Kan transfüzyonları ve komplikasyonları	Doç. Dr. Halil KESKİN	Amfi 3
+L	20822	780	890	T	8		2	Tıbbi Patoloji	Patoloji	Lösemiler ve myeloproliferatif hastalıklar	Prof. Dr. Sare ŞİPAL	Amfi 3
+L	20822	900	1010	T	8		2	Psikiyatri	Psikiyatri	Psikotik Bozukluklar	Doç. Dr. Hacer Akgül CEYHUN	Amfi 3
+L	20823	490	540	T	8		1	Tıbbi Patoloji	Patoloji	Plazma hücre diskrazileri	Prof. Dr. Sare ŞİPAL	Amfi 3
+L	20823	550	600	T	8		1	Tıbbi Patoloji	Patoloji	Histiositozisler	Prof. Dr. Sare ŞİPAL	Amfi 3
+L	20823	610	720	T	9		2	Nükleer Tıp	Nükleer Tıp	Nükleer Onkoloji ve Radyonüklid Tedavi	Doç. Dr. Adem MAMAN	Amfi 3
+L	20823	780	890	T	6		2	Halk Sağlığı	Halk Sağlığı	İş sağlığı, iş güvenliği ve işyeri hekimliği	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Amfi 3
+L	20823	900	950	T	9		1	İç Hastalıkları	İç Hastalıkları	Deri Tümörleri	Prof. Dr. Mehmet BİLİCİ	Amfi 3
+L	20823	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20824	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20824	550	600	T	6		1	Halk Sağlığı	Halk Sağlığı	(DSBB) Salgın incelenmesi	Prof. Dr. Zahide KOŞAN	Amfi 3
+L	20824	610	660	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Hemostatik İlaçlar	Prof. Dr. Zekai HALICI	Amfi 3
+L	20824	670	720	T	8		1	Tıbbi Patoloji	Patoloji	Dalak-timus hastalıkları	Prof. Dr. Sare ŞİPAL	Amfi 3
+L	20824	780	890	T	8		2	Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları	Çocuk Psikiyatri	Dikkat Eksikliği Hiperaktivite Bozukluğu	Doç. Dr. Abdullah BOZKURT	Amfi 3
+L	20824	900	1010	D	7		2	Üniversite Seçmeli Ders-3 (ÜSD-3)	Seçmeli		İlgili Öğretim Üyesi	DBS-Yüzyüze
+L	20825	490	600	P	8	C	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik (lemfomalar,plazma hücre diskrazileri)	Prof. Dr. Sare ŞİPAL	Patoloji Lab.
+L	20825	490	600	P	7	D	2	Tıp Eğitimi	Tıp Eğitimi	Kötü Haber Verme (Debrfiring)	Doç. Dr. Esra ÇINAR TANRIVERDİ	PDO-5
+L	20825	610	720	P	8	D	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik (lemfomalar,plazma hücre diskrazileri)	Prof. Dr. Sare ŞİPAL	Patoloji Lab.
+L	20825	610	720	P	7	C	2	Tıp Eğitimi	Tıp Eğitimi	Kötü Haber Verme (Debrfiring)	Doç. Dr. Esra ÇINAR TANRIVERDİ	PDO-5
+L	20825	780	890	P	8	A	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik (lemfomalar,plazma hücre diskrazileri)	Prof. Dr. Sare ŞİPAL	Patoloji Lab.
+L	20825	780	890	P	7	B	2	Tıp Eğitimi	Tıp Eğitimi	Kötü Haber Verme (Debrfiring)	Doç. Dr. Esra ÇINAR TANRIVERDİ	PDO-5
+L	20825	900	1010	P	8	B	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik (lemfomalar,plazma hücre diskrazileri)	Prof. Dr. Sare ŞİPAL	Patoloji Lab.
+L	20825	900	1010	P	7	A	2	Tıp Eğitimi	Tıp Eğitimi	Kötü Haber Verme (Debrfiring)	Doç. Dr. Esra ÇINAR TANRIVERDİ	PDO-5
+L	20826	490	600	T	8		2	Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları	Çocuk Psikiyatri	(DSBB) Çocuk İstismarına Yaklaşım	Doç. Dr. Mehmet Akif AKINCI	Amfi 3
+L	20826	610	660	T	6		1	Halk Sağlığı	Halk Sağlığı	Su ve besinlerle bulaşan hastalıklar	Prof. Dr. Zahide KOŞAN	Amfi 3
+L	20826	670	720	T	6		1	Halk Sağlığı	Halk Sağlığı	Yeni ve Yeniden Görülen Enfeksiyonlar	Prof. Dr. Zahide KOŞAN	Amfi 3
+L	20826	780	890	D	5		2	Yabancı Dil-III	Yabancı Dil-III		Rahmi KARADABAĞ	Amfi 3
+L	20826	900	1010	T	1		2	Tıbbi Biyokimya	Biyokimya	Plazma proteinleri	Doç. Dr. Zafer BAYRAKTUTAN	Amfi 3
+L	20829	490	720	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20829	780	1010	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20830	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20830	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20831	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20831	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20834	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20835	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20836	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20837	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20838	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20839	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20840	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20841	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20842	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20843	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20844	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20845	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20846	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20847	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20848	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20849	490	1010	H	9		8	Yarıyıl Tatili	Yarıyıl Tatili			
+L	20850	490	540	D	10		1	Koordinatör	Koordinatör	Kurul-5 Amaç ve Hedefleri	Kurul eğiticileri	Amfi 3
+L	20850	550	600	T	4		1	Enfeksiyon Hastalıkları	Enfeksiyon	İshalli Hastaya yaklaşım	Prof. Dr. Ayşe ALBAYRAK	Amfi 3
+L	20850	610	720	T	8		2	Tıbbi Patoloji	Patoloji	Ağız ve çevre dokuların patolojisi-tükrük bezleri	Prof. Dr. Sare ŞİPAL	Amfi 3
+L	20850	780	890	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Escherichia, Shigella ve Salmonella	Prof. Dr. Muhammet Hamidullah UYANIK	Amfi 3
+L	20850	900	950	T	9		1	Radyoloji	Radyoloji	GİS radyolojisi I	Dr. Öğr. Üyesi Fahri AYDIN	Amfi 3
+L	20850	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20851	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20851	550	660	T	10		2	Genel Cerrahi	Genel Cerrahi	Karın içi anamnez muayene ve tanı yolları	Doç. Dr. Nurhak AKSUNGUR	Amfi 3
+L	20851	670	720	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Kusma ve gastroözafageal reflü	Dr. Öğr. Üyesi Ayşe TAKIM	Amfi 3
+L	20851	780	890	T	1		2	Tıbbi Biyokimya	Biyokimya	GİS hormonları ve GİS enzimleri	Prof. Dr. Ahmet KIZILTUNÇ	Amfi 3
+L	20851	900	950	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Peptik ülsere etkili ilaçlar	Prof. Dr. Abdulmecit ALBAYRAK	Amfi 3
+L	20851	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20852	490	600	T	9		2	İç Hastalıkları	İç Hastalıkları	GIS Semptamatoloji (ÖnT)	Doç. Dr. Bülent ALBAYRAK	Amfi 3
+L	20852	610	720	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Diğer enterik bakteriler	Prof. Dr. Muhammet Hamidullah UYANIK	Amfi 3
+L	20852	780	890	T	8		2	Tıbbi Patoloji	Patoloji	Özafagus patolojileri	Prof. Dr. Sare ŞİPAL	Amfi 3
+L	20852	900	950	T	5		1	Tıbbi Farmakoloji	Farmakoloji	İmmünomodülatörler	Dr. Öğr. Üyesi Selçuk ŞENYAYLA	Amfi 3
+L	20853	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20853	550	660	T	10		2	Genel Cerrahi	Genel Cerrahi	Akut karın ve peritonitler	Dr. Öğr. Üyesi Enes AĞIRMAN	Amfi 3
+L	20853	670	720	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	GİS kanamaları	Dr. Öğr. Üyesi Şeyda KORKMAZ	Amfi 3
+L	20853	780	890	T	7		2	Tıp Eğitimi	Tıp Eğitimi	Zor hasta ile görüşme (Ters Yüz Sınıf Uygulaması)	Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Amfi 3
+L	20853	900	1010	T	8		2	Tıbbi Patoloji	Patoloji	Midenin tümör dışı lezyonları	Prof. Dr. Sare ŞİPAL	Amfi 3
+L	20854	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20854	550	600	T	9		1	İç Hastalıkları	İç Hastalıkları	İkterli Hastaya Yaklaşım (ÖnT)	Prof. Dr. Ömer YILMAZ	Amfi 3
+L	20854	610	660	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Enterobactericeae ailesinin genel özellikleri	Prof. Dr. Muhammet Hamidullah UYANIK	Amfi 3
+L	20854	670	720	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Vibrio, Aeromonas, Plesiomonas	Prof. Dr. Muhammet Hamidullah UYANIK	Amfi 3
+L	20854	780	890	D	5		2	Yabancı Dil-III	Yabancı Dil-III		Rahmi KARADABAĞ	Amfi 3
+L	20854	900	950	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Antiamibik ilaçlar ve diğer antiprotozoal ilaçlar	Dr. Öğr. Üyesi Selçuk ŞENYAYLA	Amfi 3
+L	20854	960	1010	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Antineoplastikler	Dr. Öğr. Üyesi Selçuk ŞENYAYLA	Amfi 3
+L	20857	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20857	550	600	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Akut ishaller	Doç. Dr. Halil KESKİN	Amfi 3
+L	20857	610	660	T	10		1	Genel Cerrahi	Genel Cerrahi	Bağırsak tıkanmaları	Doç. Dr. Rıfat PEKSÖZ	Amfi 3
+L	20857	670	720	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Campylobacter, Helicobacter	Prof. Dr. Muhammet Hamidullah UYANIK	Amfi 3
+L	20857	780	890	T	8		2	Tıbbi Patoloji	Patoloji	Mide tümörleri	Prof. Dr. Sare ŞİPAL	Amfi 3
+L	20857	900	950	T	7		1	Aile Hekimliği	Aile Hekimliği	Eleştirel makale okuma	Prof. Dr. Yasemin ÇAYIR	Amfi 3
+L	20857	960	1010	T	7		1	Aile Hekimliği	Aile Hekimliği	Tıp literatürü veritabanları	Prof. Dr. Yasemin ÇAYIR	Amfi 3
+L	20858	490	600	P	7	B	2	Tıp Eğitimi	Tıp Eğitimi	Zor hasta ile görüşme (Simüle Hasta Görüşmesi)	Doç. Dr. Esra ÇINAR TANRIVERDİ	Simülasyon Lab.
+L	20858	610	720	P	7	A	2	Tıp Eğitimi	Tıp Eğitimi	Zor hasta ile görüşme (Simüle Hasta Görüşmesi)	Doç. Dr. Esra ÇINAR TANRIVERDİ	Simülasyon Lab.
+L	20858	780	890	P	7	D	2	Tıp Eğitimi	Tıp Eğitimi	Zor hasta ile görüşme (Simüle Hasta Görüşmesi)	Doç. Dr. Esra ÇINAR TANRIVERDİ	Simülasyon Lab.
+L	20858	900	1010	P	7	C	2	Tıp Eğitimi	Tıp Eğitimi	Zor hasta ile görüşme (Simüle Hasta Görüşmesi)	Doç. Dr. Esra ÇINAR TANRIVERDİ	Simülasyon Lab.
+L	20859	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20859	550	720	T	8		3	Tıbbi Patoloji	Patoloji	İnce ve kalın bağırsak tümör dışı lezyonları	Doç. Dr. Remzi ARSLAN	Amfi 3
+L	20859	780	890	T	1		2	Tıbbi Biyokimya	Biyokimya	Adipokinler ve AMPK	Doç. Dr. Zafer BAYRAKTUTAN	Amfi 3
+L	20859	900	1010	D	5		2	Tıbbi Profesyonellik ve Etik	Etik		Doç. Dr. Esra ÇINAR TANRIVERDİ	Amfi 3
+L	20860	490	540	T	9		1	İç Hastalıkları	İç Hastalıkları	Portal hipertansiyon (ÖnT)	Prof. Dr. Hakan DURSUN	Amfi 3
+L	20860	550	600	T	9		1	İç Hastalıkları	İç Hastalıkları	Disfaji ve Non kardiyak göğüs ağrılı hastaya yaklaşım	Prof. Dr. Hakan DURSUN	Amfi 3
+L	20860	610	660	T	10		1	Genel Cerrahi	Genel Cerrahi	Fıtıklar	Dr. Öğr. Üyesi Metin YILDIZ	Amfi 3
+L	20860	670	720	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Karın ağrısı ve peptik ülser	Dr. Öğr. Üyesi Ragıp Afşin ALAY	Amfi 3
+L	20860	780	890	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Hepatit virüsleri	Prof. Dr. Hakan USLU	Amfi 3
+L	20860	900	1010	T	7		2	Aile Hekimliği	Aile Hekimliği	Birinci basamakta gebe takibi	Dr. Öğr. Üyesi Mehmet Akif NAS	Amfi 3
+L	20861	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20861	550	600	T	9		1	Radyoloji	Radyoloji	GİS radyolojisi II	Dr. Öğr. Üyesi Fahri AYDIN	Amfi 3
+L	20861	610	660	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Emetik ve antiemetikler	Dr. Öğr. Üyesi Ayşenur BUDAK SAVAŞ	Amfi 3
+L	20861	670	720	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Antidiyareikler, laksatifler, purgatifler	Dr. Öğr. Üyesi Ayşenur BUDAK SAVAŞ	Amfi 3
+L	20861	780	890	D	5		2	Yabancı Dil-III	Yabancı Dil-III		Rahmi KARADABAĞ	Amfi 3
+L	20861	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20864	490	600	T	10		2	Genel Cerrahi	Genel Cerrahi	Mide kanserleri	Prof. Dr. Yavuz ALBAYRAK	Amfi 3
+L	20864	610	720	T	8		2	Tıbbi Patoloji	Patoloji	İnce ve kalın barsak tümörleri	Doç. Dr. Remzi ARSLAN	Amfi 3
+L	20864	780	890	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Picorna viruslar	Dr. Mahmut UÇAR	Amfi 3
+L	20864	900	950	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Kalsiyotropik ilaçlar(kalsiyum,parathormon, D vitamini)	Doç. Dr. Irmak FERAH OKKAY	Amfi 3
+L	20864	960	1010	T	10		1	Genel Cerrahi	Genel Cerrahi	Bağırsağın inflamatuar hastalıkları	Doç. Dr. Esra DİŞÇİ	Amfi 3
+L	20865	490	600	P	8	A	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(barsak tümörleri,mide patolojileri,özofagus patolojileri)	Prof. Dr. Sare ŞİPAL	Patoloji Lab.
+L	20865	610	720	P	8	B	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(barsak tümörleri,mide patolojileri,özofagus patolojileri)	Prof. Dr. Sare ŞİPAL	Patoloji Lab.
+L	20865	780	890	P	8	C	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(barsak tümörleri,mide patolojileri,özofagus patolojileri)	Prof. Dr. Sare ŞİPAL	Patoloji Lab.
+L	20865	900	1010	P	8	D	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(barsak tümörleri,mide patolojileri,özofagus patolojileri)	Prof. Dr. Sare ŞİPAL	Patoloji Lab.
+L	20866	490	600	T	8		2	Tıbbi Patoloji	Patoloji	Hepatik hastalıkların genel özellikleri	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20866	610	660	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Obezite	Prof. Dr. Zerrin ORBAK	Amfi 3
+L	20866	670	720	T	10		1	Genel Cerrahi	Genel Cerrahi	Akut apandisit	Doç. Dr. Erdem KARADENİZ	Amfi 3
+L	20866	780	830	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Vitaminler	Prof. Dr. Erol AKPINAR	Amfi 3
+L	20866	840	890	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Antihelmintik ilaçlar	Prof. Dr. Erol AKPINAR	Amfi 3
+L	20866	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20867	490	540	T	7		1	Aile Hekimliği	Aile Hekimliği	Evlilik öncesi danışmanlık ve prekonsepsiyonel bakım	Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL	Amfi 3
+L	20867	550	600	T	10		1	Genel Cerrahi	Genel Cerrahi	Anorektal bölge hastalıkları	Prof. Dr. M. İlhan YILDIRGAN	Amfi 3
+L	20867	610	720	T	4		2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Retroviruslar	Doç. Dr. Özgür ÇELEBİ	Amfi 3
+L	20867	780	890	T	8		2	Tıbbi Patoloji	Patoloji	Hepatitler	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20867	900	950	T	4		1	Enfeksiyon Hastalıkları	Enfeksiyon	Sarılıklı Hastaya yaklaşım ve bilüribin metabolizması	Prof. Dr. Ayşe ALBAYRAK	Amfi 3
+L	20867	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20868	490	540	T	8		1	Tıbbi Patoloji	Patoloji	İntrahepatik bilier sistem hastalıkları	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20868	550	600	T	8		1	Tıbbi Patoloji	Patoloji	Extrahepatik safra yoLları hastalıkları-safra kesesi tümörleri	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20868	610	720	T	10		2	Genel Cerrahi	Genel Cerrahi	Dalağın cerrahi hastalıkları	Doç. Dr. Murat KARTAL	Amfi 3
+L	20868	780	890	D	5		2	Yabancı Dil-III	Yabancı Dil-III		Rahmi KARADABAĞ	Amfi 3
+L	20868	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20871	490	600	T	10		2	Genel Cerrahi	Genel Cerrahi	Karaciğerin cerrahi hastalıkları	Dr. Öğr. Üyesi Tarık Recep KANTARCI	Amfi 3
+L	20871	610	720	T	1		2	Tıbbi Biyokimya	Biyokimya	Pürin metabolizması bozuklukları	Doç. Dr. Zafer BAYRAKTUTAN	Amfi 3
+L	20871	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20872	490	540	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Asit ve ödem nedenleri	Dr. Öğr. Üyesi Turgay ARAS	Amfi 3
+L	20872	550	600	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Sindirim sistemi örneklerinin mikrobiyolojik incelenmesi	Dr. Mahmut UÇAR	Amfi 3
+L	20872	610	660	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Konstipasyon ve fekal inkontinans	Dr. Öğr. Üyesi Turgay ARAS	Amfi 3
+L	20872	670	720	T	1		1	Tıbbi Biyokimya	Biyokimya	Pirimidin metabolizması bozuklukları	Doç.Dr. Zafer BAYRAKTUTAN	Amfi 3
+L	20872	780	890	T	8		2	Tıbbi Patoloji	Patoloji	Karaciğer nodülleri ve tümörleri	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20872	900	950	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Klinik Araştırma Tasarım Optimizasyonu ve Problem Çözümü	Prof. Dr. Zekai HALICI	Amfi 3
+L	20872	960	1010	T	5		1	Tıbbi Farmakoloji	Farmakoloji	İnsan Denemleri: Klinik Araştırmalara Metodolojik Yaklaşım	Prof. Dr. Zekai HALICI	Amfi 3
+L	20873	490	600	P	4	A	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Enterik Bakteriler 1)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20873	610	720	P	4	B	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Enterik Bakteriler 1)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20873	780	890	P	4	C	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Enterik Bakteriler 1)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20873	900	1010	P	4	D	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Enterik Bakteriler 1)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20874	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20874	550	600	T	9		1	İç Hastalıkları	İç Hastalıkları	Karaciğer fonksiyon testlerinin değerlendirilmesi (ÖnT)	Prof. Dr. Fatih ALBAYRAK	Amfi 3
+L	20874	610	660	T	10		1	Genel Cerrahi	Genel Cerrahi	Pankreasın cerrahi hastalıkları	Dr. Öğr. Üyesi Necip ALTUNDAŞ	Amfi 3
+L	20874	670	720	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Wilson hastalığı	Dr. Öğr. Üyesi Ragıp Afşin ALAY	Amfi 3
+L	20874	780	830	T	8		1	Tıbbi Patoloji	Patoloji	Pankreas konjenital anomaliler-pankreatitler	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20874	840	890	T	9		1	Nükleer Tıp	Nükleer Tıp	GİS hastalıklarında nükleer tıp uygulamaları	Prof. Dr. Ali ŞAHİN	Amfi 3
+L	20874	900	950	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Tıbbi Cihaz Yasal Düzenlemeleri ve Süreçler	Prof. Dr. Zekai HALICI	Amfi 3
+L	20874	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20875	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20875	550	600	T	4		1	Enfeksiyon Hastalıkları	Enfeksiyon	Akut Viral Hepatitler	Doç. Dr. Handan ALAY	Amfi 3
+L	20875	610	720	T	10		2	Genel Cerrahi	Genel Cerrahi	Safra kesesi ve yollarının cerrahi hastalıkları	Dr. Öğr. Üyesi Ahmet KÜÇÜK	Amfi 3
+L	20875	780	890	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20875	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20878	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20878	550	600	T	9		1	Radyoloji	Radyoloji	GİS radyolojisi III	Dr. Öğr. Üyesi Fahri AYDIN	Amfi 3
+L	20878	610	720	T	10		2	Genel Cerrahi	Genel Cerrahi	Kalın bağırsakların cerrahi hastalıkları	Prof. Dr. Yavuz ALBAYRAK	Amfi 3
+L	20878	780	890	T	8		2	Tıbbi Patoloji	Patoloji	Pankreas kistleri-tümörleri	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20878	900	950	T	10		1	Radyasyon Onkolojisi	Radyasyon Onkolojisi	Gastrointestinal sistem kanserinde radyoterapi	Dr. Öğr. Üyesi Orhan SEZEN	Amfi 3
+L	20878	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20879	490	600	P	4	A	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Enterik Bakteriler 2)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20879	490	600	P	8	B	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(karaciğer,safra kesesi,pankreas hastalıkları)	Doç. Dr. Sevilay ÖZMEN	Patoloji Lab.
+L	20879	610	720	P	4	B	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Enterik Bakteriler 2)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20879	610	720	P	8	A	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(karaciğer,safra kesesi,pankreas hastalıkları)	Doç. Dr. Sevilay ÖZMEN	Patoloji Lab.
+L	20879	780	890	P	4	C	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Enterik Bakteriler 2)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20879	780	890	P	8	D	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(karaciğer,safra kesesi,pankreas hastalıkları)	Doç. Dr. Sevilay ÖZMEN	Patoloji Lab.
+L	20879	900	1010	P	4	D	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Enterik Bakteriler 2)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20879	900	1010	P	8	C	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(karaciğer,safra kesesi,pankreas hastalıkları)	Doç. Dr. Sevilay ÖZMEN	Patoloji Lab.
+L	20880	490	600	P	7	D	2	Tıp Eğitimi	Tıp Eğitimi	Zor hasta ile görüşme (Debrfiring)	Doç. Dr. Esra ÇINAR TANRIVERDİ	PDO-5
+L	20880	610	720	P	7	C	2	Tıp Eğitimi	Tıp Eğitimi	Zor hasta ile görüşme (Debrfiring)	Doç. Dr. Esra ÇINAR TANRIVERDİ	PDO-5
+L	20880	780	890	P	7	A	2	Tıp Eğitimi	Tıp Eğitimi	Zor hasta ile görüşme (Debrfiring)	Doç. Dr. Esra ÇINAR TANRIVERDİ	PDO-5
+L	20880	900	1010	P	7	B	2	Tıp Eğitimi	Tıp Eğitimi	Zor hasta ile görüşme (Debrfiring)	Doç. Dr. Esra ÇINAR TANRIVERDİ	PDO-5
+L	20881	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20881	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20882	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20882	780	890	D	5		2	Yabancı Dil-III	Yabancı Dil-III		Rahmi KARADABAĞ	Amfi 3
+L	20882	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20885	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20885	780	1010	H	10		4	Ramazan Bayramı (Arefe)	Ramazan Bayramı (Arefe)			
+L	20886	490	1010	H	10		8	Ramazan Bayramı	Ramazan Bayramı			
+L	20887	490	1010	H	10		8	Ramazan Bayramı	Ramazan Bayramı			
+L	20888	490	1010	H	10		8	Ramazan Bayramı	Ramazan Bayramı			
+L	20891	490	1010	H	9		8	Tıp Bayramı	Tıp Bayramı			
+L	20892	490	720	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20892	780	1010	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20893	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20893	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20894	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20894	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20899	490	540	D	10		1	Koordinatör	Koordinatör	Kurul sınavının tartışılması	Kurul eğiticileri	Amfi 3
+L	20899	550	600	D	10		1	Koordinatör	Koordinatör	Kurul-6 Amaç ve Hedefleri	Kurul eğiticileri	Amfi 3
+L	20899	610	660	T	8		1	Tıbbi Patoloji	Patoloji	Memenin non tümöral lezyonları	Doç. Dr. Remzi ARSLAN	Amfi 3
+L	20899	670	720	T	8		1	Tıbbi Patoloji	Patoloji	Memenin benign lezyonları	Doç. Dr. Remzi ARSLAN	Amfi 3
+L	20899	780	830	T	2		1	Kadın Hastalıkları ve Doğum	Kadın Doğum	Gebelik tanısı	Doç. Dr. Emsal Pınar TOPDAĞI YILMAZ	Amfi 3
+L	20899	840	890	T	2		1	Kadın Hastalıkları ve Doğum	Kadın Doğum	Fertilizasyon ve implantasyon	Doç. Dr. Emsal Pınar TOPDAĞI YILMAZ	Amfi 3
+L	20899	900	950	T	9		1	Nükleer Tıp	Nükleer Tıp	Genito ürüner sistem hastalıklarında Nükleer tıp uygulamaları	Prof. Dr. Ali ŞAHİN	Amfi 3
+L	20899	960	1010	T	2		1	Kadın Hastalıkları ve Doğum	Kadın Doğum	Gebelik endokrinolojisi	Prof. Dr. Metin İNGEÇ	Amfi 3
+L	20900	490	540	T	6		1	Üroloji	Üroloji	Ürolojik Hastalıklarda Semptomatoloji ve Muayene	Doç. Dr. Fatih ÖZKAYA	Amfi 3
+L	20900	550	660	T	6		2	Halk Sağlığı	Halk Sağlığı	Sürdürülebilir Kalkınma Amaçları	Dr. Öğr. Üyesi Aysun ARAS	Amfi 3
+L	20900	670	720	T	2		1	Kadın Hastalıkları ve Doğum	Kadın Doğum	Jinekolojik kanserlere giriş ve epidemiyoloji	Doç. Dr. Gamze Nur CİMİLLİ ŞENOCAK	Amfi 3
+L	20900	780	830	T	6		1	Üroloji	Üroloji	(DSBB) Üreme Sağlığı Etik	Doç. Dr. Şaban Oğuz DEMİRDÖĞEN	Amfi 3
+L	20900	840	890	T	6		1	Üroloji	Üroloji	Ürolojik Aciller	Doç. Dr. Şaban Oğuz DEMİRDÖĞEN	Amfi 3
+L	20900	900	950	T	8		1	Tıbbi Patoloji	Patoloji	Korpus uteri non tümörallezyonları	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20900	960	1010	T	2		1	Kadın Hastalıkları ve Doğum	Kadın Doğum	Menstruel siklus	Doç. Dr. Emsal Pınar TOPDAĞI YILMAZ	Amfi 3
+L	20901	490	600	P	6	B	2	Üroloji	Üroloji	(MBL) Erkekte üretral katater takma ve çıkarma becerisi	Doç. Dr. Şaban Oğuz DEMİRDÖĞEN	Klinik Beceri Lab 1
+L	20901	610	720	P	6	A	2	Üroloji	Üroloji	(MBL) Erkekte üretral katater takma ve çıkarma becerisi	Doç. Dr. Şaban Oğuz DEMİRDÖĞEN	Klinik Beceri Lab 1
+L	20901	780	890	P	6	D	2	Üroloji	Üroloji	(MBL) Erkekte üretral katater takma ve çıkarma becerisi	Doç. Dr. Şaban Oğuz DEMİRDÖĞEN	Klinik Beceri Lab 1
+L	20901	900	1010	P	6	C	2	Üroloji	Üroloji	(MBL) Erkekte üretral katater takma ve çıkarma becerisi	Doç. Dr. Şaban Oğuz DEMİRDÖĞEN	Klinik Beceri Lab 1
+L	20902	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20902	550	600	T	6		1	Üroloji	Üroloji	Ürogenital Sistemin Konjenital Anomalileri	Prof. Dr. Yılmaz AKSOY	Amfi 3
+L	20902	610	720	T	2		2	Tıbbi Genetik	Genetik	Cinsiyet farklılaşması hastalıkları	Prof. Dr. Abdulgani TATAR	Amfi 3
+L	20902	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20903	490	540	T	10		1	Genel Cerrahi	Genel Cerrahi	Meme hastalıkları için anamnez ve muayene tanı yolları	Prof. Dr. Müfide Nuran AKÇAY	Amfi 3
+L	20903	550	600	T	10		1	Genel Cerrahi	Genel Cerrahi	Memenin cerrahi hastalıkları	Prof. Dr. Müfide Nuran AKÇAY	Amfi 3
+L	20903	610	660	T	10		1	Radyasyon Onkolojisi	Radyasyon Onkolojisi	Meme kanserinde radyoterapi	Dr. Öğr. Üyesi Burak ERDEMCİ	Amfi 3
+L	20903	670	720	T	6		1	Halk Sağlığı	Halk Sağlığı	Sağlık Eğitimi	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Amfi 3
+L	20903	780	890	D	5		2	Yabancı Dil-III	Yabancı Dil-III		Rahmi KARADABAĞ	Amfi 3
+L	20903	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20906	490	600	T	8		2	Tıbbi Patoloji	Patoloji	Vulva, vajina, serviks uteri hastalıkları	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20906	610	720	T	2		2	Kadın Hastalıkları ve Doğum	Kadın Doğum	Seksüel geçişli hastalıklar	Prof. Dr. Metin İNGEÇ	Amfi 3
+L	20906	780	890	T	8		2	Tıbbi Patoloji	Patoloji	Meme tümörleri	Doç. Dr. Remzi ARSLAN	Amfi 3
+L	20906	900	1010	D	5		2	Tıbbi Profesyonellik ve Etik	Etik		Doç. Dr. Esra ÇINAR TANRIVERDİ	Amfi 3
+L	20907	490	540	T	6		1	Üroloji	Üroloji	Mesane ve Testis Tümörleri	Prof. Dr. Turgut YAPANOĞLU	Amfi 3
+L	20907	550	600	T	6		1	Üroloji	Üroloji	Böbrek ve Prostat Tümörleri	Prof. Dr. Turgut YAPANOĞLU	Amfi 3
+L	20907	610	720	T	2		2	Kadın Hastalıkları ve Doğum	Kadın Doğum	Kontrasepsiyon ve aile planlaması	Prof. Dr. Metin İNGEÇ	Amfi 3
+L	20907	780	890	T	8		2	Tıbbi Patoloji	Patoloji	Korpus uteri tümöral lezyonları	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20907	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20908	490	600	T	2		2	Kadın Hastalıkları ve Doğum	Kadın Doğum	Genital anatomi ve embriyoloji	Prof. Dr. Bünyamin BÖREKÇİ	Amfi 3
+L	20908	610	720	T	8		2	Tıbbi Patoloji	Patoloji	Tuba ve over lezyonları	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20908	780	830	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Endokrin farmakolojisine giriş	Doç. Dr. Irmak FERAH OKKAY	Amfi 3
+L	20908	840	890	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Oksitosin ve diğer oksitosikler	Doç. Dr. Irmak FERAH OKKAY	Amfi 3
+L	20908	900	950	T	4		1	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Genitoüriner sistem örneklerinin mikrobiyolojik incelenmesi	Doç. Dr. Özgür ÇELEBİ	Amfi 3
+L	20908	960	1010	T	2		1	Kadın Hastalıkları ve Doğum	Kadın Doğum	Ovulasyon fizyolojisi	Doç. Dr. Emsal Pınar TOPDAĞI YILMAZ	Amfi 3
+L	20909	490	540	T	9		1	İç Hastalıkları	İç Hastalıkları	Memede Kitle	Prof. Dr. Mehmet BİLİCİ	Amfi 3
+L	20909	550	600	T	6		1	Üroloji	Üroloji	Benign Prostat Hiperplazisi(BPH)	Prof. Dr. Özkan POLAT	Amfi 3
+L	20909	610	660	T	2		1	Kadın Hastalıkları ve Doğum	Kadın Doğum	Obstetrik öykü ve muayene	Doç. Dr. Gamze Nur CİMİLLİ ŞENOCAK	Amfi 3
+L	20909	670	720	T	2		1	Kadın Hastalıkları ve Doğum	Kadın Doğum	Maternal plasental fetal ünite	Doç. Dr. Gamze Nur CİMİLLİ ŞENOCAK	Amfi 3
+L	20909	780	950	T	1		3	Tıbbi Biyokimya	Biyokimya	Oksijen eksikligi ve oksijen toksitesi	Doç. Dr. Zafer BAYRAKTUTAN	Amfi 3
+L	20909	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20910	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20910	550	660	T	8		2	Tıbbi Patoloji	Patoloji	Gestasyonel hastalıklar	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20910	670	720	T	9		1	Radyoloji	Radyoloji	Üriner sistem radyolojisi I	Doç. Dr. Elif GÖZGEÇ	Amfi 3
+L	20910	780	890	D	5		2	Yabancı Dil-III	Yabancı Dil-III		Rahmi KARADABAĞ	Amfi 3
+L	20910	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20913	490	540	T	6		1	Halk Sağlığı	Halk Sağlığı	Sağlığın Geliştirilmesi	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Amfi 3
+L	20913	550	600	T	6		1	Halk Sağlığı	Halk Sağlığı	Üreme Sağlığı	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Amfi 3
+L	20913	610	720	T	8		2	Tıbbi Patoloji	Patoloji	Mesane hastalıkları	Doç. Dr. Ebru ŞENER	Amfi 3
+L	20913	780	830	T	2		1	Kadın Hastalıkları ve Doğum	Kadın Doğum	Terapötik jinekolojik girişimler	Doç. Dr. Gamze Nur CİMİLLİ ŞENOCAK	Amfi 3
+L	20913	840	890	T	2		1	Kadın Hastalıkları ve Doğum	Kadın Doğum	Jinekolojik öykü ve muayene	Doç. Dr. Gamze Nur CİMİLLİ ŞENOCAK	Amfi 3
+L	20913	900	950	T	6		1	Halk Sağlığı	Halk Sağlığı	Gebe ve lohusa beslenmesi	Dr. Öğr. Üyesi Aysun ARAS	Amfi 3
+L	20913	960	1010	T	6		1	Halk Sağlığı	Halk Sağlığı	Bebek beslenmesi	Dr. Öğr. Üyesi Aysun ARAS	Amfi 3
+L	20914	490	600	P	8	A	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(kadın genital sistem,meme hastalıkları)	Doç. Dr. Onur CEYLAN	Patoloji Lab.
+L	20914	490	600	P	7	B	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Jinekolojik Muayene ve smear alma becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20914	610	720	P	8	B	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(kadın genital sistem,meme hastalıkları)	Doç. Dr. Onur CEYLAN	Patoloji Lab.
+L	20914	610	720	P	7	A	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Jinekolojik Muayene ve smear alma becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20914	780	890	P	8	C	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(kadın genital sistem,meme hastalıkları)	Doç. Dr. Onur CEYLAN	Patoloji Lab.
+L	20914	780	890	P	7	D	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Jinekolojik Muayene ve smear alma becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20914	900	1010	P	8	D	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(kadın genital sistem,meme hastalıkları)	Doç. Dr. Onur CEYLAN	Patoloji Lab.
+L	20914	900	1010	P	7	C	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Jinekolojik Muayene ve smear alma becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20915	490	540	T	4		1	Enfeksiyon Hastalıkları	Enfeksiyon	(DSBB) Cinsel Yolla Bulaşan enfeksiyonlar	Prof. Dr. Kemalettin ÖZDEN	Amfi 3
+L	20915	550	600	T	6		1	Üroloji	Üroloji	Üriner Sistem Taş hastalıkları	Prof. Dr. Şenol ADANUR	Amfi 3
+L	20915	610	660	T	9		1	İç Hastalıkları	İç Hastalıkları	Akut glomerulonefrit (T-A)	Prof. Dr. Erdem ÇANKAYA	Amfi 3
+L	20915	670	720	T	9		1	İç Hastalıkları	İç Hastalıkları	Kronik glomerulonefrit (ÖnT)	Prof. Dr. Erdem ÇANKAYA	Amfi 3
+L	20915	780	890	T	2		2	Tıbbi Genetik	Genetik	Prenatal test ve üreme genetiği	Prof. Dr. Abdulgani TATAR	Amfi 3
+L	20915	900	1010	T	8		2	Tıbbi Patoloji	Patoloji	Testis ve epididim hastalıkları	Doç. Dr. Ebru ŞENER	Amfi 3
+L	20916	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20916	550	600	T	2		1	Kadın Hastalıkları ve Doğum	Kadın Doğum	Puerperium	Prof. Dr. Bünyamin BÖREKÇİ	Amfi 3
+L	20916	610	660	T	8		1	Tıbbi Patoloji	Patoloji	Tübülointerstisyel hastalıklar	Doç. Dr. Ebru ŞENER	Amfi 3
+L	20916	670	720	T	8		1	Tıbbi Patoloji	Patoloji	Glomeruler hastalıklar I	Doç. Dr. Ebru ŞENER	Amfi 3
+L	20916	780	830	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Progesteron ve antiprogesteron ve oral konaseptifler	Doç. Dr. Irmak FERAH OKKAY	Amfi 3
+L	20916	840	890	T	10		1	Radyasyon Onkolojisi	Radyasyon Onkolojisi	Genitoüriner sistem kanserinde radyoterapi	Doç. Dr. Hilal KIZILTUNÇ ÖZMEN	Amfi 3
+L	20916	900	950	T	1		1	Tıbbi Biyokimya	Biyokimya	Gebelikte biyokimyasal değişiklikler	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 3
+L	20916	960	1010	T	1		1	Tıbbi Biyokimya	Biyokimya	Prenatal tanıda laboratuvar	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 3
+L	20917	490	600	T	2		2	Kadın Hastalıkları ve Doğum	Kadın Doğum	Gebelik ve maternal fizyoloji	Prof. Dr. Ragıp Atakan AL	Amfi 3
+L	20917	610	660	T	6		1	Halk Sağlığı	Halk Sağlığı	Toplum beslenmesi	Dr. Öğr. Üyesi Aysun ARAS	Amfi 3
+L	20917	670	720	T	6		1	Halk Sağlığı	Halk Sağlığı	Ana Sağlığı Sorunları	Dr. Öğr. Üyesi Aysun ARAS	Amfi 3
+L	20917	780	890	D	5		2	Yabancı Dil-III	Yabancı Dil-III		Rahmi KARADABAĞ	Amfi 3
+L	20917	900	950	T	8		1	Tıbbi Patoloji	Patoloji	Glomeruler hastalıklar II	Doç. Dr. Ebru ŞENER	Amfi 3
+L	20917	960	1010	T	8		1	Tıbbi Patoloji	Patoloji	Glomeruler hastalıklar III	Doç. Dr. Ebru ŞENER	Amfi 3
+L	20920	490	540	T	2		1	Kadın Hastalıkları ve Doğum	Kadın Doğum	(DSBB) Üreme Sağlığı Etik	Doç. Dr. Gamze Nur CİMİLLİ ŞENOCAK	Amfi 3
+L	20920	550	600	T	2		1	Kadın Hastalıkları ve Doğum	Kadın Doğum	Abortuslar	Doç. Dr. Gamze Nur CİMİLLİ ŞENOCAK	Amfi 3
+L	20920	610	660	T	9		1	İç Hastalıkları	İç Hastalıkları	Sıvı ve elektrolit (sodyum, potasyum, kalsiyum, magnezyum, fosfor) denge bozuklukları (T-A-K)	Doç. Dr. Can SEVİNÇ	Amfi 3
+L	20920	670	720	T	9		1	İç Hastalıkları	İç Hastalıkları	Böbreğin kistik hastalıkları (ÖnT)	Doç. Dr. Can SEVİNÇ	Amfi 3
+L	20920	780	890	T	8		2	Tıbbi Patoloji	Patoloji	Böbrek Tümörleri	Doç. Dr. Ebru ŞENER	Amfi 3
+L	20920	900	950	T	6		1	Halk Sağlığı	Halk Sağlığı	Aile planlaması	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Amfi 3
+L	20920	960	1010	T	6		1	Halk Sağlığı	Halk Sağlığı	Tek Sağlık	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Amfi 3
+L	20921	490	600	T	1		2	Tıbbi Biyokimya	Biyokimya	Böbrek hastalıklarında biyokimyasal değişiklikler	Doç. Dr. Esra LALOĞLU	Amfi 3
+L	20921	610	660	T	6		1	Halk Sağlığı	Halk Sağlığı	Gebe izlemi	Dr. Öğr. Üyesi Aysun ARAS	Amfi 3
+L	20921	670	720	T	6		1	Halk Sağlığı	Halk Sağlığı	Ergen Sağlığı	Dr. Öğr. Üyesi Aysun ARAS	Amfi 3
+L	20921	780	830	T	8		1	Tıbbi Patoloji	Patoloji	Prostat hastalıkları	Doç. Dr. Ebru ŞENER	Amfi 3
+L	20921	840	890	T	9		1	İç Hastalıkları	İç Hastalıkları	Kronik Böbrek Hastalığı (T-A-K-İ)	Prof. Dr. Erdem ÇANKAYA	Amfi 3
+L	20921	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20922	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20922	610	720	T	3		2	Fiziksel Tıp ve Rehabilitasyon	Fiziksel Tıp	(DSBB) Beslenme ile fiziksel, zihinsel aktivite ve egzersizler	Dr. Öğr. Üyesi Bilgehan ÖZTOP	Amfi 3
+L	20922	780	830	T	1		1	Tıbbi Biyokimya	Biyokimya	Gonad disfonksiyonlarında laboratuvar	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 3
+L	20922	840	890	T	1		1	Tıbbi Biyokimya	Biyokimya	Adrenal gland bozukluklarında laboratuvar	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 3
+L	20922	900	950	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Androjenler, anabolik ilaçlar antiandrojenik ilaçlar	Doç. Dr. Irmak FERAH OKKAY	Amfi 3
+L	20922	960	1010	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Östrojen ve antiösrojen ilaçlar	Doç. Dr. Irmak FERAH OKKAY	Amfi 3
+L	20923	490	600	P	8	A	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(ürogenital sistem hastalıkları)	Doç. Dr. Ebru ŞENER	Patoloji Lab.
+L	20923	610	720	P	8	B	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(ürogenital sistem hastalıkları)	Doç. Dr. Ebru ŞENER	Patoloji Lab.
+L	20923	780	890	P	8	C	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(ürogenital sistem hastalıkları)	Doç. Dr. Ebru ŞENER	Patoloji Lab.
+L	20923	900	1010	P	8	D	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(ürogenital sistem hastalıkları)	Doç. Dr. Ebru ŞENER	Patoloji Lab.
+L	20924	490	540	T	6		1	Üroloji	Üroloji	Erkek ve Kadın Cinsel Fonksiyon Bozuklukları	Prof. Dr. İsa ÖZBEY	Amfi 3
+L	20924	550	600	T	6		1	Üroloji	Üroloji	Erkek İnfertilitesi	Prof. Dr. İsa ÖZBEY	Amfi 3
+L	20924	610	660	T	8		1	Tıbbi Patoloji	Patoloji	Böbreğin vasküler hastalıkları	Doç. Dr. Ebru ŞENER	Amfi 3
+L	20924	670	720	T	8		1	Tıbbi Patoloji	Patoloji	Böbreğin kistik hastalıkları	Doç. Dr. Ebru ŞENER	Amfi 3
+L	20924	780	890	D	5		2	Yabancı Dil-III	Yabancı Dil-III		Rahmi KARADABAĞ	Amfi 3
+L	20924	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20927	490	600	P	7	B	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Kadında üretral katater takma ve çıkarma becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20927	610	720	P	7	A	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Kadında üretral katater takma ve çıkarma becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20927	780	890	P	7	D	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Kadında üretral katater takma ve çıkarma becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20927	900	1010	P	7	C	2	Tıp Eğitimi	Tıp Eğitimi	(MBL) Kadında üretral katater takma ve çıkarma becerisi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20928	490	720	K	10		4	Tıbbi Profesyonellik ve Etik Sempozyumu–II	Sempozyum	Proje Sunumları ve Değerlendirilmesi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	
+L	20928	780	1010	K	10		4	Tıbbi Profesyonellik ve Etik Sempozyumu–II	Sempozyum	Proje Sunumları ve Değerlendirilmesi	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	
+L	20929	490	600	P	4	C	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Klinik Örneklerin Mikrobiyolojik Değerlendirilmesi)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20929	610	720	P	4	D	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Klinik Örneklerin Mikrobiyolojik Değerlendirilmesi)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20929	780	890	P	4	A	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Klinik Örneklerin Mikrobiyolojik Değerlendirilmesi)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20929	900	1010	P	4	B	2	Tıbbi Mikrobiyoloji	Mikrobiyoloji	Pratik (Klinik Örneklerin Mikrobiyolojik Değerlendirilmesi)	Doç. Dr. Özgür ÇELEBİ	Mikrobiyoloji Lab.
+L	20930	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20930	610	720	T	2		2	Kadın Hastalıkları ve Doğum	Kadın Doğum	Normal doğum	Prof. Dr. Ragıp Atakan AL	Amfi 3
+L	20930	780	830	T	9		1	Radyoloji	Radyoloji	Üriner sistem radyolojisi II	Doç. Dr. Elif GÖZGEÇ	Amfi 3
+L	20930	840	890	T	9		1	Radyoloji	Radyoloji	Üriner sistem radyolojisi III	Doç. Dr. Elif GÖZGEÇ	Amfi 3
+L	20930	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20931	490	1010	H	5		8	Ulusal Egemenlik ve Çocuk Bayramı	Ulusal Egemenlik ve Çocuk Bayramı			
+L	20934	490	720	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20934	780	1010	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20935	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20935	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20936	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20936	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20939	490	1010	H	7		8	Emek ve Dayanışma Günü	Emek ve Dayanışma Günü			
+L	20941	490	540	D	10		1	Koordinatör	Koordinatör	Kurul sınavının tartışılması	Kurul eğiticileri	Amfi 3
+L	20941	550	600	D	10		1	Koordinatör	Koordinatör	Kurul-7 Amaç ve Hedefleri	Kurul eğiticileri	Amfi 3
+L	20941	610	720	T	8		2	Tıbbi Patoloji	Patoloji	Endokrin sisteme giriş- Pitüiter bez (hipofiz) ve pineal cisim hastalıkları	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20941	780	830	T	1		1	Tıbbi Biyokimya	Biyokimya	Çevresel kirlilik ve ağır metal zehirlenmesi	Prof. Dr. Ahmet KIZILTUNÇ	Amfi 3
+L	20941	840	890	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Antidepresan ve antimanik ilaçlar	Dr. Öğr. Üyesi Ayşenur BUDAK SAVAŞ	Amfi 3
+L	20941	900	950	T	4		1	Nöroloji	Nöroloji	Nörolojik muayene	Doç. Dr. Fatma ŞİMŞEK	Amfi 3
+L	20941	960	1010	T	4		1	Nöroloji	Nöroloji	Nörolojik muayane	Doç. Dr. Fatma ŞİMŞEK	Amfi 3
+L	20942	490	540	T	3		1	Ortopedi ve Travmatoloji	Ortopedi	Gelişimsel kalça çıkığı	Prof. Dr. Orhan KARSAN	Amfi 3
+L	20942	550	600	T	3		1	Ortopedi ve Travmatoloji	Ortopedi	Kemiğin aseptik nekrozları, çocuk kırıkları ve epifiz yaralanmaları	Prof. Dr. Orhan KARSAN	Amfi 3
+L	20942	610	660	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Büyüme ve gelişme süreci ve etkili mekanizmalar	Prof. Dr. Hakan DÖNERAY	Amfi 3
+L	20942	670	720	T	8		1	Tıbbi Patoloji	Patoloji	Tiroid bezinin tümör dışı hastalıkları	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20942	780	890	T	1		2	Tıbbi Biyokimya	Biyokimya	Su ve elektrolit dengesi bozukluklatında laboratuvar	Doç. Dr. Esra LALOĞLU	Amfi 3
+L	20942	900	950	T	9		1	İç Hastalıkları	İç Hastalıkları	Palyatif bakım ve hospis tanımı	Prof. Dr. Pınar TOSUN TAŞAR	Amfi 3
+L	20942	960	1010	T	9		1	İç Hastalıkları	İç Hastalıkları	Yaş ayrımcılığı	Prof. Dr. Pınar TOSUN TAŞAR	Amfi 3
+L	20943	490	600	T	5		2	Tıbbi Farmakoloji	Farmakoloji	İnsülin ve oral antidiyabetik ilaçlar	Prof. Dr. Zekai HALICI	Amfi 3
+L	20943	610	720	T	4		2	Nöroloji	Nöroloji	Başağrıları	Doç. Dr. Nuray BİLGE	Amfi 3
+L	20943	780	830	T	3		1	Ortopedi ve Travmatoloji	Ortopedi	Kemik tümörleri	Dr. Öğr. Üyesi Eyüp ŞENOCAK	Amfi 3
+L	20943	840	950	T	8		2	Tıbbi Patoloji	Patoloji	Adrenal Bez Hastalıkları	Prof. Dr. Sare ŞİPAL	Amfi 3
+L	20943	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20944	490	540	T	3		1	Ortopedi ve Travmatoloji	Ortopedi	Vertebra yaralanmaları	Doç. Dr. Sinan YILAR	Amfi 3
+L	20944	550	600	T	9		1	İç Hastalıkları	İç Hastalıkları	Yaşlılardaki kronik hastalıklar ve tedavisi	Dr. Öğr. Üyesi Büşra AKPINAR	Amfi 3
+L	20944	610	660	T	3		1	Fiziksel Tıp ve Rehabilitasyon	Fiziksel Tıp	Artritli Hastaya Yaklaşıma	Prof. Dr. Akın ERDAL	Amfi 3
+L	20944	670	720	T	8		1	Tıbbi Patoloji	Patoloji	Adrenal Bez Hastalıkları	Prof. Dr. Sare ŞİPAL	Amfi 3
+L	20944	780	830	T	8		1	Tıbbi Patoloji	Patoloji	Sinir sistemi hücrelerine giriş	Doç. Dr. Remzi ARSLAN	Amfi 3
+L	20944	840	890	T	8		1	Tıbbi Patoloji	Patoloji	SSS Patolojilerine Giriş	Doç. Dr. Remzi ARSLAN	Amfi 3
+L	20944	900	950	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Myorelaksan ilaçlar	Dr. Öğr. Üyesi Ayşenur BUDAK SAVAŞ	Amfi 3
+L	20944	960	1010	T	5		1	Tıbbi Farmakoloji	Farmakoloji	SSS ilaçlarına giriş	Dr. Öğr. Üyesi Ayşenur BUDAK SAVAŞ	Amfi 3
+L	20945	490	600	T	8		2	Tıbbi Patoloji	Patoloji	Tiroid ve Paratiroid Bezi Tümörleri	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20945	610	660	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Cinsel gelişim bozuklukları	Prof. Dr. Zerrin ORBAK	Amfi 3
+L	20945	670	720	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Guatrlı hastaya yaklaşım	Prof. Dr. Zerrin ORBAK	Amfi 3
+L	20945	780	890	D	5		2	Yabancı Dil-III	Yabancı Dil-III		Rahmi KARADABAĞ	Amfi 3
+L	20945	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20948	490	600	T	4		2	Nöroloji	Nöroloji	Epilepsi	Doç. Dr. Fatma ŞİMŞEK	Amfi 3
+L	20948	610	720	T	8		2	Tıbbi Patoloji	Patoloji	Endokrin pankreas hastalıkları-MEN sendromları	Doç. Dr. Sevilay ÖZMEN	Amfi 3
+L	20948	780	830	T	9		1	İç Hastalıkları	İç Hastalıkları	Guatr ve Tiroiditler (TT-K-İ)	Prof. Dr. Güngör AKÇAY	Amfi 3
+L	20948	840	890	T	9		1	İç Hastalıkları	İç Hastalıkları	Hipoglisemi (ÖnT)	Prof. Dr. Güngör AKÇAY	Amfi 3
+L	20948	900	950	T	4		1	Enfeksiyon Hastalıkları	Enfeksiyon	SSS enfeksiyonları	Prof. Dr. Ayşe ALBAYRAK	Amfi 3
+L	20948	960	1010	T	3		1	Fiziksel Tıp ve Rehabilitasyon	Fiziksel Tıp	Üst Ekstremite Hastalıkları ve Semptomları	Prof. Dr. Hülya UZKESER	Amfi 3
+L	20949	490	540	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Analjezik antipiretik ilaçlar	Prof. Dr. Abdulmecit ALBAYRAK	Amfi 3
+L	20949	550	600	T	9		1	İç Hastalıkları	İç Hastalıkları	Osteoporoz (ÖnT-K)	Prof. Dr. Güngör AKÇAY	Amfi 3
+L	20949	610	720	T	8		2	Tıbbi Patoloji	Patoloji	Sinir sistemi enfeksiyonları ve travma	Doç. Dr. Remzi ARSLAN	Amfi 3
+L	20949	780	830	T	9		1	Radyoloji	Radyoloji	Kemik T.M radyolojisi I	Prof. Dr. Suat EREN	Amfi 3
+L	20949	840	890	T	9		1	Radyoloji	Radyoloji	Kemik T.M radyolojisi II	Prof. Dr. Suat EREN	Amfi 3
+L	20949	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20950	490	600	T	4		2	Nöroloji	Nöroloji	İnme	Dr. Öğr. Üyesi Alper EREN	Amfi 3
+L	20950	610	720	T	8		2	Tıbbi Patoloji	Patoloji	SSS tümörleri	Doç. Dr. Remzi ARSLAN	Amfi 3
+L	20950	780	830	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Tiroid fonksiyon testleri ve hipotiroidi	Prof. Dr. Zerrin ORBAK	Amfi 3
+L	20950	840	890	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Çocuklarda hipokalsemi, hipoglisemi	Prof. Dr. Zerrin ORBAK	Amfi 3
+L	20950	900	1010	T	2		2	Tıbbi Genetik	Genetik	Tek gen hastalıkları	Prof. Dr. Abdulgani TATAR	Amfi 3
+L	20951	490	540	T	9		1	Radyoloji	Radyoloji	Kemikte vitamin eksikliği ve hormonal bozukluk ve kan hastalıklarına bağlı kemik patolojilerinin radyolojisi	Dr. Öğr. Üyesi Berrin DEMİR	Amfi 3
+L	20951	550	600	T	9		1	İç Hastalıkları	İç Hastalıkları	Hipofiz bozuklukları (ÖnT)	Prof. Dr. İlyas ÇAPOĞLU	Amfi 3
+L	20951	610	660	T	9		1	İç Hastalıkları	İç Hastalıkları	Diyabetes Mellitus (ÖnT)	Prof. Dr. İlyas ÇAPOĞLU	Amfi 3
+L	20951	670	720	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Tiroid hormonları ve antitiroid ilaçlar	Prof. Dr. Zekai HALICI	Amfi 3
+L	20951	780	890	T	8		2	Tıbbi Patoloji	Patoloji	Demiyelinizasyon ve dejeneratif hastalıklar	Doç. Dr. Remzi ARSLAN	Amfi 3
+L	20951	900	950	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Antiparkinson ilaçlar	Doç. Dr. Irmak FERAH OKKAY	Amfi 3
+L	20951	960	1010	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Antiepileptik ilaçlar	Doç. Dr. Irmak FERAH OKKAY	Amfi 3
+L	20952	490	600	P	8	D	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(endokrin sistem hastalıkları)	Doç. Dr. Sevilay ÖZMEN	Patoloji Lab.
+L	20952	610	720	P	8	C	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(endokrin sistem hastalıkları)	Doç. Dr. Sevilay ÖZMEN	Patoloji Lab.
+L	20952	780	890	P	8	B	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(endokrin sistem hastalıkları)	Doç. Dr. Sevilay ÖZMEN	Patoloji Lab.
+L	20952	900	1010	P	8	A	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(endokrin sistem hastalıkları)	Doç. Dr. Sevilay ÖZMEN	Patoloji Lab.
+L	20953	780	1010	H	5		4	Kurban Bayramı (Arefe)	Kurban Bayramı (Arefe)			
+L	20954	490	1010	H	5		8	Kurban Bayramı	Kurban Bayramı			
+L	20955	490	1010	H	5		8	Kurban Bayramı	Kurban Bayramı			
+L	20956	490	1010	H	5		8	Kurban Bayramı	Kurban Bayramı			
+L	20957	490	1010	H	5		8	Kurban Bayramı	Kurban Bayramı			
+L	20958	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20958	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20959	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20959	780	890	D	5		2	Yabancı Dil-III	Yabancı Dil-III		Rahmi KARADABAĞ	Amfi 3
+L	20959	900	1010	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20962	490	540	T	4		1	Nöroloji	Nöroloji	Myastania Gravis	Doç. Dr. Recep YEVGİ	Amfi 3
+L	20962	550	600	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Hipnosedatif ilaçlar	Prof. Dr. Erol AKPINAR	Amfi 3
+L	20962	610	660	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Asit baz denge bozukluklarında kullanılan ilaçlar	Prof. Dr. Erol AKPINAR	Amfi 3
+L	20962	670	720	T	3		1	Fiziksel Tıp ve Rehabilitasyon	Fiziksel Tıp	Ailesel Akdeniz Ateşi	Prof. Dr. Meltem ALKAN MELİKOĞLU	Amfi 3
+L	20962	780	830	T	9		1	Nükleer Tıp	Nükleer Tıp	Kemik ve eklem hastalıklarında Nükleer Tıp Uygulamaları	Prof. Dr. Ali ŞAHİN	Amfi 3
+L	20962	840	890	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Çocuklarda kemik sağlığı	Prof. Dr. Zerrin ORBAK	Amfi 3
+L	20962	900	1010	T	8		2	Tıbbi Patoloji	Patoloji	Periferik sinir sistemi lezyonları	Doç. Dr. Remzi ARSLAN	Amfi 3
+L	20963	490	540	T	9		1	Radyoloji	Radyoloji	Kemik T.M radyolojisi III	Prof. Dr. Suat EREN	Amfi 3
+L	20963	550	600	T	9		1	Radyoloji	Radyoloji	Kalça displazisi, gelişimsel	Prof. Dr. Suat EREN	Amfi 3
+L	20963	610	660	T	3		1	Ortopedi ve Travmatoloji	Ortopedi	Osteomiyelit ve septik artritler	Prof. Dr. Ömer Selim YILDIRIM	Amfi 3
+L	20963	670	720	T	3		1	Ortopedi ve Travmatoloji	Ortopedi	Çıkıklar ve ligament yaralanmaları	Prof. Dr. Ömer Selim YILDIRIM	Amfi 3
+L	20963	780	890	D	5		2	Yabancı Dil-III	Yabancı Dil-III		Rahmi KARADABAĞ	Amfi 3
+L	20963	900	950	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Hipofiz ve hipotalamus hormonları	Doç. Dr. Irmak FERAH OKKAY	Amfi 3
+L	20963	960	1010	T	5		1	Tıbbi Farmakoloji	Farmakoloji	ACTH, glukokortikoidler ve mineralokortikoidler	Doç. Dr. Irmak FERAH OKKAY	Amfi 3
+L	20964	490	600	T	4		2	Nöroloji	Nöroloji	Denge ve Hareket bozuklukları	Dr. Öğr. Üyesi Yunus Emre AKTAŞ	Amfi 3
+L	20964	610	660	T	9		1	Nükleer Tıp	Nükleer Tıp	Nükleer Endokrinoloji	Prof. Dr. Ali ŞAHİN	Amfi 3
+L	20964	670	720	T	3		1	Fiziksel Tıp ve Rehabilitasyon	Fiziksel Tıp	Alt Ekstremite Hastalıkları ve Semptomları	Dr. Öğr. Üyesi Bilgehan ÖZTOP	Amfi 3
+L	20964	780	830	T	9		1	İç Hastalıkları	İç Hastalıkları	Geriatrik hastanın özellikleri ve geriatrik sendromlar	Prof. Dr. Pınar TOSUN TAŞAR	Amfi 3
+L	20964	840	890	T	9		1	İç Hastalıkları	İç Hastalıkları	Yaşlılıkta Fizyolojik Değişimler	Prof. Dr. Pınar TOSUN TAŞAR	Amfi 3
+L	20964	900	950	T	3		1	Ortopedi ve Travmatoloji	Ortopedi	Ortopedik terminoloji, travmalı hastaya yaklaşım ve şok	Prof. Dr. Ali AYDIN	Amfi 3
+L	20964	960	1010	T	10		1	Radyasyon Onkolojisi	Radyasyon Onkolojisi	SSS tümörlerinde radyoterapi	Dr. Öğr. Üyesi Burak ERDEMCİ	Amfi 3
+L	20965	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20965	550	600	T	5		1	Tıbbi Farmakoloji	Farmakoloji	SSS stimülanları	Dr. Öğr. Üyesi Ayşenur BUDAK SAVAŞ	Amfi 3
+L	20965	610	720	T	8		2	Tıbbi Patoloji	Patoloji	İskelet Kası Hastalıkları	Doç. Dr. Remzi ARSLAN	Amfi 3
+L	20965	780	830	T	9		1	İç Hastalıkları	İç Hastalıkları	Adrenokortikal yetmezlik (T-A)	Prof. Dr. İlyas ÇAPOĞLU	Amfi 3
+L	20965	840	890	T	9		1	İç Hastalıkları	İç Hastalıkları	Cushing hastalığı (ÖnT)	Prof. Dr. İlyas ÇAPOĞLU	Amfi 3
+L	20965	900	950	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Nöroleptikler	Prof. Dr. Ahmet HACIMÜFTÜOĞLU	Amfi 3
+L	20965	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20966	490	540	T	10		1	Genel Cerrahi	Genel Cerrahi	Tiroid için anamnez ve muayene tanı yolları	Prof. Dr. Müfide Nuran AKÇAY	Amfi 3
+L	20966	550	600	T	10		1	Genel Cerrahi	Genel Cerrahi	Tiroidin cerrahi hastalıkları	Prof. Dr. Müfide Nuran AKÇAY	Amfi 3
+L	20966	610	660	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Narkotik analjezikler	Prof. Dr. Abdulmecit ALBAYRAK	Amfi 3
+L	20966	670	720	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Reçete yazma kuralları	Dr. Öğr. Üyesi Ayşenur BUDAK SAVAŞ	Amfi 3
+L	20966	780	890	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20966	960	1010	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20969	490	540	F	11		1	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20969	550	600	T	3		1	Ortopedi ve Travmatoloji	Ortopedi	Metabolik kemik hastalıkları	Prof. Dr. Ali AYDIN	Amfi 3
+L	20969	610	660	T	3		1	Fiziksel Tıp ve Rehabilitasyon	Fiziksel Tıp	Romatizmal Hastalıklarda Laboratuvar	Doç. Dr. Fatih BAYGUTALP	Amfi 3
+L	20969	670	720	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Yenidoğan ve nörolojik muayene	Prof. Dr. Kadir Şerafettin TEKGÜNDÜZ	Amfi 3
+L	20969	780	890	T	8		2	Tıbbi Patoloji	Patoloji	Kemik Hastalıkları-Tümörleri	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20969	900	1010	T	2		2	Tıbbi Genetik	Genetik	Tek gen hastalıkları II	Prof. Dr. Abdulgani TATAR	Amfi 3
+L	20970	490	540	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Genel anestezikler	Dr. Öğr. Üyesi Selçuk ŞENYAYLA	Amfi 3
+L	20970	550	600	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Lokal anestezikler	Dr. Öğr. Üyesi Selçuk ŞENYAYLA	Amfi 3
+L	20970	610	660	T	8		1	Tıbbi Patoloji	Patoloji	Kemik Hastalıkları-Tümörleri	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20970	670	720	T	8		1	Tıbbi Patoloji	Patoloji	Eklem hastalıkları	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20970	780	830	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Nöropsikomotor gelişim	Prof. Dr. Hüseyin TAN	Amfi 3
+L	20970	840	890	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Kas Hastalıkları	Prof. Dr. Hüseyin TAN	Amfi 3
+L	20970	900	950	T	1		1	Tıbbi Biyokimya	Biyokimya	Diabetes mellitus ve enerji metabolizması	Doç. Dr. Esra LALOĞLU	Amfi 3
+L	20970	960	1010	T	10		1	Radyasyon Onkolojisi	Radyasyon Onkolojisi	Kemik ve Yumuşak doku kanserlerinde radyoterapi	Doç. Dr. Hilal KIZILTUNÇ ÖZMEN	Amfi 3
+L	20971	490	540	T	1		1	Tıbbi Biyokimya	Biyokimya	Diabetes mellitus ve enerji metabolizması	Doç. Dr. Esra LALOĞLU	Amfi 3
+L	20971	550	600	T	1		1	Tıbbi Biyokimya	Biyokimya	Hipotalamus/hipofiz bozukluklarında laboratuvar	Doç. Dr. Esra LALOĞLU	Amfi 3
+L	20971	610	660	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Hipotonik infant	Prof. Dr. Hüseyin TAN	Amfi 3
+L	20971	670	720	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Mental motor retardasyona yaklaşım	Prof. Dr. Hüseyin TAN	Amfi 3
+L	20971	780	830	T	8		1	Tıbbi Patoloji	Patoloji	Eklem hastalıkları	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20971	840	890	T	8		1	Tıbbi Patoloji	Patoloji	Yumuşak Doku Tümörleri	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20971	900	950	T	5		1	Tıbbi Farmakoloji	Farmakoloji	İlaç süistimali, ilaç bağımlılığı ve Etil Alkolün Farmakolojisi	Dr. Öğr. Üyesi Selçuk ŞENYAYLA	Amfi 3
+L	20971	960	1010	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Akılcı ilaç kullanımı	Dr. Öğr Üyesi Selçuk ŞENYAYLA	Amfi 3
+L	20972	490	540	T	4		1	Nöroloji	Nöroloji	Demans	Dr. Öğr. Üyesi Yunus Emre AKTAŞ	Amfi 3
+L	20972	550	600	T	1		1	Çocuk Sağlığı ve Hastalıkları	Pediatri	Artrit artralji	Doç. Dr. Ayşe ÖZDEN	Amfi 3
+L	20972	610	720	T	8		2	Tıbbi Patoloji	Patoloji	Yumuşak Doku Tümörleri	Doç. Dr. Onur CEYLAN	Amfi 3
+L	20972	780	830	T	3		1	Ortopedi ve Travmatoloji	Ortopedi	Kırıklar	Prof. Dr. Naci EZİRMİK	Amfi 3
+L	20972	840	890	T	3		1	Ortopedi ve Travmatoloji	Ortopedi	Osteoartrit	Prof. Dr. Naci EZİRMİK	Amfi 3
+L	20972	900	950	T	1		1	Tıbbi Biyokimya	Biyokimya	Tiroid metabolizması bozukluklarında laboratuvar	Prof. Dr. Nurinnisa ÖZTÜRK	Amfi 3
+L	20972	960	1010	T	9		1	Nükleer Tıp	Nükleer Tıp	Nöropsikiyatride Nükleer Tıp Uygulamaları	Prof. Dr. Ali ŞAHİN	Amfi 3
+L	20973	490	600	P	8	B	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(kemik ve santral sistem hastalıkları)	Doç. Dr. Remzi ARSLAN	Patoloji Lab.
+L	20973	610	720	P	8	A	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(kemik ve santral sistem hastalıkları)	Doç. Dr. Remzi ARSLAN	Patoloji Lab.
+L	20973	780	890	P	8	D	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(kemik ve santral sistem hastalıkları)	Doç. Dr. Remzi ARSLAN	Patoloji Lab.
+L	20973	900	1010	P	8	C	2	Tıbbi Patoloji	Patoloji	Tıbbi Patoloji Pratik(kemik ve santral sistem hastalıkları)	Doç. Dr. Remzi ARSLAN	Patoloji Lab.
+L	20976	490	720	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20976	780	1010	D	7		4	Tıp Eğitimi	Tıp Eğitimi	İyi Hekimlik Uygulamaları Beceri Geliştirme Saati	Doç. Dr. Esra ÇINAR TANRIVERDİ, Dr. Öğr. Üyesi Özlem Dilara ERGÜNEY	Klinik Beceri Lab 1
+L	20977	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20977	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20978	490	720	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
+L	20978	780	1010	F	11		4	Bağımsız Çalışma Saati	Bağımsız çalışma	Bağımsız Çalışma Saati/Akran Eğitimi	Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 3
