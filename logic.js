@@ -16,7 +16,10 @@ export const relDay = (d, t) => d === t ? 'Bugün' : d === t + 1 ? 'Yarın' : fW
 export const daysLeft = (d, t) => d - t > 1 ? `${d - t} gün` : relDay(d, t);
 export const isLesson = i => i.kind !== 'F' && i.kind !== 'H';
 export const label = i => ({ P: 'Pratik', A: 'Saha', K: 'Kongre' })[i.kind] || '';
-export const time = i => `${hm(i.start)}–${hm(i.end)}`;
+/** alt: iki kaynak farklı başlangıç veriyorsa "13:00 ve 13:30"; start erken olan, end geç olandır. */
+export const time = i => i.alt ? i.alt.replace(' ve ', ' veya ') : `${hm(i.start)}–${hm(i.end)}`;
+export const UNSURE = 'Saati kesin değil, fakülteden doğrula';
+const PRACTICAL = 'Gün boyu sürer. Kendi grubunun saatini fakülteden öğren.';
 const inGroup = (g, s) => !s || !g || g.split('-').some(t => t.startsWith(s) || s.startsWith(t));
 
 export function examTitle(kurul, name) {
@@ -30,7 +33,7 @@ export function parse(text, cls, group = '') {
   for (const line of text.split('\n')) {
     const p = line.split('\t');
     if (p[0] === 'L') { if (inGroup(p[6], group)) all.push({ day: +p[1], start: +p[2], end: +p[3], kind: p[4], color: +p[5], group: p[6], count: +p[7], dept: p[8], short: p[9], topic: p[10], teacher: p[11], place: p[12], sev: 0, note: '' }); }
-    else if (p[0] === 'X') exams.push({ day: +p[1], start: +p[2], end: +p[3], kind: 'X', color: 12, group: '', count: 1, dept: examTitle(p[4], p[5]), short: p[4] ? `Sınav ${p[5].toLocaleLowerCase('tr')}` : 'Sınav', topic: '', teacher: '', place: p[6], sev: +p[7], note: p[8] });
+    else if (p[0] === 'X') exams.push({ day: +p[1], start: +p[2], end: +p[3], kind: 'X', color: 12, group: '', count: 1, dept: examTitle(p[4], p[5]), short: p[4] ? `Sınav ${p[5].toLocaleLowerCase('tr')}` : 'Sınav', topic: p[5] === 'Pratik' ? PRACTICAL : '', teacher: '', place: p[6], sev: +p[7], note: p[8], alt: p[9] || '' });
     else if (p[0] === 'K') kurullar.push({ no: +p[1], start: +p[2], end: +p[3], name: p[4] });
     else if (p[0] === 'W') weeks.set(+p[1], +p[2]);
   }
