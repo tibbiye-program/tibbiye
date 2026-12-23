@@ -43,27 +43,27 @@ W	20955	35
 W	20962	36
 W	20969	37
 W	20976	37
-X	20740	490	1010	1	Pratik	Laboratuvarlar	0	
-X	20741	810	1010	1	Teorik	Amfi 1-2	1	Ders programında saat 13:00–16:50 yazıyor.
-X	20775	490	1010	2	Pratik	Laboratuvarlar	0	
-X	20776	810	1010	2	Teorik	Amfi 1-2	1	Ders programında saat 13:00–15:50 yazıyor.
-X	20791	840	890		Yabancı Dil - II (I. Vize Sınavı)	Online-DBS	2	Sınav Takvimi sayfasında 28.05.2027 yazıyor. Ders programındaki tarih kullanıldı. Ders programında yer Amfi 1-2 yazıyor.
-X	20803	490	1010	3	Pratik	Laboratuvarlar	0	
-X	20804	810	1010	3	Teorik	Amfi 1-2	1	Ders programında saat 13:00–15:50 yazıyor.
-X	20831	490	1010	4	Pratik	Laboratuvarlar	0	
-X	20832	810	1010	4	Teorik	Amfi 1-2	1	Ders programında saat 13:00–15:50 yazıyor.
-X	20875	840	890		Yabancı Dil - II (II. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 2-3 yazıyor.
-X	20894	490	1010	5	Pratik	Laboratuvarlar	0	
-X	20895	810	1010	5	Teorik	Amfi 1-2-3	1	Ders programında saat 13:00–16:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.
-X	20936	490	1010	6	Pratik	Laboratuvarlar	0	
-X	20937	570	720	6	Teorik	Amfi 1-2	2	Ders programında saat 13:00–15:50 yazıyor. Fakülteden teyit et.
-X	20966	840	890		Yabancı Dil - II (Yıl Sonu Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
-X	20978	490	1010	7	Pratik	Laboratuvarlar	0	
-X	20979	810	1010	7	Teorik	Amfi 1-2	1	Ders programında saat 13:00–15:50 yazıyor.
-X	20998	490	1010	YS	Pratik	Laboratuvarlar	0	
-X	20999	810	1010	YS	Teorik	Amfi 1-2	1	Ders programında saat 13:00–16:50 yazıyor.
-X	21019	490	1010	BS	Pratik	Laboratuvarlar	0	
-X	21020	810	1010	BS	Teorik	Amfi 1-2	1	Ders programında yer Amfi 1 yazıyor.
+X	20740	490	1010	1	Pratik	Laboratuvarlar	0		
+X	20741	780	1010	1	Teorik	Amfi 1-2	2	Sınav takviminde 13:30–16:50, ders programında 13:00–16:50 yazıyor.	13:00 ve 13:30
+X	20775	490	1010	2	Pratik	Laboratuvarlar	0		
+X	20776	780	1010	2	Teorik	Amfi 1-2	2	Sınav takviminde 13:30–16:50, ders programında 13:00–15:50 yazıyor.	13:00 ve 13:30
+X	20791	840	890		Yabancı Dil - II (I. Vize Sınavı)	Online-DBS	2	Sınav Takvimi sayfasında 28.05.2027 yazıyor. Ders programındaki tarih kullanıldı. Ders programında yer Amfi 1-2 yazıyor.	
+X	20803	490	1010	3	Pratik	Laboratuvarlar	0		
+X	20804	780	1010	3	Teorik	Amfi 1-2	2	Sınav takviminde 13:30–16:50, ders programında 13:00–15:50 yazıyor.	13:00 ve 13:30
+X	20831	490	1010	4	Pratik	Laboratuvarlar	0		
+X	20832	780	1010	4	Teorik	Amfi 1-2	2	Sınav takviminde 13:30–16:50, ders programında 13:00–15:50 yazıyor.	13:00 ve 13:30
+X	20875	840	890		Yabancı Dil - II (II. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 2-3 yazıyor.	
+X	20894	490	1010	5	Pratik	Laboratuvarlar	0		
+X	20895	780	1010	5	Teorik	Amfi 1-2-3	2	Sınav takviminde 13:30–16:50, ders programında 13:00–16:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.	13:00 ve 13:30
+X	20936	490	1010	6	Pratik	Laboratuvarlar	0		
+X	20937	570	950	6	Teorik	Amfi 1-2	2	Sınav takviminde 09:30–12:00, ders programında 13:00–15:50 yazıyor.	09:30 ve 13:00
+X	20966	840	890		Yabancı Dil - II (Yıl Sonu Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.	
+X	20978	490	1010	7	Pratik	Laboratuvarlar	0		
+X	20979	780	1010	7	Teorik	Amfi 1-2	2	Sınav takviminde 13:30–16:50, ders programında 13:00–15:50 yazıyor.	13:00 ve 13:30
+X	20998	490	1010	YS	Pratik	Laboratuvarlar	0		
+X	20999	780	1010	YS	Teorik	Amfi 1-2	2	Sınav takviminde 13:30–16:50, ders programında 13:00–16:50 yazıyor.	13:00 ve 13:30
+X	21019	490	1010	BS	Pratik	Laboratuvarlar	0		
+X	21020	810	1010	BS	Teorik	Amfi 1-2	1	Ders programında bitiş saati 15:50 yazıyor. Ders programında yer Amfi 1 yazıyor.	
 L	20717	490	600	F	11		2	Bağımsız Çalışma Saati	Bağımsız çalışma		Tıp Eğitimi AD Öğretim Üyeleri ve Akran Eğiticileri	Amfi 2
 L	20717	610	660	T	7		1	Aile Hekimliği	Aile Hekimliği	Hasta uyumu	Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL	Amfi 2
 L	20717	670	720	T	7		1	Aile Hekimliği	Aile Hekimliği	Motivasyonel görüşme ve davranış değişikliği	Dr. Öğr. Üyesi İdeal Beraa YILMAZ KARTAL	Amfi 2

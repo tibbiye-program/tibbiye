@@ -43,27 +43,27 @@ W	20955	35
 W	20962	36
 W	20969	37
 W	20976	37
-X	20748	490	1010	1	Pratik	Laboratuvarlar	0	
-X	20749	810	1010	1	Teorik	Amfi 1-2-3	1	Ders programında saat 13:00–16:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.
-X	20776	490	1010	2	Pratik	Laboratuvarlar	0	
-X	20777	810	1010	2	Teorik	Amfi 1-2-3	1	Ders programında saat 13:00–15:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.
-X	20791	900	950		Yabancı Dil - III (I. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
-X	20804	490	1010	3	Pratik	Laboratuvarlar	0	
-X	20805	810	1010	3	Teorik	Amfi 1-2-3	1	Ders programında saat 13:00–15:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.
-X	20832	490	1010	4	Pratik	Laboratuvarlar	0	
-X	20833	810	1010	4	Teorik	Amfi 1-2-3	1	Ders programında saat 13:00–15:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.
-X	20875	900	950		Yabancı Dil - III (II. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 2-3 yazıyor.
-X	20895	490	1010	5	Pratik	Laboratuvarlar	0	
-X	20896	810	1010	5	Teorik	Amfi 1-2-3	1	Ders programında saat 13:00–15:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.
-X	20937	490	1010	6	Pratik	Laboratuvarlar	0	
-X	20938	810	1010	6	Teorik	Amfi 1-2-3	1	Ders programında saat 13:00–16:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.
-X	20966	900	950		Yabancı Dil - III (Yıl Sonu Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-3 yazıyor.
-X	20979	490	1010	7	Pratik	Laboratuvarlar	0	
-X	20980	810	1010	7	Teorik	Amfi 1-2-3	1	Ders programında saat 13:00–15:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.
-X	21000	490	1010	YS	Pratik	Laboratuvarlar	0	
-X	21001	810	1010	YS	Teorik	Amfi 1-2-3	1	Ders programında saat 13:00–16:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.
-X	21021	490	1010	BS	Pratik	Laboratuvarlar	0	
-X	21022	810	1010	BS	Teorik	Amfi 1-2-3	2	Ders programında saat 09:10–12:00 yazıyor. Fakülteden teyit et. Ders programında yer Amfi 1 yazıyor.
+X	20748	490	1010	1	Pratik	Laboratuvarlar	0		
+X	20749	780	1010	1	Teorik	Amfi 1-2-3	2	Sınav takviminde 13:30–16:50, ders programında 13:00–16:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.	13:00 ve 13:30
+X	20776	490	1010	2	Pratik	Laboratuvarlar	0		
+X	20777	780	1010	2	Teorik	Amfi 1-2-3	2	Sınav takviminde 13:30–16:50, ders programında 13:00–15:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.	13:00 ve 13:30
+X	20791	900	950		Yabancı Dil - III (I. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.	
+X	20804	490	1010	3	Pratik	Laboratuvarlar	0		
+X	20805	780	1010	3	Teorik	Amfi 1-2-3	2	Sınav takviminde 13:30–16:50, ders programında 13:00–15:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.	13:00 ve 13:30
+X	20832	490	1010	4	Pratik	Laboratuvarlar	0		
+X	20833	780	1010	4	Teorik	Amfi 1-2-3	2	Sınav takviminde 13:30–16:50, ders programında 13:00–15:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.	13:00 ve 13:30
+X	20875	900	950		Yabancı Dil - III (II. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 2-3 yazıyor.	
+X	20895	490	1010	5	Pratik	Laboratuvarlar	0		
+X	20896	780	1010	5	Teorik	Amfi 1-2-3	2	Sınav takviminde 13:30–16:50, ders programında 13:00–15:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.	13:00 ve 13:30
+X	20937	490	1010	6	Pratik	Laboratuvarlar	0		
+X	20938	780	1010	6	Teorik	Amfi 1-2-3	2	Sınav takviminde 13:30–16:50, ders programında 13:00–16:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.	13:00 ve 13:30
+X	20966	900	950		Yabancı Dil - III (Yıl Sonu Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-3 yazıyor.	
+X	20979	490	1010	7	Pratik	Laboratuvarlar	0		
+X	20980	780	1010	7	Teorik	Amfi 1-2-3	2	Sınav takviminde 13:30–16:50, ders programında 13:00–15:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.	13:00 ve 13:30
+X	21000	490	1010	YS	Pratik	Laboratuvarlar	0		
+X	21001	780	1010	YS	Teorik	Amfi 1-2-3	2	Sınav takviminde 13:30–16:50, ders programında 13:00–16:50 yazıyor. Ders programında yer Amfi 1-2 yazıyor.	13:00 ve 13:30
+X	21021	490	1010	BS	Pratik	Laboratuvarlar	0		
+X	21022	550	1010	BS	Teorik	Amfi 1-2-3	2	Sınav takviminde 13:30–16:50, ders programında 09:10–12:00 yazıyor. Ders programında yer Amfi 1 yazıyor.	09:10 ve 13:30
 L	20717	490	600	T	8		2	Tıbbi Patoloji	Patoloji	immun sistem hastalıkları- otoummin hastalıklar	Doç. Dr. Onur CEYLAN	Amfi 3
 L	20717	610	660	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Kemoterapiye giriş	Prof. Dr. Erol AKPINAR	Amfi 3
 L	20717	670	720	T	5		1	Tıbbi Farmakoloji	Farmakoloji	Beta laktam antibiyotikler I (penisilinler)	Prof. Dr. Erol AKPINAR	Amfi 3

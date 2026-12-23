@@ -43,30 +43,30 @@ W	20955	35
 W	20962	36
 W	20969	37
 W	20976	37
-X	20748	490	1010	1	Pratik	Laboratories	0	
-X	20749	570	720	1	Teorik	Amfi 3	0	
-X	20776	490	1010	2	Pratik	Laboratories	0	
-X	20777	570	720	2	Teorik	Amfi 3	0	
-X	20791	610	660		Atatürk's Principles and History of Turkish Revolution I (Midterm exam-I)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
-X	20791	670	720		Turkish Language (Midterm exam-I)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
-X	20804	490	1010	3	Pratik	Laboratories	0	
-X	20805	570	720	3	Teorik	Amfi 3	0	
-X	20832	490	1010	4	Pratik	Laboratories	0	
-X	20833	570	720	4	Teorik	Amfi 3	0	
-X	20875	610	660		Atatürk's Principles and History of Turkish Revolution I (Midterm exam-II)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
-X	20875	670	720		Turkish Language (Midterm exam-II)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
-X	20895	490	1010	5	Pratik	Laboratories	0	
-X	20896	570	720	5	Teorik	Amfi 3	1	Ders programında saat 09:10–12:00 yazıyor.
-X	20937	490	1010	6	Pratik	Laboratories	0	
-X	20938	810	1010	6	Teorik	Amfi 3	2	Ders programında saat 09:10–12:00 yazıyor. Fakülteden teyit et.
-X	20966	610	660		Atatürk's Principles and History of Turkish Revolution I (Final exam)	Online-DBS	2	Sınav Takvimi sayfasında 15.05.2026 yazıyor. Ders programındaki tarih kullanıldı. Ders programında yer Amfi 1-2 yazıyor.
-X	20966	670	720		Turkish Language (Final exam)	Online-DBS	2	Sınav Takvimi sayfasında 15.05.2026 yazıyor. Ders programındaki tarih kullanıldı. Ders programında yer Amfi 1-2 yazıyor.
-X	20979	490	1010	7	Pratik	Laboratories	0	
-X	20980	570	720	7	Teorik	Amfi 3	1	Ders programında saat 09:10–12:00 yazıyor.
-X	20999	490	1010	YS	Pratik	Laboratories	0	
-X	21000	570	720	YS	Teorik	Amfi 3	0	
-X	21020	490	1010	BS	Pratik	Laboratories	0	
-X	21021	570	720	BS	Teorik	Amfi 3	1	Ders programında yer Amfi 1 yazıyor.
+X	20748	490	1010	1	Pratik	Laboratories	0		
+X	20749	570	720	1	Teorik	Amfi 3	0		
+X	20776	490	1010	2	Pratik	Laboratories	0		
+X	20777	570	720	2	Teorik	Amfi 3	0		
+X	20791	610	660		Atatürk's Principles and History of Turkish Revolution I (Midterm exam-I)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.	
+X	20791	670	720		Turkish Language (Midterm exam-I)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.	
+X	20804	490	1010	3	Pratik	Laboratories	0		
+X	20805	570	720	3	Teorik	Amfi 3	0		
+X	20832	490	1010	4	Pratik	Laboratories	0		
+X	20833	570	720	4	Teorik	Amfi 3	0		
+X	20875	610	660		Atatürk's Principles and History of Turkish Revolution I (Midterm exam-II)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.	
+X	20875	670	720		Turkish Language (Midterm exam-II)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.	
+X	20895	490	1010	5	Pratik	Laboratories	0		
+X	20896	550	720	5	Teorik	Amfi 3	2	Sınav takviminde 09:30–12:00, ders programında 09:10–12:00 yazıyor.	09:10 ve 09:30
+X	20937	490	1010	6	Pratik	Laboratories	0		
+X	20938	550	1010	6	Teorik	Amfi 3	2	Sınav takviminde 13:30–16:50, ders programında 09:10–12:00 yazıyor.	09:10 ve 13:30
+X	20966	610	660		Atatürk's Principles and History of Turkish Revolution I (Final exam)	Online-DBS	2	Sınav Takvimi sayfasında 15.05.2026 yazıyor. Ders programındaki tarih kullanıldı. Ders programında yer Amfi 1-2 yazıyor.	
+X	20966	670	720		Turkish Language (Final exam)	Online-DBS	2	Sınav Takvimi sayfasında 15.05.2026 yazıyor. Ders programındaki tarih kullanıldı. Ders programında yer Amfi 1-2 yazıyor.	
+X	20979	490	1010	7	Pratik	Laboratories	0		
+X	20980	550	720	7	Teorik	Amfi 3	2	Sınav takviminde 09:30–12:00, ders programında 09:10–12:00 yazıyor.	09:10 ve 09:30
+X	20999	490	1010	YS	Pratik	Laboratories	0		
+X	21000	570	720	YS	Teorik	Amfi 3	0		
+X	21020	490	1010	BS	Pratik	Laboratories	0		
+X	21021	570	720	BS	Teorik	Amfi 3	1	Ders programında yer Amfi 1 yazıyor.	
 L	20717	490	540	D	9		1	Orientation Programme	Orientation Programme			Amfi 1
 L	20717	550	600	D	9		1	Orientation Programme	Orientation Programme	*Opening *Welcome Address, Q&A	Prof. Dr. Meltem ALKAN MELİKOĞLU (Tıp Fakültesi Dekanı)	Amfi 1
 L	20717	610	660	D	9		1	Orientation Programme	Orientation Programme	University and Faculty Introduction, Campus Life	Prof. Dr. Ayşenur DOSTBİL, Prof. Dr. Mustafa KARA (Dekan Yardımcıları)	Amfi 1

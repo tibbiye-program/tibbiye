@@ -43,34 +43,34 @@ W	20955	35
 W	20962	36
 W	20969	37
 W	20976	37
-X	20741	960	1010		Yabancı Dil Muafiyet Sınavı		0	
-X	20748	490	1010	1	Pratik	Laboratuvarlar	0	
-X	20749	570	720	1	Teorik	Amfi 1-2	0	
-X	20776	490	1010	2	Pratik	Laboratuvarlar	0	
-X	20777	570	720	2	Teorik	Amfi 1-2	0	
-X	20791	610	660		Atatürk İlk.ve İnk.Tar. (I. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
-X	20791	670	720		Türk Dili (I. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
-X	20791	780	830		Yabancı Dil - I (I. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
-X	20804	490	1010	3	Pratik	Laboratuvarlar	0	
-X	20805	570	720	3	Teorik	Amfi 1-2	0	
-X	20832	490	1010	4	Pratik	Laboratuvarlar	0	
-X	20833	570	720	4	Teorik	Amfi 1-2	0	
-X	20875	610	660		Atatürk İlk.ve İnk.Tar. (II. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
-X	20875	670	720		Türk Dili (II. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
-X	20875	780	830		Yabancı Dil - I (II. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
-X	20895	490	1010	5	Pratik	Laboratuvarlar	0	
-X	20896	570	720	5	Teorik	Amfi 1-2	1	Ders programında saat 09:10–12:00 yazıyor.
-X	20937	490	1010	6	Pratik	Laboratuvarlar	0	
-X	20938	810	1010	6	Teorik	Amfi 1-2	2	Ders programında saat 09:10–12:00 yazıyor. Fakülteden teyit et.
-X	20966	610	660		Atatürk İlk.ve İnk.Tar. (Yıl Sonu Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
-X	20966	670	720		Türk Dili (Yıl Sonu Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
-X	20966	780	830		Yabancı Dil - I (Yıl Sonu Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.
-X	20979	490	1010	7	Pratik	Laboratuvarlar	0	
-X	20980	570	720	7	Teorik	Amfi 1-2	1	Ders programında saat 09:10–12:00 yazıyor.
-X	20999	490	1010	YS	Pratik	Laboratuvarlar	0	
-X	21000	570	720	YS	Teorik	Amfi 1-2	0	
-X	21020	490	1010	BS	Pratik	Laboratuvarlar	0	
-X	21021	570	720	BS	Teorik	Amfi 1-2	1	Ders programında yer Amfi 1 yazıyor.
+X	20741	960	1010		Yabancı Dil Muafiyet Sınavı		0		
+X	20748	490	1010	1	Pratik	Laboratuvarlar	0		
+X	20749	570	720	1	Teorik	Amfi 1-2	0		
+X	20776	490	1010	2	Pratik	Laboratuvarlar	0		
+X	20777	570	720	2	Teorik	Amfi 1-2	0		
+X	20791	610	660		Atatürk İlk.ve İnk.Tar. (I. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.	
+X	20791	670	720		Türk Dili (I. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.	
+X	20791	780	830		Yabancı Dil - I (I. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.	
+X	20804	490	1010	3	Pratik	Laboratuvarlar	0		
+X	20805	570	720	3	Teorik	Amfi 1-2	0		
+X	20832	490	1010	4	Pratik	Laboratuvarlar	0		
+X	20833	570	720	4	Teorik	Amfi 1-2	0		
+X	20875	610	660		Atatürk İlk.ve İnk.Tar. (II. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.	
+X	20875	670	720		Türk Dili (II. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.	
+X	20875	780	830		Yabancı Dil - I (II. Vize Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.	
+X	20895	490	1010	5	Pratik	Laboratuvarlar	0		
+X	20896	550	720	5	Teorik	Amfi 1-2	2	Sınav takviminde 09:30–12:00, ders programında 09:10–12:00 yazıyor.	09:10 ve 09:30
+X	20937	490	1010	6	Pratik	Laboratuvarlar	0		
+X	20938	550	1010	6	Teorik	Amfi 1-2	2	Sınav takviminde 13:30–16:50, ders programında 09:10–12:00 yazıyor.	09:10 ve 13:30
+X	20966	610	660		Atatürk İlk.ve İnk.Tar. (Yıl Sonu Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.	
+X	20966	670	720		Türk Dili (Yıl Sonu Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.	
+X	20966	780	830		Yabancı Dil - I (Yıl Sonu Sınavı)	Online-DBS	1	Ders programında yer Amfi 1-2 yazıyor.	
+X	20979	490	1010	7	Pratik	Laboratuvarlar	0		
+X	20980	550	720	7	Teorik	Amfi 1-2	2	Sınav takviminde 09:30–12:00, ders programında 09:10–12:00 yazıyor.	09:10 ve 09:30
+X	20999	490	1010	YS	Pratik	Laboratuvarlar	0		
+X	21000	570	720	YS	Teorik	Amfi 1-2	0		
+X	21020	490	1010	BS	Pratik	Laboratuvarlar	0		
+X	21021	570	720	BS	Teorik	Amfi 1-2	1	Ders programında yer Amfi 1 yazıyor.	
 L	20717	490	540	D	5		1	Oryantasyon Programı	Oryantasyon Programı		Oryantasyon Programı	Amfi 1
 L	20717	540	630	D	5		1	Oryantasyon Programı	Oryantasyon Programı	*Açılış *Hoş Geldiniz Konuşması, Soru - Cevap	Prof. Dr. Meltem ALKAN MELİKOĞLU (Tıp Fakültesi Dekanı)	Amfi 1
 L	20717	630	690	D	5		1	Oryantasyon Programı	Oryantasyon Programı	Üniversite - Fakülte Tanıtım Kampüste Yaşam	Prof. Dr. Ayşenur DOSTBİL, Prof. Dr. Mustafa KARA (Dekan Yardımcıları)	Amfi 1

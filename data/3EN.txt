@@ -43,24 +43,24 @@ W	20955	35
 W	20962	36
 W	20969	37
 W	20976	37
-X	20748	490	1010	1	Pratik	Laboratories	0	
-X	20749	810	1010	1	Teorik	Class 3	1	Ders programında yer Amfi 3 yazıyor.
-X	20776	490	1010	2	Pratik	Laboratories	0	
-X	20777	810	1010	2	Teorik	Class 3	1	Ders programında yer Amfi 3 yazıyor.
-X	20804	490	1010	3	Pratik	Laboratories	0	
-X	20805	810	1010	3	Teorik	Class 3	1	Ders programında yer Amfi 3 yazıyor.
-X	20832	490	1010	4	Pratik	Laboratories	0	
-X	20833	810	1010	4	Teorik	Class 3	1	Ders programında saat 13:00–15:50 yazıyor. Ders programında yer Amfi 3 yazıyor.
-X	20895	490	1010	5	Pratik	Laboratories	0	
-X	20896	810	1010	5	Teorik	Class 3	1	Ders programında saat 13:00–15:50 yazıyor. Ders programında yer Amfi 3 yazıyor.
-X	20937	490	1010	6	Pratik	Laboratories	0	
-X	20938	810	1010	6	Teorik	Class 3	1	Ders programında saat 13:00–15:50 yazıyor. Ders programında yer Amfi 3 yazıyor.
-X	20979	490	1010	7	Pratik	Laboratories	0	
-X	20980	810	1010	7	Teorik	Class 3	1	Ders programında saat 13:00–15:50 yazıyor. Ders programında yer Amfi 3 yazıyor.
-X	21000	490	1010	YS	Pratik	Laboratories	0	
-X	21001	810	1010	YS	Teorik	Amfi 3	0	
-X	21021	490	1010	BS	Pratik	Laboratories	0	
-X	21022	810	1010	BS	Teorik	Amfi 3	2	Ders programında saat 09:30–12:00 yazıyor. Fakülteden teyit et. Ders programında yer Amfi 1 yazıyor.
+X	20748	490	1010	1	Pratik	Laboratories	0		
+X	20749	810	1010	1	Teorik	Class 3	1	Ders programında bitiş saati 15:50 yazıyor. Ders programında yer Amfi 3 yazıyor.	
+X	20776	490	1010	2	Pratik	Laboratories	0		
+X	20777	810	1010	2	Teorik	Class 3	1	Ders programında bitiş saati 15:50 yazıyor. Ders programında yer Amfi 3 yazıyor.	
+X	20804	490	1010	3	Pratik	Laboratories	0		
+X	20805	810	1010	3	Teorik	Class 3	1	Ders programında bitiş saati 15:50 yazıyor. Ders programında yer Amfi 3 yazıyor.	
+X	20832	490	1010	4	Pratik	Laboratories	0		
+X	20833	780	1010	4	Teorik	Class 3	2	Sınav takviminde 13:30–16:50, ders programında 13:00–15:50 yazıyor. Ders programında yer Amfi 3 yazıyor.	13:00 ve 13:30
+X	20895	490	1010	5	Pratik	Laboratories	0		
+X	20896	780	1010	5	Teorik	Class 3	2	Sınav takviminde 13:30–16:50, ders programında 13:00–15:50 yazıyor. Ders programında yer Amfi 3 yazıyor.	13:00 ve 13:30
+X	20937	490	1010	6	Pratik	Laboratories	0		
+X	20938	780	1010	6	Teorik	Class 3	2	Sınav takviminde 13:30–16:50, ders programında 13:00–15:50 yazıyor. Ders programında yer Amfi 3 yazıyor.	13:00 ve 13:30
+X	20979	490	1010	7	Pratik	Laboratories	0		
+X	20980	780	1010	7	Teorik	Class 3	2	Sınav takviminde 13:30–16:50, ders programında 13:00–15:50 yazıyor. Ders programında yer Amfi 3 yazıyor.	13:00 ve 13:30
+X	21000	490	1010	YS	Pratik	Laboratories	0		
+X	21001	810	1010	YS	Teorik	Amfi 3	0		
+X	21021	490	1010	BS	Pratik	Laboratories	0		
+X	21022	570	1010	BS	Teorik	Amfi 3	2	Sınav takviminde 13:30–16:50, ders programında 09:30–12:00 yazıyor. Ders programında yer Amfi 1 yazıyor.	09:30 ve 13:30
 L	20717	490	600	F	11		2	Independent Working Hour	Independent study	Independent Learning -Peer Assisted Learning	Medical Education Department Lecturers and Peer Educators.	Class 3
 L	20717	610	660	T	4		1	Medical Microbiology	Microbiology	General characteristics of anaerobic bacteria	Doç. Dr. Özgür ÇELEBİ	Class 3
 L	20717	670	720	T	6		1	Public Health	Public Health	Introduction to Public Health	Dr. Öğr. Üyesi Ezel BİLGE YERLİ	Class 3
