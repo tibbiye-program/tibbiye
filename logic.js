@@ -58,6 +58,40 @@ export function lessonHours(l) {
   for (const i of l) if (isLesson(i) && i.kind !== 'X') for (let n = 0; n < i.count; n++) s.add((i.start / 60 | 0) + n);
   return s.size;
 }
+/** Her ders saati bir karttır: 3 saatlik ders 3 kart olur. Aynı saatteki grup dersleri tek kartta toplanır. */
+export function cards(l) {
+  const m = new Map();
+  for (const i of l) {
+    const n = i.kind === 'X' ? 1 : i.count, regular = i.end - i.start === n * 60 - 10, step = regular ? 60 : (i.end - i.start) / n;
+    for (let k = 0; k < n; k++) {
+      const start = i.start + k * step, c = { ...i, start, end: n === 1 ? i.end : start + (regular ? 50 : step), no: k + 1, src: i };
+      m.has(start) ? m.get(start).push(c) : m.set(start, [c]);
+    }
+  }
+  return [...m.values()].sort((a, b) => a[0].start - b[0].start);
+}
+/** Art arda gelen aynı ders tek bloktur, saatleri satır satır durur: satır sayısı = ders saati. */
+export function flow(l) {
+  const out = [];
+  for (const c of cards(l.filter(i => i.kind !== 'H'))) {
+    const src = c.map(i => i.src), h = { start: c[0].start, end: Math.max(...c.map(i => i.end)) }, p = out.at(-1);
+    if (p && p.src.length === src.length && src.every(s => p.src.includes(s))) { p.hours.push(h); p.end = h.end; }
+    else out.push({ src, hours: [h], start: h.start, end: h.end });
+  }
+  return out;
+}
+export const dur = m => m < 60 ? `${m} dk` : `${m / 60 | 0} sa${m % 60 ? ` ${m % 60} dk` : ''}`;
+/** Günün öne çıkan dersi: şimdiki, yoksa sıradaki. Saati kesin olmayan ya da gün boyu süren sınav için kalan süre söylenmez. */
+export function focus(l, today, t) {
+  const all = flow(l), real = all.filter(b => isLesson(b.src[0])), exam = b => b.src[0].kind === 'X';
+  if (!today) { const b = real.find(exam) || real[0]; return { b, tag: exam(b) ? 'Sınav' : 'İlk ders', next: exam(b) ? null : real[1] }; }
+  const live = real.find(b => !exam(b) && b.hours.some(h => t >= h.start && t < h.end));
+  if (live) { const h = live.hours.find(h => t >= h.start && t < h.end); return { b: live, live: true, tag: 'Şimdi', left: `${dur(h.end - t)} kaldı`, done: (t - h.start) / (h.end - h.start), next: real.find(b => b.start > live.start && b.end > t) }; }
+  const b = real.find(b => b.end > t); if (!b) return null;
+  const next = real.find(x => x.start > b.start);
+  if (exam(b)) return { b, tag: 'Bugün sınav', left: b.src[0].alt || t >= b.start ? '' : `${dur(b.start - t)} sonra`, next };
+  const at = b.hours.find(h => h.start > t).start; return { b, at, tag: b.start < t ? 'Devamı' : 'Sıradaki', left: `${dur(at - t)} sonra`, next };
+}
 /** Zamanı kesişen dersleri (farklı gruplar) tek hücrede toplar. */
 export function clusters(l) {
   const out = []; let end = -1;

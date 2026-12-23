@@ -47,30 +47,38 @@ function dayView() {
   const t = L.dayOf(now), auto = L.focusDay(now);
   if (st.auto !== auto) { st.auto = auto; st.shown = auto; }
   const d = st.shown;
-  let h = `<div class="top"><div><h1>${L.relDay(d, t)}</h1><p class="dim">${L.fFull(d)}</p></div>${seg('shown', ['Bugün', 'Yarın'], d - t)}</div>`;
-  if (plan.isSchool(d)) return h + summary(d) + blocks(d);
-  const n = plan.nextSchool(d);
+  const school = plan.isSchool(d), e = plan.nextExam(now);
+  let h = `<div class="top"><div><h1>${L.relDay(d, t)}</h1>${d === t ? '' : `<p class="dim">${L.fFull(d)}</p>`}</div>${seg('shown', ['Bugün', 'Yarın'], d - t)}</div>`;
+  const n = school ? d : plan.nextSchool(d), exam = e && e.day !== n ? `<p class="warn">${esc(e.dept)} ${e.day - t > 1 ? `${e.day - t} gün sonra` : L.relDay(e.day, t).toLocaleLowerCase('tr')}</p>` : '';
+  if (school) return h + `<div class="sum">${count(d)}${exam}</div>` + daily(d);
   h += `<div class="rest"><h2>${esc(plan.holiday(d) || (plan.day(d).some(i => i.kind === 'F') ? 'Yalnızca bağımsız çalışma' : 'Ders yok'))}</h2>${n === null ? 'Bu eğitim yılında başka ders ya da sınav yok.' : ''}</div>`;
-  if (n !== null) h += `<p class="dim" style="padding-left:4px;font-size:14px">${plan.day(n).filter(L.isLesson).every(i => i.kind === 'X') ? 'Sıradaki sınav günü' : 'Sıradaki ders günü'}</p><h2 style="padding-left:4px">${L.fFull(n)}</h2>` + summary(n) + blocks(n);
+  if (n !== null) h += `<p class="dim">${plan.day(n).filter(L.isLesson).every(i => i.kind === 'X') ? 'Sıradaki sınav günü' : 'Sıradaki ders günü'}</p><h2>${L.fFull(n)}</h2><div class="sum">${count(n)}${exam}</div>` + daily(n);
   return h;
 }
-function summary(d) {
-  const l = plan.day(d).filter(L.isLesson), n = L.lessonHours(l), k = plan.kurul(d), e = plan.nextExam(now), t = L.dayOf(now);
-  const r = `${L.hm(l[0].start)}–${L.hm(Math.max(...l.map(i => i.end)))}`;
-  return `<div class="sum"><b>${n ? `${n} ders saati, ${r}` : l.some(i => i.alt) ? 'Sınav günü, saati kesin değil' : `Sınav günü, ${r}`}</b>${k ? `<div class="dim">${k.no}. kurul: ${esc(k.name)}</div>` : ''}${e ? `<div class="warn">${esc(e.dept)} ${e.day - t > 1 ? `${e.day - t} gün sonra` : L.relDay(e.day, t).toLocaleLowerCase('tr')}</div>` : ''}</div>`;
+function count(d) {
+  const all = plan.day(d), l = all.filter(L.isLesson), c = L.flow(all), sum = f => c.filter(f).reduce((s, b) => s + b.hours.length, 0);
+  const n = sum(b => b.src.some(i => L.isLesson(i) && i.kind !== 'X')), f = sum(b => b.src.every(i => i.kind === 'F'));
+  const head = [l.some(i => i.kind === 'X') && 'Sınav günü', n && `${n} ders saati`, f && `${f} serbest saat`].filter(Boolean).join(', ');
+  return `<b>${head}</b><span class="dim">, ${l.some(i => i.alt) ? 'saati kesin değil' : `${L.hm(l[0].start)}–${L.hm(Math.max(...l.map(i => i.end)))}`}</span>`;
+}
+const daily = d => { const k = plan.kurul(d); return focusCard(d) + blocks(d) + (k ? `<p class="kur dim">${k.no}. kurul: ${esc(k.name)}</p>` : ''); };
+const where = i => [L.label(i), i.place].filter(Boolean).map(esc).join(', ');
+// Ekrandaki tek dolu renkli kart: şimdi neredeyim, sırada ne var
+function focusCard(d) {
+  const f = L.focus(plan.day(d), d === L.dayOf(now), L.minOf(now));
+  if (!f) return '<div class="rest">Bugünkü dersler bitti.</div>';
+  const { b, next } = f, i = b.src[0], M = b.src.length > 1, name = x => x.src.length > 1 ? 'Grup dersleri' : esc(x.src[0].dept);
+  const time = i.alt ? L.time(i) : f.live || f.at ? L.hm(f.at || b.hours.find(h => h.end > L.minOf(now)).start) : i.kind === 'X' ? L.time(i) : L.hm(b.start);
+  return `<button class="hot ${i.kind === 'X' ? 'X' : ''} c${M ? 4 : i.color}" data-a="open" data-v="${ref(b.src)}"><span class="hh"><span>${f.tag}${f.live ? '' : `, ${time}`}</span><b>${f.left || ''}</b></span><strong>${name(b)}</strong>${M ? b.src.map(x => `<span class="hg"><b>${esc(x.group || '•')}</b><span>${esc(x.dept)}${where(x) ? `, ${where(x)}` : ''}</span></span>`).join('') : `${where(i) ? `<span class="hp">${where(i)}</span>` : ''}${i.alt ? `<span>${L.UNSURE}</span>` : i.kind === 'X' && i.topic ? `<span>${esc(i.topic)}</span>` : ''}`}${f.live ? `<span class="bar"><i style="width:${f.done * 100}%"></i></span>` : ''}${next ? `<span class="hn">Sonra ${name(next)}, ${next.src[0].alt ? L.time(next.src[0]) : L.hm(next.start)}</span>` : ''}</button>`;
 }
 function blocks(d) {
-  const l = plan.day(d).filter(i => i.kind !== 'H'), t = L.minOf(now), today = d === L.dayOf(now), old = d < L.dayOf(now);
-  return l.map((i, n) => {
-    const p = l[n - 1], q = l[n + 1], gap = p && i.start - p.end > 20, F = i.kind === 'F';
-    const live = today && !i.alt && t >= i.start && t < i.end, past = old || today && i.end <= t;
-    const h = F ? 46 : Math.min(190, Math.max(78, (i.end - i.start) * .92));
-    const tags = [L.label(i), i.group && `${i.group} grubu`].filter(Boolean).join(', ');
-    return `${gap ? `<div class="gap dim">${i.alt || p.alt ? '' : `${i.start - p.end} dakika ara`}</div>` : ''}<div class="row ${past ? 'past' : ''} ${live ? 'live' : ''} ${!p || gap ? 'first' : ''} ${!q || q.start - i.end > 20 ? 'last' : ''}">
-<div class="t">${i.alt ? `<div><b>${i.alt.slice(0, 5)}</b>veya<b>${i.alt.slice(-5)}</b></div>` : `<b>${p?.start === i.start ? '' : L.hm(i.start)}</b>${F ? '' : L.hm(i.end)}`}</div>
-<button class="blk ${i.kind} ${F ? '' : 'c' + i.color}" style="min-height:${h}px" data-a="open" data-v="${ref([i])}"><span><strong>${esc(i.dept)}</strong><span class="tp">${esc(i.topic)}</span>${i.alt ? `<b class="un">${L.UNSURE}</b>` : ''}${i.note ? `<span style="font-size:13px;font-weight:${i.sev === 2 && !i.alt ? 700 : 400}">${esc(i.note)}</span>` : ''}</span>
-${F ? '' : `<span class="ft"><span>${live ? `<b>Şu an, ${i.end - t} dk kaldı</b>` : esc(i.teacher)}</span>${tags ? `<span class="chip">${esc(tags)}</span>` : ''}${i.place ? `<span class="chip">${esc(i.place)}</span>` : ''}</span>`}${live && !F ? `<span class="bar"><i style="width:${(t - i.start) / (i.end - i.start) * 100}%"></i></span>` : ''}</button></div>`;
-  }).join('');
+  const l = L.flow(plan.day(d)), t = L.minOf(now), today = d === L.dayOf(now);
+  return `<div class="flow">${l.map((b, n) => {
+    const i = b.src[0], p = l[n - 1], M = b.src.length > 1, gap = p && !i.alt && !p.src[0].alt ? b.start - p.end : 0, past = x => today && x.end <= t;
+    const time = i.alt ? `<span><b>${i.alt.slice(0, 5)}</b></span><span>veya</span><span><b>${i.alt.slice(-5)}</b></span>` : b.hours.map(h => `<span class="${past(h) ? 'past' : today && t >= h.start && i.kind !== 'X' ? 'on' : ''}"><b>${L.hm(h.start)}</b>–${L.hm(h.end)}</span>`).join('');
+    const item = x => `<span class="it2 c${x.color}"><strong>${M && x.group ? `<em>${esc(x.group)}</em>` : ''}${esc(x.dept)}</strong>${x.topic ? `<span class="tp">${esc(x.topic)}</span>` : ''}${x.alt ? `<b class="un">${L.UNSURE}</b>` : ''}${x.note ? `<span class="tp">${esc(x.note)}</span>` : ''}${x.teacher ? `<span class="who">${esc(x.teacher)}</span>` : ''}${where(x) || !M && x.group ? `<span class="pl">${[where(x), !M && x.group && `${esc(x.group)} grubu`].filter(Boolean).join(', ')}</span>` : ''}</span>`;
+    return `${gap > 20 ? `<div class="gap dim">${gap} dakika ara</div>` : ''}<button class="blk ${i.kind === 'X' ? 'X' : i.kind === 'F' && !M ? 'F' : ''} ${past(b) ? 'past' : ''}" data-a="open" data-v="${ref(b.src)}"><span class="t">${time}</span><span class="bd">${b.src.map(item).join('')}</span></button>`;
+  }).join('')}</div>`;
 }
 
 // ---------- Haftalık ----------
@@ -99,19 +107,27 @@ function weekGrid(m) {
     const hol = plan.holiday(d); if (hol) g += `<div class="hol" data-fit>${esc(hol)}</div>`;
     for (const c of L.clusters(plan.day(d).filter(i => i.kind !== 'H'))) {
       const i = c[0], M = c.length > 1, a = i.start, b = Math.max(...c.map(x => x.end)), F = i.kind === 'F';
-      g += `<button class="cell ${M ? 'M' : F ? 'F' : `c${i.color} ${i.kind}`}" data-fit style="top:${pc(a - T0)};height:calc(${pc(Math.min(b + 8, 1020) - a)} - 3px)" data-a="open" data-v="${ref(c)}" aria-label="${M ? L.hm(a) : L.time(i)} ${esc(c.map(x => x.dept).join(', '))}${i.alt ? `. ${L.UNSURE}` : ''}">${M ? 'Grup dersleri' : F ? 'Serbest' : esc(i.short)}${!M && i.kind === 'P' ? '<small>Pratik</small>' : ''}${!M && i.alt ? '<small>Saati doğrula</small>' : ''}${M ? `<span class="st">${[...new Set(c.map(x => x.color))].map(x => `<i class="c${x}"></i>`).join('')}</span>` : ''}</button>`;
+      g += `<button class="cell ${M ? 'M' : F ? 'F c11' : `c${i.color} ${i.kind}`}" data-fit style="top:${pc(a - T0)};height:calc(${pc(Math.min(b + 8, 1020) - a)} - 3px)" data-a="open" data-v="${ref(c)}" aria-label="${M ? L.hm(a) : L.time(i)} ${esc(c.map(x => x.dept).join(', '))}${i.alt ? `. ${L.UNSURE}` : ''}"><span>${M ? 'Grup dersleri' : F ? 'Serbest' : esc(i.short)}</span>${!M && i.kind === 'P' ? '<small>Pratik</small>' : ''}${!M && i.alt ? '<small>Saati doğrula</small>' : ''}${!M && i.kind !== 'X' ? Array.from({ length: i.count - 1 }, (_, k) => `<u style="top:${((k + 1) * 60 - 4) / (Math.min(b + 8, 1020) - a) * 100}%"></u>`).join('') : ''}${M ? `<span class="st">${[...new Set(c.map(x => x.color))].map(x => `<i class="c${x}"></i>`).join('')}</span>` : ''}</button>`;
     }
     if (d === t && mn >= T0 && mn < T0 + S) g += `<div class="nowl" style="top:${pc(mn - T0)}"></div>`;
     g += '</div>';
   }
   return h + '</div>' + g + '</div>';
 }
-// Kelimeler ortadan bölünmesin: en uzun kelime sığana dek yazıyı küçült
+// Dar sütunda önce yazı biraz küçülür; yetmezse uzun ad doğru yerinden tireyle bölünür (Mikro-biyoloji)
+const shy = s => s.replace(/(?<!\p{L})(Oryan|Orien|Prog|Girişim|Egemen|Kardiyo|Cardio|Radyas|Radia|Onko|Onco|Hasta|Hekim|Behav|Edu|Coordi|Arti|Intel|Emer|Medi|Sover|Commu|Mikro|Micro|Farma|Pharma|Biyo|Bio|Fizyo|Physio|Histo|Pato|Patho|Radyo|Radio|Nöro|Neuro|Deonto|Koordi|Entre|Sempoz|Sympo|Enfek|Psiki|Psych|Orto|Ortho|Profes|Respon|Sorum|Informa|Bağım|Söyle|Conver|Congr|Derma|Anesthe|Aneste|Cumhu|Rama|Repub|Semes|Üniver|Univer)(?=\p{L}{3})/gu, '$1\u00ad').replace('preneur', 'pre\u00adneur').replace('chemistry', 'chem\u00adistry');
 const ctx = document.createElement('canvas').getContext('2d');
 function fit() {
   const els = document.querySelectorAll('[data-fit]'); if (!els.length) return;
-  const room = els[0].clientWidth - 8; ctx.font = '600 12px ' + getComputedStyle(document.body).fontFamily;
-  for (const e of els) { const w = Math.max(...e.firstChild.textContent.split(' ').map(s => ctx.measureText(s).width)); e.style.fontSize = Math.max(7.5, 12 * Math.min(1, room / w)).toFixed(1) + 'px'; }
+  const room = els[0].clientWidth - 11; ctx.font = '700 12px ' + getComputedStyle(document.body).fontFamily;
+  const size = l => 12 * Math.min(1, room / Math.max(...l.map(s => ctx.measureText(s).width)));
+  for (const e of els) {
+    const n = e.firstChild, s = n.textContent.replaceAll('\u00ad', ''), whole = size(s.split(' ')), cut = shy(s);
+    const low = e.clientHeight < 30, keep = low || whole >= 10;
+    n.textContent = keep ? s : cut;
+    let z = Math.max(low ? 7.5 : 8.5, keep ? whole : size(cut.split(' ').flatMap(w => w.split('\u00ad').map((p, i, l) => i < l.length - 1 ? p + '-' : p))));
+    for (e.style.fontSize = z.toFixed(1) + 'px'; z > 8.5 && e.scrollHeight > e.clientHeight + 1;) e.style.fontSize = (z -= .5).toFixed(1) + 'px';
+  }
 }
 
 // ---------- Sınavlar ----------
@@ -132,7 +148,7 @@ const rows = (l, t, old) => l.map((e, i) => {
 const open = h => { sheet.innerHTML = `<div class="in"><button class="ib x" data-a="close" aria-label="Kapat">${ico(I.x)}</button>${h}</div>`; if (!sheet.open) sheet.showModal(); };
 function detail(l) {
   const i = l[0]; let h = `<p class="dim" style="font-size:14px">${L.fFull(i.day)}</p>`;
-  for (const x of l) h += `<div class="it"><i class="c${x.color}"></i><div><strong>${esc(x.dept)}</strong><b>${[L.time(x), L.label(x), x.group && `${x.group} grubu`].filter(Boolean).map(esc).join(', ')}</b>${x.topic ? `<p>${esc(x.topic)}</p>` : ''}${x.teacher ? `<p class="dim">${esc(x.teacher)}</p>` : ''}${x.place ? `<div class="dim">${esc(x.place)}</div>` : ''}${x.alt ? `<p class="warn">${L.UNSURE}.</p>` : ''}${x.note ? `<p class="warn">${esc(x.note)}</p>` : ''}</div></div>`;
+  for (const x of l) h += `<div class="it"><i class="c${x.color}"></i><div><strong>${esc(x.dept)}</strong><b>${[L.time(x), x.count > 1 && `${x.count} ders saati`, L.label(x), x.group && `${x.group} grubu`].filter(Boolean).map(esc).join(', ')}</b>${x.topic ? `<p>${esc(x.topic)}</p>` : ''}${x.teacher ? `<p class="dim">${esc(x.teacher)}</p>` : ''}${x.place ? `<div class="dim">${esc(x.place)}</div>` : ''}${x.alt ? `<p class="warn">${L.UNSURE}.</p>` : ''}${x.note ? `<p class="warn">${esc(x.note)}</p>` : ''}</div></div>`;
   if (l.length === 1 && L.isLesson(i) && i.kind !== 'X') {
     const nx = []; for (let d = Math.max(i.day, L.dayOf(now) - 1) + 1; d <= plan.last && nx.length < 4; d++) nx.push(...plan.day(d).filter(x => x.dept === i.dept));
     if (nx.length) h += `<h3 style="font-size:16px;margin:22px 0 4px">Sonraki ${esc(i.dept)} dersleri</h3>` + nx.slice(0, 4).map(x => `<div class="nx"><b>${L.fDay(x.day)} ${L.fMs(x.day)}<br>${L.hm(x.start)}</b><span class="dim">${esc(x.topic || x.dept)}</span></div>`).join('');
@@ -141,7 +157,7 @@ function detail(l) {
 }
 const picker = (c, g) => [['TR', 'Türkçe Tıp'], ['EN', 'İngilizce Tıp']].map(([k, n]) => `<p class="lb">${n}</p><div class="pick">${[1, 2, 3].map(x => `<button data-a="cls" data-v="${x + k}" aria-pressed="${c === x + k}">${x}. sınıf</button>`).join('')}</div>`).join('')
   + (c ? `<p class="lb">Uygulama grubun</p><div class="pick">${['', ...L.groupsOf(c)].map(x => `<button data-a="grp" data-v="${x}" aria-pressed="${g === x}">${x || 'Hepsi'}</button>`).join('')}</div><p class="hint">Grubunu seçersen diğer grupların pratikleri gizlenir.</p>` : '');
-const settings = () => open(`<h2>Ayarlar</h2>${picker(plan.cls, plan.group)}<p class="hint" style="margin-top:20px">Kaynak: fakültenin 20.08.2026 tarihli ders programı. Fakülte programı değiştirirse site kendiliğinden değişmez.</p><p class="hint">${NOTICE}</p><p class="hint">Sürüm 1.1, 23.12.2026</p>`);
+const settings = () => open(`<h2>Ayarlar</h2>${picker(plan.cls, plan.group)}<p class="hint" style="margin-top:20px">Kaynak: fakültenin 20.08.2026 tarihli ders programı. Fakülte programı değiştirirse site kendiliğinden değişmez.</p><p class="hint">${NOTICE}</p><p class="hint">Sürüm 1.2, 24.12.2026</p>`);
 const w = { cls: '', grp: '' };
 function welcome() {
   app.innerHTML = `<div class="wel"><div class="strip">${[0, 3, 12, 1, 5, 4, 2].map(c => `<i class="c${c}"></i>`).join('')}</div><h1>Hangi sınıftasın?</h1><p class="dim" style="margin:6px 0 8px">2026–2027 programın buna göre açılır. Sonradan ayarlardan değiştirebilirsin.</p>${picker(w.cls, w.grp)}<p class="note" style="margin:16px 0 0">${NOTICE}</p><button class="btn" data-a="start" ${w.cls ? '' : 'disabled'}>Programı aç</button></div>`;
